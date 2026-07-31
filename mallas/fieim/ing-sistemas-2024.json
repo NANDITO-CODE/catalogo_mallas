@@ -1,10 +1,57 @@
-﻿{
+{
+    "facultad":  "Ingeniería",
+    "id":  "ing_sistemas_unsaac",
     "nombre":  "Ing. de Sistemas",
+    "universidad":  "UNSAAC",
+    "ciclos":  10,
+    "planAnio":  2024,
+    "grupos":  [
+                   {
+                       "id":  "eg",
+                       "nombre":  "Estudios Generales",
+                       "color":  "#3E6B2E",
+                       "minCursos":  10,
+                       "minCreditos":  37,
+                       "abreviatura":  "EG"
+                   },
+                   {
+                       "id":  "ee",
+                       "nombre":  "Estudios Específicos",
+                       "color":  "#8FC58A",
+                       "minCursos":  25,
+                       "minCreditos":  94,
+                       "abreviatura":  "EE"
+                   },
+                   {
+                       "id":  "eep",
+                       "nombre":  "Estudios de Especialidad",
+                       "color":  "#C9B8E8",
+                       "minCursos":  20,
+                       "minCreditos":  75,
+                       "abreviatura":  "EEP"
+                   },
+                   {
+                       "id":  "aex",
+                       "nombre":  "Actividades Extracurriculares",
+                       "color":  "#E8C896",
+                       "minCursos":  3,
+                       "minCreditos":  6,
+                       "abreviatura":  "AEX"
+                   },
+                   {
+                       "id":  "ppp",
+                       "nombre":  "Prácticas Preprofesionales",
+                       "color":  "#E8B8C9",
+                       "minCursos":  1,
+                       "minCreditos":  8,
+                       "abreviatura":  "PPP"
+                   }
+               ],
     "cursos":  [
                    {
                        "codigo":  "MAT101",
                        "id":  "eg01",
-                       "nombre":  "CÃ¡lculo I",
+                       "nombre":  "Cálculo I",
                        "creditos":  4,
                        "grupoId":  "eg",
                        "abreviatura":  "CAL I",
@@ -13,7 +60,7 @@
                    {
                        "codigo":  "COM101",
                        "id":  "eg02",
-                       "nombre":  "ComunicaciÃ³n I",
+                       "nombre":  "Comunicación I",
                        "creditos":  3,
                        "grupoId":  "eg",
                        "abreviatura":  "COM I",
@@ -22,7 +69,7 @@
                    {
                        "codigo":  "FIL101",
                        "id":  "eg03",
-                       "nombre":  "FilosofÃ­a",
+                       "nombre":  "Filosofía",
                        "creditos":  3,
                        "grupoId":  "eg",
                        "abreviatura":  "FIL",
@@ -31,7 +78,7 @@
                    {
                        "codigo":  "MAT102",
                        "id":  "eg04",
-                       "nombre":  "CÃ¡lculo II",
+                       "nombre":  "Cálculo II",
                        "creditos":  4,
                        "grupoId":  "eg",
                        "prerequisitos":  [
@@ -43,7 +90,7 @@
                    {
                        "codigo":  "FIS101",
                        "id":  "eg05",
-                       "nombre":  "FÃ­sica I",
+                       "nombre":  "Física I",
                        "creditos":  4,
                        "grupoId":  "eg",
                        "abreviatura":  "FIS I",
@@ -52,7 +99,7 @@
                    {
                        "codigo":  "COM102",
                        "id":  "eg06",
-                       "nombre":  "ComunicaciÃ³n II",
+                       "nombre":  "Comunicación II",
                        "creditos":  3,
                        "grupoId":  "eg",
                        "prerequisitos":  [
@@ -64,7 +111,7 @@
                    {
                        "codigo":  "TEOL101",
                        "id":  "eg07",
-                       "nombre":  "TeologÃ­a I",
+                       "nombre":  "Teología I",
                        "creditos":  3,
                        "grupoId":  "eg",
                        "abreviatura":  "TEOL",
@@ -73,7 +120,7 @@
                    {
                        "codigo":  "MAT201",
                        "id":  "eg08",
-                       "nombre":  "CÃ¡lculo III",
+                       "nombre":  "Cálculo III",
                        "creditos":  4,
                        "grupoId":  "eg",
                        "prerequisitos":  [
@@ -85,7 +132,7 @@
                    {
                        "codigo":  "ETI101",
                        "id":  "eg09",
-                       "nombre":  "Ã‰tica",
+                       "nombre":  "Ética",
                        "creditos":  3,
                        "grupoId":  "eg",
                        "abreviatura":  "ETI",
@@ -94,7 +141,7 @@
                    {
                        "codigo":  "TEOL102",
                        "id":  "eg10",
-                       "nombre":  "TeologÃ­a II",
+                       "nombre":  "Teología II",
                        "creditos":  3,
                        "grupoId":  "eg",
                        "prerequisitos":  [
@@ -106,7 +153,7 @@
                    {
                        "codigo":  "INF101",
                        "id":  "ee01",
-                       "nombre":  "ProgramaciÃ³n I",
+                       "nombre":  "Programación I",
                        "creditos":  4,
                        "grupoId":  "ee",
                        "abreviatura":  "PRG I",
@@ -124,7 +171,7 @@
                    {
                        "codigo":  "INF103",
                        "id":  "ee03",
-                       "nombre":  "IntroducciÃ³n a Sistemas",
+                       "nombre":  "Introducción a Sistemas",
                        "creditos":  2,
                        "grupoId":  "ee",
                        "abreviatura":  "INT SIS",
@@ -133,7 +180,7 @@
                    {
                        "codigo":  "INF201",
                        "id":  "ee04",
-                       "nombre":  "ProgramaciÃ³n II",
+                       "nombre":  "Programación II",
                        "creditos":  4,
                        "grupoId":  "ee",
                        "prerequisitos":  [
@@ -145,7 +192,7 @@
                    {
                        "codigo":  "MAT203",
                        "id":  "ee05",
-                       "nombre":  "MatemÃ¡tica Discreta",
+                       "nombre":  "Matemática Discreta",
                        "creditos":  4,
                        "grupoId":  "ee",
                        "abreviatura":  "MAT DISC",
@@ -154,7 +201,7 @@
                    {
                        "codigo":  "INF202",
                        "id":  "ee06",
-                       "nombre":  "Ãlgebra Lineal",
+                       "nombre":  "Álgebra Lineal",
                        "creditos":  3,
                        "grupoId":  "ee",
                        "prerequisitos":  [
@@ -199,7 +246,7 @@
                    {
                        "codigo":  "INF304",
                        "id":  "ee10",
-                       "nombre":  "EstadÃ­stica y Probabilidades",
+                       "nombre":  "Estadística y Probabilidades",
                        "creditos":  3,
                        "grupoId":  "ee",
                        "abreviatura":  "EST",
@@ -242,16 +289,16 @@
                    {
                        "codigo":  "INF404",
                        "id":  "ee14",
-                       "nombre":  "AnÃ¡lisis de Sistemas",
+                       "nombre":  "Análisis de Sistemas",
                        "creditos":  3,
                        "grupoId":  "ee",
-                       "abreviatura":  "ANÃLISIS",
+                       "abreviatura":  "ANÁLISIS",
                        "ciclo":  4
                    },
                    {
                        "codigo":  "INF501",
                        "id":  "ee15",
-                       "nombre":  "IngenierÃ­a de Software I",
+                       "nombre":  "Ingeniería de Software I",
                        "creditos":  4,
                        "grupoId":  "ee",
                        "prerequisitos":  [
@@ -275,7 +322,7 @@
                    {
                        "codigo":  "INF503",
                        "id":  "ee17",
-                       "nombre":  "Patrones de DiseÃ±o",
+                       "nombre":  "Patrones de Diseño",
                        "creditos":  3,
                        "grupoId":  "ee",
                        "prerequisitos":  [
@@ -287,7 +334,7 @@
                    {
                        "codigo":  "INF601",
                        "id":  "ee18",
-                       "nombre":  "IngenierÃ­a de Software II",
+                       "nombre":  "Ingeniería de Software II",
                        "creditos":  4,
                        "grupoId":  "ee",
                        "prerequisitos":  [
@@ -299,7 +346,7 @@
                    {
                        "codigo":  "INF602",
                        "id":  "ee19",
-                       "nombre":  "InvestigaciÃ³n de Operaciones",
+                       "nombre":  "Investigación de Operaciones",
                        "creditos":  3,
                        "grupoId":  "ee",
                        "abreviatura":  "INV OP",
@@ -308,7 +355,7 @@
                    {
                        "codigo":  "INF603",
                        "id":  "ee20",
-                       "nombre":  "Seguridad InformÃ¡tica",
+                       "nombre":  "Seguridad Informática",
                        "creditos":  3,
                        "grupoId":  "ee",
                        "prerequisitos":  [
@@ -320,7 +367,7 @@
                    {
                        "codigo":  "INF701",
                        "id":  "ee21",
-                       "nombre":  "GestiÃ³n de Proyectos",
+                       "nombre":  "Gestión de Proyectos",
                        "creditos":  3,
                        "grupoId":  "ee",
                        "prerequisitos":  [
@@ -357,7 +404,7 @@
                    {
                        "codigo":  "INF801",
                        "id":  "ee24",
-                       "nombre":  "Emprendimiento TecnolÃ³gico",
+                       "nombre":  "Emprendimiento Tecnológico",
                        "creditos":  3,
                        "grupoId":  "ee",
                        "abreviatura":  "EMP",
@@ -366,10 +413,10 @@
                    {
                        "codigo":  "INF802",
                        "id":  "ee25",
-                       "nombre":  "Ã‰tica Profesional",
+                       "nombre":  "Ética Profesional",
                        "creditos":  2,
                        "grupoId":  "ee",
-                       "abreviatura":  "Ã‰T PROF",
+                       "abreviatura":  "ÉT PROF",
                        "ciclo":  8
                    },
                    {
@@ -387,7 +434,7 @@
                    {
                        "codigo":  "EPI102",
                        "id":  "eep02",
-                       "nombre":  "Desarrollo MÃ³vil I",
+                       "nombre":  "Desarrollo Móvil I",
                        "creditos":  3,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -447,7 +494,7 @@
                    {
                        "codigo":  "EPI205",
                        "id":  "eep07",
-                       "nombre":  "Desarrollo MÃ³vil II",
+                       "nombre":  "Desarrollo Móvil II",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -459,7 +506,7 @@
                    {
                        "codigo":  "EPI301",
                        "id":  "eep08",
-                       "nombre":  "ComputaciÃ³n en la Nube",
+                       "nombre":  "Computación en la Nube",
                        "creditos":  3,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -519,19 +566,19 @@
                    {
                        "codigo":  "EPI401",
                        "id":  "eep13",
-                       "nombre":  "VisiÃ³n por Computador",
+                       "nombre":  "Visión por Computador",
                        "creditos":  3,
                        "grupoId":  "eep",
                        "prerequisitos":  [
                                              "eep06"
                                          ],
-                       "abreviatura":  "VISIÃ“N",
+                       "abreviatura":  "VISIÓN",
                        "ciclo":  8
                    },
                    {
                        "codigo":  "EPI402",
                        "id":  "eep14",
-                       "nombre":  "Blockchain y CriptografÃ­a",
+                       "nombre":  "Blockchain y Criptografía",
                        "creditos":  3,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -543,7 +590,7 @@
                    {
                        "codigo":  "EPI403",
                        "id":  "eep15",
-                       "nombre":  "DiseÃ±o UX/UI",
+                       "nombre":  "Diseño UX/UI",
                        "creditos":  3,
                        "grupoId":  "eep",
                        "abreviatura":  "UX/UI",
@@ -561,7 +608,7 @@
                    {
                        "codigo":  "EPI502",
                        "id":  "eep17",
-                       "nombre":  "RobÃ³tica",
+                       "nombre":  "Robótica",
                        "creditos":  3,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -612,7 +659,7 @@
                    {
                        "codigo":  "ART101",
                        "id":  "aex02",
-                       "nombre":  "Actividad Cultural/ArtÃ­stica",
+                       "nombre":  "Actividad Cultural/Artística",
                        "creditos":  2,
                        "grupoId":  "aex",
                        "abreviatura":  "ART",
@@ -630,14 +677,11 @@
                    {
                        "codigo":  "PPP101",
                        "id":  "ppp01",
-                       "nombre":  "PrÃ¡cticas Preprofesionales",
+                       "nombre":  "Prácticas Preprofesionales",
                        "creditos":  8,
                        "grupoId":  "ppp",
                        "abreviatura":  "PPP",
                        "ciclo":  9
                    }
-               ],
-    "grupos":  [
-
                ]
 }

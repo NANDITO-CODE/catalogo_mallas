@@ -1,10 +1,57 @@
-﻿{
+{
+    "facultad":  "Ciencias Contables y Financieras",
+    "id":  "contabilidad_unsaac_2027",
     "nombre":  "Contabilidad",
+    "universidad":  "UNSAAC",
+    "ciclos":  10,
+    "planAnio":  2027,
+    "grupos":  [
+                   {
+                       "id":  "eg",
+                       "nombre":  "Estudios Generales",
+                       "color":  "#3E6B2E",
+                       "minCursos":  11,
+                       "minCreditos":  36,
+                       "abreviatura":  "EG"
+                   },
+                   {
+                       "id":  "ee",
+                       "nombre":  "Estudios Específicos",
+                       "color":  "#8FC58A",
+                       "minCursos":  4,
+                       "minCreditos":  15,
+                       "abreviatura":  "EE"
+                   },
+                   {
+                       "id":  "eep",
+                       "nombre":  "Estudios de Especialidad",
+                       "color":  "#C9B8E8",
+                       "minCursos":  40,
+                       "minCreditos":  152,
+                       "abreviatura":  "EEP"
+                   },
+                   {
+                       "id":  "aex",
+                       "nombre":  "Actividades Extracurriculares",
+                       "color":  "#E8C896",
+                       "minCursos":  3,
+                       "minCreditos":  8,
+                       "abreviatura":  "AEX"
+                   },
+                   {
+                       "id":  "ppp",
+                       "nombre":  "Prácticas Preprofesionales",
+                       "color":  "#E8B8C9",
+                       "minCursos":  2,
+                       "minCreditos":  8,
+                       "abreviatura":  "PPP"
+                   }
+               ],
     "cursos":  [
                    {
                        "codigo":  "LC901",
                        "id":  "eg-c701",
-                       "nombre":  "RedacciÃ³n de Textos",
+                       "nombre":  "Redacción de Textos",
                        "creditos":  4,
                        "grupoId":  "eg",
                        "abreviatura":  "RED TXT",
@@ -13,7 +60,7 @@
                    {
                        "codigo":  "ME901",
                        "id":  "eg-c702",
-                       "nombre":  "MatemÃ¡tica I",
+                       "nombre":  "Matemática I",
                        "creditos":  4,
                        "grupoId":  "eg",
                        "abreviatura":  "MAT I",
@@ -22,7 +69,7 @@
                    {
                        "codigo":  "FP901",
                        "id":  "eg-c703",
-                       "nombre":  "FilosofÃ­a y Ã‰tica",
+                       "nombre":  "Filosofía y Ética",
                        "creditos":  3,
                        "grupoId":  "eg",
                        "abreviatura":  "FIL",
@@ -31,7 +78,7 @@
                    {
                        "codigo":  "ED901",
                        "id":  "eg-c704",
-                       "nombre":  "Estrategias de Aprendizaje AutÃ³nomo",
+                       "nombre":  "Estrategias de Aprendizaje Autónomo",
                        "creditos":  4,
                        "grupoId":  "eg",
                        "abreviatura":  "EAA",
@@ -40,7 +87,7 @@
                    {
                        "codigo":  "DR901",
                        "id":  "eg-c705",
-                       "nombre":  "ConstituciÃ³n PolÃ­tica y Derechos Humanos",
+                       "nombre":  "Constitución Política y Derechos Humanos",
                        "creditos":  3,
                        "grupoId":  "eg",
                        "abreviatura":  "CONST",
@@ -67,7 +114,7 @@
                    {
                        "codigo":  "ME174",
                        "id":  "eg-c708",
-                       "nombre":  "MatemÃ¡tica II",
+                       "nombre":  "Matemática II",
                        "creditos":  4,
                        "grupoId":  "eg",
                        "prerequisitos":  [
@@ -79,7 +126,7 @@
                    {
                        "codigo":  "CO116",
                        "id":  "ee-c701",
-                       "nombre":  "DocumentaciÃ³n Comercial y Financiera",
+                       "nombre":  "Documentación Comercial y Financiera",
                        "creditos":  4,
                        "grupoId":  "ee",
                        "abreviatura":  "DOC COM",
@@ -88,7 +135,7 @@
                    {
                        "codigo":  "IF902",
                        "id":  "eg-c709",
-                       "nombre":  "TecnologÃ­as de la InformaciÃ³n",
+                       "nombre":  "Tecnologías de la Información",
                        "creditos":  3,
                        "grupoId":  "eg",
                        "abreviatura":  "TI",
@@ -106,7 +153,7 @@
                    {
                        "codigo":  "EC902",
                        "id":  "eg-c711",
-                       "nombre":  "IntroducciÃ³n a la EconomÃ­a",
+                       "nombre":  "Introducción a la Economía",
                        "creditos":  4,
                        "grupoId":  "eg",
                        "abreviatura":  "INT ECO",
@@ -127,7 +174,7 @@
                    {
                        "codigo":  "CO301",
                        "id":  "eep-c702",
-                       "nombre":  "CÃ¡lculo Financiero",
+                       "nombre":  "Cálculo Financiero",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -139,7 +186,7 @@
                    {
                        "codigo":  "CO115",
                        "id":  "eep-c703",
-                       "nombre":  "TeorÃ­a Contable",
+                       "nombre":  "Teoría Contable",
                        "creditos":  3,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -160,7 +207,7 @@
                    {
                        "codigo":  "AD803",
                        "id":  "ee-c702",
-                       "nombre":  "Fundamentos de AdministraciÃ³n",
+                       "nombre":  "Fundamentos de Administración",
                        "creditos":  4,
                        "grupoId":  "ee",
                        "abreviatura":  "FUND ADM",
@@ -169,7 +216,7 @@
                    {
                        "codigo":  "CO110",
                        "id":  "eep-c705",
-                       "nombre":  "InformÃ¡tica Contable I",
+                       "nombre":  "Informática Contable I",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -193,7 +240,7 @@
                    {
                        "codigo":  "ME684",
                        "id":  "ee-c703",
-                       "nombre":  "EstadÃ­stica",
+                       "nombre":  "Estadística",
                        "creditos":  4,
                        "grupoId":  "ee",
                        "prerequisitos":  [
@@ -205,7 +252,7 @@
                    {
                        "codigo":  "CO201",
                        "id":  "eep-c707",
-                       "nombre":  "TributaciÃ³n Contable I",
+                       "nombre":  "Tributación Contable I",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -217,7 +264,7 @@
                    {
                        "codigo":  "ED002",
                        "id":  "aex-c701",
-                       "nombre":  "Actividades ArtÃ­sticas",
+                       "nombre":  "Actividades Artísticas",
                        "creditos":  2,
                        "grupoId":  "aex",
                        "abreviatura":  "ACT ART",
@@ -226,7 +273,7 @@
                    {
                        "codigo":  "CO106",
                        "id":  "eep-c708",
-                       "nombre":  "Sistemas Administrativos PÃºblicos",
+                       "nombre":  "Sistemas Administrativos Públicos",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -238,7 +285,7 @@
                    {
                        "codigo":  "CO111",
                        "id":  "eep-c709",
-                       "nombre":  "InformÃ¡tica Contable II",
+                       "nombre":  "Informática Contable II",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -274,7 +321,7 @@
                    {
                        "codigo":  "CO202",
                        "id":  "eep-c712",
-                       "nombre":  "TributaciÃ³n Contable II",
+                       "nombre":  "Tributación Contable II",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -286,7 +333,7 @@
                    {
                        "codigo":  "EC120",
                        "id":  "ee-c704",
-                       "nombre":  "MicroeconomÃ­a",
+                       "nombre":  "Microeconomía",
                        "creditos":  3,
                        "grupoId":  "ee",
                        "prerequisitos":  [
@@ -298,7 +345,7 @@
                    {
                        "codigo":  "CO107",
                        "id":  "eep-c713",
-                       "nombre":  "Finanzas PÃºblicas",
+                       "nombre":  "Finanzas Públicas",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "abreviatura":  "FIN PUB",
@@ -307,7 +354,7 @@
                    {
                        "codigo":  "CO121",
                        "id":  "eep-c714",
-                       "nombre":  "DeontologÃ­a Profesional",
+                       "nombre":  "Deontología Profesional",
                        "creditos":  3,
                        "grupoId":  "eep",
                        "abreviatura":  "DEON",
@@ -325,7 +372,7 @@
                    {
                        "codigo":  "CO303",
                        "id":  "eep-c716",
-                       "nombre":  "PreparaciÃ³n y PresentaciÃ³n de InformaciÃ³n Financiera",
+                       "nombre":  "Preparación y Presentación de Información Financiera",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -337,7 +384,7 @@
                    {
                        "codigo":  "CO203",
                        "id":  "eep-c717",
-                       "nombre":  "TributaciÃ³n Nacional",
+                       "nombre":  "Tributación Nacional",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -361,7 +408,7 @@
                    {
                        "codigo":  "CO108",
                        "id":  "eep-c719",
-                       "nombre":  "Contabilidad PÃºblica I",
+                       "nombre":  "Contabilidad Pública I",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -373,7 +420,7 @@
                    {
                        "codigo":  "CO117",
                        "id":  "eep-c720",
-                       "nombre":  "MetodologÃ­a de la InvestigaciÃ³n",
+                       "nombre":  "Metodología de la Investigación",
                        "creditos":  3,
                        "grupoId":  "eep",
                        "abreviatura":  "MET INV",
@@ -400,13 +447,13 @@
                    {
                        "codigo":  "CO304",
                        "id":  "eep-c723",
-                       "nombre":  "AnÃ¡lisis de Estados Financieros",
+                       "nombre":  "Análisis de Estados Financieros",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
                                              "eep-c716"
                                          ],
-                       "abreviatura":  "ANÃL EF",
+                       "abreviatura":  "ANÁL EF",
                        "ciclo":  7
                    },
                    {
@@ -433,7 +480,7 @@
                    {
                        "codigo":  "CO109",
                        "id":  "eep-c726",
-                       "nombre":  "Contabilidad PÃºblica II",
+                       "nombre":  "Contabilidad Pública II",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -472,7 +519,7 @@
                    {
                        "codigo":  "CO502",
                        "id":  "eep-c729",
-                       "nombre":  "AuditorÃ­a Integral I",
+                       "nombre":  "Auditoría Integral I",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -484,7 +531,7 @@
                    {
                        "codigo":  "CO403",
                        "id":  "eep-c730",
-                       "nombre":  "Contabilidad de GestiÃ³n I",
+                       "nombre":  "Contabilidad de Gestión I",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -496,7 +543,7 @@
                    {
                        "codigo":  "CO113",
                        "id":  "eep-c731",
-                       "nombre":  "Contabilidad Computarizada PÃºblica I",
+                       "nombre":  "Contabilidad Computarizada Pública I",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -508,7 +555,7 @@
                    {
                        "codigo":  "CO001",
                        "id":  "aex-c703",
-                       "nombre":  "ProyecciÃ³n Social Contable",
+                       "nombre":  "Proyección Social Contable",
                        "creditos":  3,
                        "grupoId":  "aex",
                        "abreviatura":  "PROY SOC",
@@ -538,7 +585,7 @@
                    {
                        "codigo":  "CO503",
                        "id":  "eep-c734",
-                       "nombre":  "AuditorÃ­a Integral II",
+                       "nombre":  "Auditoría Integral II",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -559,7 +606,7 @@
                    {
                        "codigo":  "CO114",
                        "id":  "eep-c736",
-                       "nombre":  "Contabilidad Computarizada PÃºblica II",
+                       "nombre":  "Contabilidad Computarizada Pública II",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -571,7 +618,7 @@
                    {
                        "codigo":  "PP001",
                        "id":  "ppp-c701",
-                       "nombre":  "PrÃ¡ctica Pre Profesional I",
+                       "nombre":  "Práctica Pre Profesional I",
                        "creditos":  4,
                        "grupoId":  "ppp",
                        "abreviatura":  "PPP I",
@@ -589,7 +636,7 @@
                    {
                        "codigo":  "EC123",
                        "id":  "eep-c738",
-                       "nombre":  "ElaboraciÃ³n de Proyectos",
+                       "nombre":  "Elaboración de Proyectos",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -622,7 +669,7 @@
                    {
                        "codigo":  "CO403B",
                        "id":  "eep-c741",
-                       "nombre":  "Contabilidad de GestiÃ³n II",
+                       "nombre":  "Contabilidad de Gestión II",
                        "creditos":  4,
                        "grupoId":  "eep",
                        "prerequisitos":  [
@@ -634,7 +681,7 @@
                    {
                        "codigo":  "PP002",
                        "id":  "ppp-c702",
-                       "nombre":  "PrÃ¡ctica Pre Profesional II",
+                       "nombre":  "Práctica Pre Profesional II",
                        "creditos":  4,
                        "grupoId":  "ppp",
                        "prerequisitos":  [
@@ -643,8 +690,5 @@
                        "abreviatura":  "PPP II",
                        "ciclo":  10
                    }
-               ],
-    "grupos":  [
-
                ]
 }
