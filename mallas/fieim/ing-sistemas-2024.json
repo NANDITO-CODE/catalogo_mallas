@@ -1,0 +1,643 @@
+﻿{
+    "nombre":  "Ing. de Sistemas",
+    "cursos":  [
+                   {
+                       "codigo":  "MAT101",
+                       "id":  "eg01",
+                       "nombre":  "CÃ¡lculo I",
+                       "creditos":  4,
+                       "grupoId":  "eg",
+                       "abreviatura":  "CAL I",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "COM101",
+                       "id":  "eg02",
+                       "nombre":  "ComunicaciÃ³n I",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "COM I",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "FIL101",
+                       "id":  "eg03",
+                       "nombre":  "FilosofÃ­a",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "FIL",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "MAT102",
+                       "id":  "eg04",
+                       "nombre":  "CÃ¡lculo II",
+                       "creditos":  4,
+                       "grupoId":  "eg",
+                       "prerequisitos":  [
+                                             "eg01"
+                                         ],
+                       "abreviatura":  "CAL II",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "FIS101",
+                       "id":  "eg05",
+                       "nombre":  "FÃ­sica I",
+                       "creditos":  4,
+                       "grupoId":  "eg",
+                       "abreviatura":  "FIS I",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "COM102",
+                       "id":  "eg06",
+                       "nombre":  "ComunicaciÃ³n II",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "prerequisitos":  [
+                                             "eg02"
+                                         ],
+                       "abreviatura":  "COM II",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "TEOL101",
+                       "id":  "eg07",
+                       "nombre":  "TeologÃ­a I",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "TEOL",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "MAT201",
+                       "id":  "eg08",
+                       "nombre":  "CÃ¡lculo III",
+                       "creditos":  4,
+                       "grupoId":  "eg",
+                       "prerequisitos":  [
+                                             "eg04"
+                                         ],
+                       "abreviatura":  "CAL III",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "ETI101",
+                       "id":  "eg09",
+                       "nombre":  "Ã‰tica",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "ETI",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "TEOL102",
+                       "id":  "eg10",
+                       "nombre":  "TeologÃ­a II",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "prerequisitos":  [
+                                             "eg07"
+                                         ],
+                       "abreviatura":  "TEOL II",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "INF101",
+                       "id":  "ee01",
+                       "nombre":  "ProgramaciÃ³n I",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "abreviatura":  "PRG I",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "INF102",
+                       "id":  "ee02",
+                       "nombre":  "Arquitectura de Computadoras",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "abreviatura":  "ARQ COMP",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "INF103",
+                       "id":  "ee03",
+                       "nombre":  "IntroducciÃ³n a Sistemas",
+                       "creditos":  2,
+                       "grupoId":  "ee",
+                       "abreviatura":  "INT SIS",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "INF201",
+                       "id":  "ee04",
+                       "nombre":  "ProgramaciÃ³n II",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee01"
+                                         ],
+                       "abreviatura":  "PRG II",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "MAT203",
+                       "id":  "ee05",
+                       "nombre":  "MatemÃ¡tica Discreta",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "abreviatura":  "MAT DISC",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "INF202",
+                       "id":  "ee06",
+                       "nombre":  "Ãlgebra Lineal",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "eg04"
+                                         ],
+                       "abreviatura":  "ALG LIN",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "INF301",
+                       "id":  "ee07",
+                       "nombre":  "Estructura de Datos",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee04"
+                                         ],
+                       "abreviatura":  "ED",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "INF302",
+                       "id":  "ee08",
+                       "nombre":  "Bases de Datos I",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "abreviatura":  "BD I",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "INF303",
+                       "id":  "ee09",
+                       "nombre":  "Sistemas Operativos",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee02"
+                                         ],
+                       "abreviatura":  "SO",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "INF304",
+                       "id":  "ee10",
+                       "nombre":  "EstadÃ­stica y Probabilidades",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "abreviatura":  "EST",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "INF401",
+                       "id":  "ee11",
+                       "nombre":  "Algoritmos",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee07",
+                                             "ee05"
+                                         ],
+                       "abreviatura":  "ALG",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "INF402",
+                       "id":  "ee12",
+                       "nombre":  "Bases de Datos II",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee08"
+                                         ],
+                       "abreviatura":  "BD II",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "INF403",
+                       "id":  "ee13",
+                       "nombre":  "Redes y Comunicaciones",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "abreviatura":  "REDES",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "INF404",
+                       "id":  "ee14",
+                       "nombre":  "AnÃ¡lisis de Sistemas",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "abreviatura":  "ANÃLISIS",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "INF501",
+                       "id":  "ee15",
+                       "nombre":  "IngenierÃ­a de Software I",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee14"
+                                         ],
+                       "abreviatura":  "ING SW",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "INF502",
+                       "id":  "ee16",
+                       "nombre":  "Sistemas Distribuidos",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee09"
+                                         ],
+                       "abreviatura":  "SIS DIST",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "INF503",
+                       "id":  "ee17",
+                       "nombre":  "Patrones de DiseÃ±o",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee11"
+                                         ],
+                       "abreviatura":  "PATRONES",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "INF601",
+                       "id":  "ee18",
+                       "nombre":  "IngenierÃ­a de Software II",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee15"
+                                         ],
+                       "abreviatura":  "ING SW II",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "INF602",
+                       "id":  "ee19",
+                       "nombre":  "InvestigaciÃ³n de Operaciones",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "abreviatura":  "INV OP",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "INF603",
+                       "id":  "ee20",
+                       "nombre":  "Seguridad InformÃ¡tica",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee13"
+                                         ],
+                       "abreviatura":  "SEG",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "INF701",
+                       "id":  "ee21",
+                       "nombre":  "GestiÃ³n de Proyectos",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee18"
+                                         ],
+                       "abreviatura":  "GEST PROY",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "INF702",
+                       "id":  "ee22",
+                       "nombre":  "Arquitectura de Software",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee17"
+                                         ],
+                       "abreviatura":  "ARQ SW",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "INF703",
+                       "id":  "ee23",
+                       "nombre":  "Compiladores",
+                       "creditos":  4,
+                       "grupoId":  "ee",
+                       "prerequisitos":  [
+                                             "ee11",
+                                             "ee02"
+                                         ],
+                       "abreviatura":  "COMPIL",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "INF801",
+                       "id":  "ee24",
+                       "nombre":  "Emprendimiento TecnolÃ³gico",
+                       "creditos":  3,
+                       "grupoId":  "ee",
+                       "abreviatura":  "EMP",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "INF802",
+                       "id":  "ee25",
+                       "nombre":  "Ã‰tica Profesional",
+                       "creditos":  2,
+                       "grupoId":  "ee",
+                       "abreviatura":  "Ã‰T PROF",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "EPI101",
+                       "id":  "eep01",
+                       "nombre":  "Desarrollo Web I",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "ee04"
+                                         ],
+                       "abreviatura":  "WEB I",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "EPI102",
+                       "id":  "eep02",
+                       "nombre":  "Desarrollo MÃ³vil I",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "ee04"
+                                         ],
+                       "abreviatura":  "MOV I",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "EPI201",
+                       "id":  "eep03",
+                       "nombre":  "Desarrollo Web II",
+                       "creditos":  4,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "eep01"
+                                         ],
+                       "abreviatura":  "WEB II",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "EPI202",
+                       "id":  "eep04",
+                       "nombre":  "Bases de Datos Avanzadas",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "ee12"
+                                         ],
+                       "abreviatura":  "BD AV",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "EPI203",
+                       "id":  "eep05",
+                       "nombre":  "Inteligencia Artificial",
+                       "creditos":  4,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "ee11"
+                                         ],
+                       "abreviatura":  "IA",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "EPI204",
+                       "id":  "eep06",
+                       "nombre":  "Machine Learning",
+                       "creditos":  4,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "eep05"
+                                         ],
+                       "abreviatura":  "ML",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "EPI205",
+                       "id":  "eep07",
+                       "nombre":  "Desarrollo MÃ³vil II",
+                       "creditos":  4,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "eep02"
+                                         ],
+                       "abreviatura":  "MOV II",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "EPI301",
+                       "id":  "eep08",
+                       "nombre":  "ComputaciÃ³n en la Nube",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "ee16"
+                                         ],
+                       "abreviatura":  "CLOUD",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "EPI302",
+                       "id":  "eep09",
+                       "nombre":  "DevOps y CI/CD",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "ee22"
+                                         ],
+                       "abreviatura":  "DEV",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "EPI303",
+                       "id":  "eep10",
+                       "nombre":  "Big Data y Analytics",
+                       "creditos":  4,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "eep06"
+                                         ],
+                       "abreviatura":  "BIG DATA",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "EPI304",
+                       "id":  "eep11",
+                       "nombre":  "Internet de las Cosas",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "ee13"
+                                         ],
+                       "abreviatura":  "IOT",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "EPI305",
+                       "id":  "eep12",
+                       "nombre":  "Procesamiento de Lenguaje Natural",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "eep06"
+                                         ],
+                       "abreviatura":  "NLP",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "EPI401",
+                       "id":  "eep13",
+                       "nombre":  "VisiÃ³n por Computador",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "eep06"
+                                         ],
+                       "abreviatura":  "VISIÃ“N",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "EPI402",
+                       "id":  "eep14",
+                       "nombre":  "Blockchain y CriptografÃ­a",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "ee20"
+                                         ],
+                       "abreviatura":  "BLOCK",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "EPI403",
+                       "id":  "eep15",
+                       "nombre":  "DiseÃ±o UX/UI",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "abreviatura":  "UX/UI",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "EPI501",
+                       "id":  "eep16",
+                       "nombre":  "Desarrollo de Videojuegos",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "abreviatura":  "GAME",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "EPI502",
+                       "id":  "eep17",
+                       "nombre":  "RobÃ³tica",
+                       "creditos":  3,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "ee06"
+                                         ],
+                       "abreviatura":  "ROB",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "EPI601",
+                       "id":  "eep18",
+                       "nombre":  "Tesis I",
+                       "creditos":  4,
+                       "grupoId":  "eep",
+                       "abreviatura":  "TESIS I",
+                       "ciclo":  9
+                   },
+                   {
+                       "codigo":  "EPI602",
+                       "id":  "eep19",
+                       "nombre":  "Tesis II",
+                       "creditos":  4,
+                       "grupoId":  "eep",
+                       "prerequisitos":  [
+                                             "eep18"
+                                         ],
+                       "abreviatura":  "TESIS II",
+                       "ciclo":  10
+                   },
+                   {
+                       "codigo":  "EPI603",
+                       "id":  "eep20",
+                       "nombre":  "Proyecto Integrador",
+                       "creditos":  4,
+                       "grupoId":  "eep",
+                       "abreviatura":  "PROY",
+                       "ciclo":  10
+                   },
+                   {
+                       "codigo":  "DEP101",
+                       "id":  "aex01",
+                       "nombre":  "Actividad Deportiva I",
+                       "creditos":  2,
+                       "grupoId":  "aex",
+                       "abreviatura":  "DEP I",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "ART101",
+                       "id":  "aex02",
+                       "nombre":  "Actividad Cultural/ArtÃ­stica",
+                       "creditos":  2,
+                       "grupoId":  "aex",
+                       "abreviatura":  "ART",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "DEP102",
+                       "id":  "aex03",
+                       "nombre":  "Actividad Deportiva II",
+                       "creditos":  2,
+                       "grupoId":  "aex",
+                       "abreviatura":  "DEP II",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "PPP101",
+                       "id":  "ppp01",
+                       "nombre":  "PrÃ¡cticas Preprofesionales",
+                       "creditos":  8,
+                       "grupoId":  "ppp",
+                       "abreviatura":  "PPP",
+                       "ciclo":  9
+                   }
+               ],
+    "grupos":  [
+
+               ]
+}

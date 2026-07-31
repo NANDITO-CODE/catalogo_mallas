@@ -1,0 +1,521 @@
+﻿{
+  "version": 1,
+  "updatedAt": "2026-07-31",
+  "universidades": [
+    {
+      "id": "unsaac",
+      "nombre": "Universidad Nacional de San Antonio Abad del Cusco",
+      "codigo": "UNSAAC",
+      "pais": "PerÃº",
+      "region": "Cusco",
+      "mallasBaseUrl": "https://raw.githubusercontent.com/NANDITO-CODE/catalogo_mallas/master/mallas",
+      "facultades": [
+        {
+          "id": "faz",
+          "nombre": "Facultad de AgronomÃ­a y Zootecnia",
+          "abreviatura": "FAZ",
+          "escuelas": [
+            {
+              "id": "agronomia",
+              "nombre": "Escuela Profesional de AgronomÃ­a",
+              "abreviatura": "AGR",
+              "mallas": [
+                { "id": "agronomia-unsaac", "planAnio": 2024, "filename": "faz/agronomia-2024.json" }
+              ]
+            },
+            {
+              "id": "zootecnia",
+              "nombre": "Escuela Profesional de Zootecnia",
+              "abreviatura": "ZOO",
+              "mallas": [
+                { "id": "zootecnia-unsaac", "planAnio": 2024, "filename": "faz/zootecnia-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-forestal-puerto-maldonado",
+              "nombre": "Escuela Profesional de IngenierÃ­a Forestal (Puerto Maldonado)",
+              "abreviatura": "FOR",
+              "filial": "Puerto Maldonado",
+              "mallas": [
+                { "id": "ing-forestal-unsaac-pm", "planAnio": 2024, "filename": "faz/ing-forestal-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-agropecuaria-andahuaylas",
+              "nombre": "Escuela Profesional de IngenierÃ­a Agropecuaria (Andahuaylas)",
+              "abreviatura": "IAP",
+              "filial": "Andahuaylas",
+              "mallas": [
+                { "id": "ing-agropecuaria-unsaac-and", "planAnio": 2024, "filename": "faz/ing-agropecuaria-andahuaylas-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-agropecuaria-santo-tomas",
+              "nombre": "Escuela Profesional de IngenierÃ­a Agropecuaria (Santo TomÃ¡s)",
+              "abreviatura": "IAP",
+              "filial": "Santo TomÃ¡s",
+              "mallas": [
+                { "id": "ing-agropecuaria-unsaac-st", "planAnio": 2024, "filename": "faz/ing-agropecuaria-santotomas-2024.json" }
+              ]
+            },
+            {
+              "id": "med-veterinaria-sicuani",
+              "nombre": "Escuela Profesional de Medicina Veterinaria (Sicuani)",
+              "abreviatura": "MVZ",
+              "filial": "Sicuani",
+              "mallas": [
+                { "id": "med-veterinaria-unsaac-sic", "planAnio": 2024, "filename": "faz/med-veterinaria-sicuani-2024.json" }
+              ]
+            },
+            {
+              "id": "med-veterinaria-espinar",
+              "nombre": "Escuela Profesional de Medicina Veterinaria (Espinar)",
+              "abreviatura": "MVZ",
+              "filial": "Espinar",
+              "mallas": [
+                { "id": "med-veterinaria-unsaac-esp", "planAnio": 2024, "filename": "faz/med-veterinaria-espinar-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fat",
+          "nombre": "Facultad de AdministraciÃ³n y Turismo",
+          "abreviatura": "FAT",
+          "escuelas": [
+            {
+              "id": "ciencias-administrativas",
+              "nombre": "Escuela Profesional de Ciencias Administrativas (AdministraciÃ³n)",
+              "abreviatura": "ADM",
+              "mallas": [
+                { "id": "administracion-unsaac", "planAnio": 2024, "filename": "fat/administracion-2024.json" }
+              ]
+            },
+            {
+              "id": "turismo",
+              "nombre": "Escuela Profesional de Turismo",
+              "abreviatura": "TUR",
+              "mallas": [
+                { "id": "turismo-unsaac", "planAnio": 2024, "filename": "fat/turismo-2024.json" }
+              ]
+            },
+            {
+              "id": "ecoturismo",
+              "nombre": "Escuela Profesional de Ecoturismo",
+              "abreviatura": "ECT",
+              "mallas": [
+                { "id": "ecoturismo-unsaac", "planAnio": 2024, "filename": "fat/ecoturismo-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "faap",
+          "nombre": "Facultad de Arquitectura y Artes PlÃ¡sticas",
+          "abreviatura": "FAAP",
+          "escuelas": [
+            {
+              "id": "arquitectura-urbanismo",
+              "nombre": "Escuela Profesional de Arquitectura y Urbanismo",
+              "abreviatura": "ARQ",
+              "mallas": [
+                { "id": "arquitectura-unsaac", "planAnio": 2024, "filename": "faap/arquitectura-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fcb",
+          "nombre": "Facultad de Ciencias BiolÃ³gicas",
+          "abreviatura": "FCB",
+          "escuelas": [
+            {
+              "id": "biologia",
+              "nombre": "Escuela Profesional de BiologÃ­a",
+              "abreviatura": "BIO",
+              "mallas": [
+                { "id": "biologia-unsaac", "planAnio": 2024, "filename": "fcb/biologia-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fccf",
+          "nombre": "Facultad de Ciencias Contables y Financieras",
+          "abreviatura": "FCCF",
+          "escuelas": [
+            {
+              "id": "contabilidad",
+              "nombre": "Escuela Profesional de Contabilidad",
+              "abreviatura": "CON",
+              "mallas": [
+                { "id": "contabilidad-unsaac", "planAnio": 2024, "filename": "fccf/contabilidad-2024.json" },
+                { "id": "contabilidad-unsaac-2027", "planAnio": 2027, "filename": "fccf/contabilidad-2027.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fcs",
+          "nombre": "Facultad de Ciencias de la Salud",
+          "abreviatura": "FCS",
+          "escuelas": [
+            {
+              "id": "farmacia-bioquimica",
+              "nombre": "Escuela Profesional de Farmacia y BioquÃ­mica",
+              "abreviatura": "FAR",
+              "mallas": [
+                { "id": "farmacia-unsaac", "planAnio": 2024, "filename": "fcs/farmacia-2024.json" }
+              ]
+            },
+            {
+              "id": "obstetricia-andahuaylas",
+              "nombre": "Escuela Profesional de Obstetricia (Andahuaylas)",
+              "abreviatura": "OBS",
+              "filial": "Andahuaylas",
+              "mallas": [
+                { "id": "obstetricia-unsaac-and", "planAnio": 2024, "filename": "fcs/obstetricia-andahuaylas-2024.json" }
+              ]
+            },
+            {
+              "id": "psicologia",
+              "nombre": "Escuela Profesional de PsicologÃ­a",
+              "abreviatura": "PSI",
+              "mallas": [
+                { "id": "psicologia-unsaac", "planAnio": 2024, "filename": "fcs/psicologia-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fcqfm",
+          "nombre": "Facultad de Ciencias QuÃ­micas, FÃ­sicas y MatemÃ¡ticas",
+          "abreviatura": "FCQFM",
+          "escuelas": [
+            {
+              "id": "quimica",
+              "nombre": "Escuela Profesional de QuÃ­mica",
+              "abreviatura": "QUI",
+              "mallas": [
+                { "id": "quimica-unsaac", "planAnio": 2024, "filename": "fcqfm/quimica-2024.json" }
+              ]
+            },
+            {
+              "id": "fisica",
+              "nombre": "Escuela Profesional de FÃ­sica",
+              "abreviatura": "FIS",
+              "mallas": [
+                { "id": "fisica-unsaac", "planAnio": 2024, "filename": "fcqfm/fisica-2024.json" }
+              ]
+            },
+            {
+              "id": "matematica",
+              "nombre": "Escuela Profesional de MatemÃ¡tica",
+              "abreviatura": "MAT",
+              "mallas": [
+                { "id": "matematica-unsaac", "planAnio": 2024, "filename": "fcqfm/matematica-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fcsoc",
+          "nombre": "Facultad de Ciencias Sociales",
+          "abreviatura": "FCSOC",
+          "escuelas": [
+            {
+              "id": "antropologia",
+              "nombre": "Escuela Profesional de AntropologÃ­a",
+              "abreviatura": "ANT",
+              "mallas": [
+                { "id": "antropologia-unsaac", "planAnio": 2024, "filename": "fcsoc/antropologia-2024.json" }
+              ]
+            },
+            {
+              "id": "arqueologia",
+              "nombre": "Escuela Profesional de ArqueologÃ­a",
+              "abreviatura": "ARQ",
+              "mallas": [
+                { "id": "arqueologia-unsaac", "planAnio": 2024, "filename": "fcsoc/arqueologia-2024.json" }
+              ]
+            },
+            {
+              "id": "historia",
+              "nombre": "Escuela Profesional de Historia",
+              "abreviatura": "HIS",
+              "mallas": [
+                { "id": "historia-unsaac", "planAnio": 2024, "filename": "fcsoc/historia-2024.json" }
+              ]
+            },
+            {
+              "id": "filosofia",
+              "nombre": "Escuela Profesional de FilosofÃ­a",
+              "abreviatura": "FIL",
+              "mallas": [
+                { "id": "filosofia-unsaac", "planAnio": 2024, "filename": "fcsoc/filosofia-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fcsi",
+          "nombre": "Facultad de ComunicaciÃ³n Social e Idiomas",
+          "abreviatura": "FCSI",
+          "escuelas": [
+            {
+              "id": "ciencias-comunicacion",
+              "nombre": "Escuela Profesional de Ciencias de la ComunicaciÃ³n",
+              "abreviatura": "COM",
+              "mallas": [
+                { "id": "comunicacion-unsaac", "planAnio": 2024, "filename": "fcsi/comunicacion-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fdcp",
+          "nombre": "Facultad de Derecho y Ciencias PolÃ­ticas",
+          "abreviatura": "FDCP",
+          "escuelas": [
+            {
+              "id": "derecho",
+              "nombre": "Escuela Profesional de Derecho",
+              "abreviatura": "DER",
+              "mallas": [
+                { "id": "derecho-unsaac", "planAnio": 2024, "filename": "fdcp/derecho-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fe",
+          "nombre": "Facultad de EconomÃ­a",
+          "abreviatura": "FE",
+          "escuelas": [
+            {
+              "id": "economia",
+              "nombre": "Escuela Profesional de EconomÃ­a",
+              "abreviatura": "ECO",
+              "mallas": [
+                { "id": "economia-unsaac", "planAnio": 2024, "filename": "fe/economia-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fedu",
+          "nombre": "Facultad de EducaciÃ³n",
+          "abreviatura": "FEDU",
+          "escuelas": [
+            {
+              "id": "educacion-secundaria",
+              "nombre": "Escuela Profesional de EducaciÃ³n Secundaria (Especialidades: MatemÃ¡tica y FÃ­sica, Ciencias Naturales, Lengua y Literatura, Ciencias Sociales, EducaciÃ³n FÃ­sica)",
+              "abreviatura": "ED-S",
+              "mallas": [
+                { "id": "educacion-secundaria-unsaac", "planAnio": 2024, "filename": "fedu/educacion-secundaria-2024.json" }
+              ]
+            },
+            {
+              "id": "educacion-primaria",
+              "nombre": "Escuela Profesional de EducaciÃ³n Primaria",
+              "abreviatura": "ED-P",
+              "mallas": [
+                { "id": "educacion-primaria-unsaac", "planAnio": 2024, "filename": "fedu/educacion-primaria-2024.json" }
+              ]
+            },
+            {
+              "id": "educacion-primaria-canlas",
+              "nombre": "Escuela Profesional de EducaciÃ³n Primaria (Filial Canas)",
+              "abreviatura": "ED-P",
+              "filial": "Canas",
+              "mallas": [
+                { "id": "educacion-primaria-unsaac-can", "planAnio": 2024, "filename": "fedu/educacion-primaria-canas-2024.json" }
+              ]
+            },
+            {
+              "id": "educacion-inicial-canlas",
+              "nombre": "Escuela Profesional de EducaciÃ³n Inicial (Filial Canas)",
+              "abreviatura": "ED-I",
+              "filial": "Canas",
+              "mallas": [
+                { "id": "educacion-inicial-unsaac-can", "planAnio": 2024, "filename": "fedu/educacion-inicial-canas-2024.json" }
+              ]
+            },
+            {
+              "id": "educacion-espinar",
+              "nombre": "Escuela Profesional de EducaciÃ³n (Filiales y especialidades descentralizadas en Espinar: MatemÃ¡tica y FÃ­sica, Ciencias Naturales, Primaria)",
+              "abreviatura": "EDU",
+              "filial": "Espinar",
+              "mallas": [
+                { "id": "educacion-espinar-unsaac", "planAnio": 2024, "filename": "fedu/educacion-espinar-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fenf",
+          "nombre": "Facultad de EnfermerÃ­a",
+          "abreviatura": "FENF",
+          "escuelas": [
+            {
+              "id": "enfermeria",
+              "nombre": "Escuela Profesional de EnfermerÃ­a",
+              "abreviatura": "ENF",
+              "mallas": [
+                { "id": "enfermeria-unsaac", "planAnio": 2024, "filename": "fenf/enfermeria-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fic",
+          "nombre": "Facultad de IngenierÃ­a Civil",
+          "abreviatura": "FIC",
+          "escuelas": [
+            {
+              "id": "ing-civil",
+              "nombre": "Escuela Profesional de IngenierÃ­a Civil",
+              "abreviatura": "CIV",
+              "mallas": [
+                { "id": "ing-civil-unsaac", "planAnio": 2024, "filename": "fic/ing-civil-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fieim",
+          "nombre": "Facultad de IngenierÃ­a ElÃ©ctrica, ElectrÃ³nica, InformÃ¡tica y MecÃ¡nica",
+          "abreviatura": "FIEIM",
+          "escuelas": [
+            {
+              "id": "ing-electrica",
+              "nombre": "Escuela Profesional de IngenierÃ­a ElÃ©ctrica",
+              "abreviatura": "IEL",
+              "mallas": [
+                { "id": "ing-electrica-unsaac", "planAnio": 2024, "filename": "fieim/ing-electrica-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-electronica",
+              "nombre": "Escuela Profesional de IngenierÃ­a ElectrÃ³nica",
+              "abreviatura": "IEE",
+              "mallas": [
+                { "id": "ing-electronica-unsaac", "planAnio": 2024, "filename": "fieim/ing-electronica-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-mecanica",
+              "nombre": "Escuela Profesional de IngenierÃ­a MecÃ¡nica",
+              "abreviatura": "IME",
+              "mallas": [
+                { "id": "ing-mecanica-unsaac", "planAnio": 2024, "filename": "fieim/ing-mecanica-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-informatica-sistemas",
+              "nombre": "Escuela Profesional de IngenierÃ­a InformÃ¡tica y de Sistemas",
+              "abreviatura": "IIS",
+              "mallas": [
+                { "id": "ing-sistemas-unsaac", "planAnio": 2024, "filename": "fieim/ing-sistemas-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "figmm",
+          "nombre": "Facultad de IngenierÃ­a GeolÃ³gica, Minas y MetalÃºrgica",
+          "abreviatura": "FIGMM",
+          "escuelas": [
+            {
+              "id": "ing-geologica",
+              "nombre": "Escuela Profesional de IngenierÃ­a GeolÃ³gica",
+              "abreviatura": "GEO",
+              "mallas": [
+                { "id": "ing-geologica-unsaac", "planAnio": 2024, "filename": "figmm/ing-geologica-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-minas",
+              "nombre": "Escuela Profesional de IngenierÃ­a de Minas",
+              "abreviatura": "MIN",
+              "mallas": [
+                { "id": "ing-minas-unsaac", "planAnio": 2024, "filename": "figmm/ing-minas-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-metalurgica",
+              "nombre": "Escuela Profesional de IngenierÃ­a MetalÃºrgica",
+              "abreviatura": "MET",
+              "mallas": [
+                { "id": "ing-metalurgica-unsaac", "planAnio": 2024, "filename": "figmm/ing-metalurgica-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fip",
+          "nombre": "Facultad de IngenierÃ­a de Procesos",
+          "abreviatura": "FIP",
+          "escuelas": [
+            {
+              "id": "ing-quimica",
+              "nombre": "Escuela Profesional de IngenierÃ­a QuÃ­mica",
+              "abreviatura": "IQU",
+              "mallas": [
+                { "id": "ing-quimica-unsaac", "planAnio": 2024, "filename": "fip/ing-quimica-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-petroquimica",
+              "nombre": "Escuela Profesional de IngenierÃ­a PetroquÃ­mica",
+              "abreviatura": "IPE",
+              "mallas": [
+                { "id": "ing-petroquimica-unsaac", "planAnio": 2024, "filename": "fip/ing-petroquimica-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-agroindustrial",
+              "nombre": "Escuela Profesional de IngenierÃ­a Agroindustrial",
+              "abreviatura": "IAG",
+              "mallas": [
+                { "id": "ing-agroindustrial-unsaac", "planAnio": 2024, "filename": "fip/ing-agroindustrial-2024.json" }
+              ]
+            },
+            {
+              "id": "ing-ambiental",
+              "nombre": "Escuela Profesional de IngenierÃ­a del Medio Ambiente y Recursos Naturales",
+              "abreviatura": "IAM",
+              "mallas": [
+                { "id": "ing-ambiental-unsaac", "planAnio": 2024, "filename": "fip/ing-ambiental-2024.json" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fmh",
+          "nombre": "Facultad de Medicina Humana",
+          "abreviatura": "FMH",
+          "escuelas": [
+            {
+              "id": "medicina-humana",
+              "nombre": "Escuela Profesional de Medicina Humana",
+              "abreviatura": "MED",
+              "mallas": [
+                { "id": "medicina-unsaac", "planAnio": 2024, "filename": "fmh/medicina-2024.json" }
+              ]
+            },
+            {
+              "id": "odontologia",
+              "nombre": "Escuela Profesional de OdontologÃ­a",
+              "abreviatura": "ODO",
+              "mallas": [
+                { "id": "odontologia-unsaac", "planAnio": 2024, "filename": "fmh/odontologia-2024.json" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

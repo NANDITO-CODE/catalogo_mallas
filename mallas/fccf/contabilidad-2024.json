@@ -1,0 +1,617 @@
+﻿{
+    "nombre":  "Contabilidad",
+    "cursos":  [
+                   {
+                       "codigo":  "MAT101",
+                       "id":  "eg-c01",
+                       "nombre":  "MatemÃ¡tica I",
+                       "creditos":  4,
+                       "grupoId":  "eg",
+                       "abreviatura":  "MAT I",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "LEN101",
+                       "id":  "eg-c02",
+                       "nombre":  "LingÃ¼Ã­stica y ComunicaciÃ³n Humana",
+                       "creditos":  4,
+                       "grupoId":  "eg",
+                       "abreviatura":  "LYC",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "HIS101",
+                       "id":  "eg-c03",
+                       "nombre":  "Historia CrÃ­tica del PerÃº e Identidad Nacional",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "HIS",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "ECO101",
+                       "id":  "eg-c04",
+                       "nombre":  "EconomÃ­a General",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "ECO G",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "AMB101",
+                       "id":  "eg-c05",
+                       "nombre":  "EcologÃ­a y Medio Ambiente",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "ECO AMB",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "DOC101",
+                       "id":  "oef-c01",
+                       "nombre":  "DocumentaciÃ³n Comercial",
+                       "creditos":  4,
+                       "grupoId":  "oef",
+                       "abreviatura":  "DOC COM",
+                       "ciclo":  1
+                   },
+                   {
+                       "codigo":  "ADM101",
+                       "id":  "eg-c06",
+                       "nombre":  "AdministraciÃ³n General",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "ADM G",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "SOC101",
+                       "id":  "eg-c07",
+                       "nombre":  "Sociedad y Cultura",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "SOC",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "FIL101",
+                       "id":  "eg-c08",
+                       "nombre":  "FilosofÃ­a y Ã‰tica",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "FIL",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "IA101",
+                       "id":  "eg-c09",
+                       "nombre":  "Pensamiento Computacional e Inteligencia Artificial",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "PCIA",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "EST101",
+                       "id":  "eg-c10",
+                       "nombre":  "EstadÃ­stica General",
+                       "creditos":  4,
+                       "grupoId":  "eg",
+                       "abreviatura":  "EST G",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "CON101",
+                       "id":  "eg-c11",
+                       "nombre":  "Contabilidad General",
+                       "creditos":  3,
+                       "grupoId":  "eg",
+                       "abreviatura":  "CONT G",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "CON102",
+                       "id":  "oef-c02",
+                       "nombre":  "TeorÃ­a Contable",
+                       "creditos":  3,
+                       "grupoId":  "oef",
+                       "prerequisitos":  [
+                                             "eg-c11"
+                                         ],
+                       "abreviatura":  "TEOR CON",
+                       "ciclo":  2
+                   },
+                   {
+                       "codigo":  "CON201",
+                       "id":  "oee-c01",
+                       "nombre":  "Contabilidad General II",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "eg-c11"
+                                         ],
+                       "abreviatura":  "CONT G II",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "DEO101",
+                       "id":  "oee-c02",
+                       "nombre":  "DeontologÃ­a Profesional",
+                       "creditos":  3,
+                       "grupoId":  "oee",
+                       "abreviatura":  "DEON",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "CO101",
+                       "id":  "oee-c03",
+                       "nombre":  "InformÃ¡tica Contable I",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "abreviatura":  "INF CONT I",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "DE001",
+                       "id":  "oee-c04",
+                       "nombre":  "Derecho Empresarial",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "abreviatura":  "DER EMP",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "CF101",
+                       "id":  "oee-c05",
+                       "nombre":  "CÃ¡lculo Financiero",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "eg-c10"
+                                         ],
+                       "abreviatura":  "CAL FIN",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "AD803",
+                       "id":  "oee-c06",
+                       "nombre":  "Fundamentos de AdministraciÃ³n",
+                       "creditos":  3,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "eg-c06"
+                                         ],
+                       "abreviatura":  "FUND ADM",
+                       "ciclo":  3
+                   },
+                   {
+                       "codigo":  "CON202",
+                       "id":  "oee-c07",
+                       "nombre":  "Contabilidad Comercial",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c01"
+                                         ],
+                       "abreviatura":  "CONT COM",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "CO201",
+                       "id":  "oee-c08",
+                       "nombre":  "TributaciÃ³n Contable I",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "abreviatura":  "TRIB I",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "CO111",
+                       "id":  "oee-c09",
+                       "nombre":  "InformÃ¡tica Contable II",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c03"
+                                         ],
+                       "abreviatura":  "INF CONT II",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "EC120",
+                       "id":  "oee-c10",
+                       "nombre":  "MicroeconomÃ­a",
+                       "creditos":  3,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "eg-c04"
+                                         ],
+                       "abreviatura":  "MICRO",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "ADM201",
+                       "id":  "oee-c11",
+                       "nombre":  "Sistemas Administrativos PÃºblicos",
+                       "creditos":  3,
+                       "grupoId":  "oee",
+                       "abreviatura":  "SIS ADM",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "ART101",
+                       "id":  "aex-c01",
+                       "nombre":  "Actividades ArtÃ­sticas",
+                       "creditos":  2,
+                       "grupoId":  "aex",
+                       "abreviatura":  "ACT ART",
+                       "ciclo":  4
+                   },
+                   {
+                       "codigo":  "CON301",
+                       "id":  "oee-c12",
+                       "nombre":  "Contabilidad de Sociedades",
+                       "creditos":  3,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c07"
+                                         ],
+                       "abreviatura":  "CONT SOC",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "TRI201",
+                       "id":  "oee-c13",
+                       "nombre":  "TributaciÃ³n Contable II",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c08"
+                                         ],
+                       "abreviatura":  "TRIB II",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "EL101",
+                       "id":  "eee-c01",
+                       "nombre":  "Asignatura Electiva",
+                       "creditos":  3,
+                       "grupoId":  "eee",
+                       "abreviatura":  "ELECT I",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "CON302",
+                       "id":  "oee-c14",
+                       "nombre":  "NIC y NIIF",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c01"
+                                         ],
+                       "abreviatura":  "NIC NIIF",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "CO107",
+                       "id":  "oee-c15",
+                       "nombre":  "Finanzas PÃºblicas",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "abreviatura":  "FIN PUB",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "PRO101",
+                       "id":  "aex-c02",
+                       "nombre":  "ProyecciÃ³n Social Contable",
+                       "creditos":  3,
+                       "grupoId":  "aex",
+                       "abreviatura":  "PROY SOC",
+                       "ciclo":  5
+                   },
+                   {
+                       "codigo":  "INV101",
+                       "id":  "oee-c16",
+                       "nombre":  "MetodologÃ­a de la InvestigaciÃ³n CientÃ­fica",
+                       "creditos":  3,
+                       "grupoId":  "oee",
+                       "abreviatura":  "MET INV",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "TRI301",
+                       "id":  "oee-c17",
+                       "nombre":  "TributaciÃ³n Nacional",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c13"
+                                         ],
+                       "abreviatura":  "TRIB NAC",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "CON303",
+                       "id":  "oee-c18",
+                       "nombre":  "PreparaciÃ³n y PresentaciÃ³n de InformaciÃ³n Financiera",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c14"
+                                         ],
+                       "abreviatura":  "PRE INF FIN",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "EL102",
+                       "id":  "eee-c02",
+                       "nombre":  "Asignatura Electiva",
+                       "creditos":  3,
+                       "grupoId":  "eee",
+                       "abreviatura":  "ELECT II",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "COS101",
+                       "id":  "oee-c19",
+                       "nombre":  "Costos I",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c12"
+                                         ],
+                       "abreviatura":  "COST I",
+                       "ciclo":  6
+                   },
+                   {
+                       "codigo":  "COS201",
+                       "id":  "oee-c20",
+                       "nombre":  "Costos II",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c19"
+                                         ],
+                       "abreviatura":  "COST II",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "EL103",
+                       "id":  "eee-c03",
+                       "nombre":  "Asignatura Electiva",
+                       "creditos":  4,
+                       "grupoId":  "eee",
+                       "abreviatura":  "ELECT III",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "CI101",
+                       "id":  "oee-c21",
+                       "nombre":  "Control Interno",
+                       "creditos":  3,
+                       "grupoId":  "oee",
+                       "abreviatura":  "CTRL INT",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "EL104",
+                       "id":  "eee-c04",
+                       "nombre":  "Asignatura Electiva",
+                       "creditos":  3,
+                       "grupoId":  "eee",
+                       "abreviatura":  "ELECT IV",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "AEF101",
+                       "id":  "oee-c22",
+                       "nombre":  "AnÃ¡lisis de Estados Financieros",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c18"
+                                         ],
+                       "abreviatura":  "ANÃL EF",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "CP102",
+                       "id":  "oee-c23",
+                       "nombre":  "Contabilidad PÃºblica II",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c11"
+                                         ],
+                       "abreviatura":  "CONT PUB II",
+                       "ciclo":  7
+                   },
+                   {
+                       "codigo":  "CG101",
+                       "id":  "oee-c24",
+                       "nombre":  "Contabilidad de GestiÃ³n I",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c20"
+                                         ],
+                       "abreviatura":  "CONT GEST I",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "CCP101",
+                       "id":  "oee-c25",
+                       "nombre":  "Contabilidad Computarizada PÃºblica I",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c09"
+                                         ],
+                       "abreviatura":  "CONT COMP PUB I",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "FE101",
+                       "id":  "oee-c26",
+                       "nombre":  "Finanzas de Empresas I",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "abreviatura":  "FIN EMP I",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "EL105",
+                       "id":  "eee-c05",
+                       "nombre":  "Asignatura Electiva",
+                       "creditos":  3,
+                       "grupoId":  "eee",
+                       "abreviatura":  "ELECT V",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "AI101",
+                       "id":  "oee-c27",
+                       "nombre":  "AuditorÃ­a Integral I",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c23"
+                                         ],
+                       "abreviatura":  "AUD INT I",
+                       "ciclo":  8
+                   },
+                   {
+                       "codigo":  "CG201",
+                       "id":  "oee-c28",
+                       "nombre":  "Contabilidad de GestiÃ³n II",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c24"
+                                         ],
+                       "abreviatura":  "CONT GEST II",
+                       "ciclo":  9
+                   },
+                   {
+                       "codigo":  "STT101",
+                       "id":  "oee-c29",
+                       "nombre":  "Seminario Taller Plan de Tesis",
+                       "creditos":  3,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c16"
+                                         ],
+                       "abreviatura":  "SEM TESIS",
+                       "ciclo":  9
+                   },
+                   {
+                       "codigo":  "CCP201",
+                       "id":  "oee-c30",
+                       "nombre":  "Contabilidad Computarizada PÃºblica II",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c25"
+                                         ],
+                       "abreviatura":  "CONT COMP PUB II",
+                       "ciclo":  9
+                   },
+                   {
+                       "codigo":  "FE201",
+                       "id":  "oee-c31",
+                       "nombre":  "Finanzas de Empresas II",
+                       "creditos":  3,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c26"
+                                         ],
+                       "abreviatura":  "FIN EMP II",
+                       "ciclo":  9
+                   },
+                   {
+                       "codigo":  "AI201",
+                       "id":  "oee-c32",
+                       "nombre":  "AuditorÃ­a Integral II",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c27"
+                                         ],
+                       "abreviatura":  "AUD INT II",
+                       "ciclo":  9
+                   },
+                   {
+                       "codigo":  "PPP101",
+                       "id":  "ppp-c01",
+                       "nombre":  "PrÃ¡ctica Pre Profesional I",
+                       "creditos":  4,
+                       "grupoId":  "ppp",
+                       "abreviatura":  "PPP I",
+                       "ciclo":  9
+                   },
+                   {
+                       "codigo":  "EL106",
+                       "id":  "eee-c06",
+                       "nombre":  "Asignatura Electiva",
+                       "creditos":  3,
+                       "grupoId":  "eee",
+                       "abreviatura":  "ELECT VI",
+                       "ciclo":  10
+                   },
+                   {
+                       "codigo":  "TI101",
+                       "id":  "oee-c33",
+                       "nombre":  "Trabajo de InvestigaciÃ³n",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "prerequisitos":  [
+                                             "oee-c29"
+                                         ],
+                       "abreviatura":  "TRAB INV",
+                       "ciclo":  10
+                   },
+                   {
+                       "codigo":  "EL107",
+                       "id":  "eee-c07",
+                       "nombre":  "Asignatura Electiva",
+                       "creditos":  3,
+                       "grupoId":  "eee",
+                       "abreviatura":  "ELECT VII",
+                       "ciclo":  10
+                   },
+                   {
+                       "codigo":  "EL108",
+                       "id":  "eee-c08",
+                       "nombre":  "Asignatura Electiva",
+                       "creditos":  3,
+                       "grupoId":  "eee",
+                       "abreviatura":  "ELECT VIII",
+                       "ciclo":  10
+                   },
+                   {
+                       "codigo":  "EP101",
+                       "id":  "oee-c34",
+                       "nombre":  "ElaboraciÃ³n de Proyectos",
+                       "creditos":  4,
+                       "grupoId":  "oee",
+                       "abreviatura":  "ELAB PROY",
+                       "ciclo":  10
+                   },
+                   {
+                       "codigo":  "PPP201",
+                       "id":  "ppp-c02",
+                       "nombre":  "PrÃ¡ctica Pre Profesional II",
+                       "creditos":  4,
+                       "grupoId":  "ppp",
+                       "prerequisitos":  [
+                                             "ppp-c01"
+                                         ],
+                       "abreviatura":  "PPP II",
+                       "ciclo":  10
+                   }
+               ],
+    "grupos":  [
+
+               ]
+}
