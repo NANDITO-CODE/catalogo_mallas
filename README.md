@@ -6,30 +6,35 @@ Catálogo público de mallas curriculares para la app **MiMalla**. La app descar
 
 ```
 catalogo_mallas/
-├── catalog.json          ← índice de universidades, facultades, escuelas y mallas
+├── catalog.json                   ← índice de universidades, facultades, escuelas y mallas
 ├── mallas/
-│   ├── <facultad-id>/
-│   │   ├── <escuela>-<plan>.json
+│   ├── <universidad-id>/          ← ej. unsaac
+│   │   ├── <facultad-id>/         ← ej. fieim
+│   │   │   ├── <escuela>-<plan>.json
+│   │   │   └── ...
 │   │   └── ...
 │   └── ...
 └── README.md
 ```
 
 - `catalog.json` — define el catálogo (1 sola universidad al inicio: UNSAAC)
-- `mallas/<facultad>/<archivo>.json` — un JSON por malla curricular
+- `mallas/<universidad>/<facultad>/<archivo>.json` — un JSON por malla curricular. La jerarquía
+  de 3 niveles permite agregar más universidades en el futuro sin colisionar rutas ni nombres
+  de facultad/escuela entre instituciones.
 
 ## ¿Quién consume este repo?
 
 La app Flutter **MiMalla** descarga:
 
 1. **`catalog.json`** desde `assets/` (embebido en el APK, pero apunta a este repo para URLs)
-2. **Cada malla** desde `https://raw.githubusercontent.com/NANDITO-CODE/catalogo_mallas/master/mallas/<facultad>/<archivo>.json`
+2. **Cada malla** desde `https://raw.githubusercontent.com/NANDITO-CODE/catalogo_mallas/master/mallas/<universidad>/<facultad>/<archivo>.json`
 
 ## Cómo agregar una malla nueva
 
-1. Crear el JSON de la malla siguiendo el schema de `mallas/fieim/ing-sistemas-2024.json` (ver ejemplo abajo)
-2. Subirlo a `mallas/<facultad-id>/<archuela>-<plan>.json`
-3. Editar `catalog.json` agregando la entrada en `facultades[].escuelas[].mallas[]`
+1. Crear el JSON de la malla siguiendo el schema de `mallas/unsaac/fieim/ing-sistemas-2024.json` (ver ejemplo abajo)
+2. Subirlo a `mallas/<universidad-id>/<facultad-id>/<escuela>-<plan>.json`
+3. Editar `catalog.json` agregando la entrada en `universidades[].facultades[].escuelas[].mallas[]` con
+   `filename` apuntando a la ruta del paso 2 (incluyendo el prefijo de universidad)
 
 ## Schema de una malla
 
@@ -112,7 +117,7 @@ La app Flutter **MiMalla** descarga:
                 {
                   "id": "ing-sistemas-unsaac",
                   "planAnio": 2024,
-                  "filename": "fieim/ing-sistemas-2024.json"
+                  "filename": "unsaac/fieim/ing-sistemas-2024.json"
                 }
               ]
             }
@@ -131,7 +136,7 @@ La app Flutter **MiMalla** descarga:
 curl -s https://raw.githubusercontent.com/NANDITO-CODE/catalogo_mallas/master/catalog.json | python3 -m json.tool
 
 # Descarga una malla de prueba:
-curl -O https://raw.githubusercontent.com/NANDITO-CODE/catalogo_mallas/master/mallas/fieim/ing-sistemas-2024.json
+curl -O https://raw.githubusercontent.com/NANDITO-CODE/catalogo_mallas/master/mallas/unsaac/fieim/ing-sistemas-2024.json
 ```
 
 ## Contribuir
