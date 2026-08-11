@@ -22,8 +22,8 @@
               "mallas": [
                 {
                   "id": "agronomia-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/faz/agronomia-2024.json"
+                  "planAnio": 2017,
+                  "filename": "unsaac/faz/agronomia-2017.json"
                 }
               ]
             },
@@ -36,6 +36,11 @@
                   "id": "zootecnia-unsaac",
                   "planAnio": 2024,
                   "filename": "unsaac/faz/zootecnia-2024.json"
+                },
+                {
+                  "id": "zootecnia-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/faz/zootecnia-2017.json"
                 }
               ]
             },
@@ -60,8 +65,8 @@
               "mallas": [
                 {
                   "id": "ing-agropecuaria-unsaac-and",
-                  "planAnio": 2024,
-                  "filename": "unsaac/faz/ing-agropecuaria-andahuaylas-2024.json"
+                  "planAnio": 2025,
+                  "filename": "unsaac/faz/ing-agropecuaria-andahuaylas-2025.json"
                 }
               ]
             },
@@ -73,8 +78,8 @@
               "mallas": [
                 {
                   "id": "ing-agropecuaria-unsaac-st",
-                  "planAnio": 2024,
-                  "filename": "unsaac/faz/ing-agropecuaria-santotomas-2024.json"
+                  "planAnio": 2025,
+                  "filename": "unsaac/faz/ing-agropecuaria-santotomas-2025.json"
                 }
               ]
             },
@@ -86,8 +91,13 @@
               "mallas": [
                 {
                   "id": "med-veterinaria-unsaac-sic",
-                  "planAnio": 2024,
-                  "filename": "unsaac/faz/med-veterinaria-sicuani-2024.json"
+                  "planAnio": 2025,
+                  "filename": "unsaac/faz/med-veterinaria-sicuani-2025.json"
+                },
+                {
+                  "id": "med-veterinaria-unsaac-sic-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/faz/med-veterinaria-sicuani-2017.json"
                 }
               ]
             },
@@ -99,8 +109,8 @@
               "mallas": [
                 {
                   "id": "med-veterinaria-unsaac-esp",
-                  "planAnio": 2024,
-                  "filename": "unsaac/faz/med-veterinaria-espinar-2024.json"
+                  "planAnio": 2025,
+                  "filename": "unsaac/faz/med-veterinaria-espinar-2025.json"
                 }
               ]
             }

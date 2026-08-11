@@ -1,0 +1,634 @@
+{
+    "facultad": "Agronomía y Zootecnia",
+    "id": "med_veterinaria_espinar_unsaac",
+    "nombre": "Medicina Veterinaria (Espinar)",
+    "universidad": "UNSAAC",
+    "filial": "Espinar",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 10,
+            "minCreditos": 36,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 13,
+            "minCreditos": 48,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "eeo",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 35,
+            "minCreditos": 126,
+            "abreviatura": "EEO"
+        },
+        {
+            "id": "aec",
+            "nombre": "Actividad Extracurricular",
+            "color": "#F4B084",
+            "minCursos": 2,
+            "minCreditos": 5,
+            "abreviatura": "AEC"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Preprofesionales",
+            "color": "#C0392B",
+            "minCursos": 2,
+            "minCreditos": 2,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "CBG01",
+            "id": "eg01",
+            "nombre": "Biología celular y molecular",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BIO CEL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG05",
+            "id": "eg02",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG02",
+            "id": "eg03",
+            "nombre": "Ecología y medio ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01",
+            "id": "eg04",
+            "nombre": "Historia crítica del Perú e identidad nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LCG01",
+            "id": "eg05",
+            "nombre": "Lingüística y comunicación humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MVG05",
+            "id": "ee01",
+            "nombre": "Introducción a las ciencias veterinarias",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "INT VET",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG02",
+            "id": "eg06",
+            "nombre": "Química I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QUIM I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG06",
+            "id": "eg07",
+            "nombre": "Bioestadística general",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BIOEST",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FG01",
+            "id": "eg08",
+            "nombre": "Pensamiento computacional e inteligencia artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FIG02",
+            "id": "eg09",
+            "nombre": "Biofísica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BIOFIS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FPG01",
+            "id": "eg10",
+            "nombre": "Habilidades sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HAB SOC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MVG06AVS",
+            "id": "ee02",
+            "nombre": "Anatomía veterinaria I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee01"],
+            "abreviatura": "ANAT VET I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MV300",
+            "id": "ee03",
+            "nombre": "Anatomía veterinaria II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee02"],
+            "abreviatura": "ANAT VET II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV301",
+            "id": "ee04",
+            "nombre": "Microbiología veterinaria",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MIC VET",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV302",
+            "id": "ee05",
+            "nombre": "Bioquímica veterinaria I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "BIOQ VET I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV303",
+            "id": "ee06",
+            "nombre": "Etología y bienestar animal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ETOL ANI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV304",
+            "id": "ee07",
+            "nombre": "Histología veterinaria I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HIST VET I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV305",
+            "id": "ppp01",
+            "nombre": "Manejo de instrumental y remisión de muestras",
+            "creditos": 2,
+            "grupoId": "ppp",
+            "abreviatura": "MAN INST",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV306",
+            "id": "ee08",
+            "nombre": "Bioquímica veterinaria II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee05"],
+            "abreviatura": "BIOQ VET II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV401",
+            "id": "ee09",
+            "nombre": "Fisiología veterinaria I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee03"],
+            "abreviatura": "FIS VET I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV402",
+            "id": "ee10",
+            "nombre": "Embriología veterinaria",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EMB VET",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV403",
+            "id": "ee11",
+            "nombre": "Histología veterinaria II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee07"],
+            "abreviatura": "HIST VET II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV404",
+            "id": "ee12",
+            "nombre": "Inmunología Veterinaria",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "INMUN VET",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV405",
+            "id": "ee13",
+            "nombre": "Parasitología veterinaria I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PAR VET I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV500",
+            "id": "eeo01",
+            "nombre": "Patología veterinaria general",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "PAT GEN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV501",
+            "id": "eeo02",
+            "nombre": "Virología veterinaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "VIRO VET",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV502",
+            "id": "eeo03",
+            "nombre": "Genética veterinaria",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "GEN VET",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV503",
+            "id": "eeo04",
+            "nombre": "Fisiología veterinaria II",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "prerequisitos": ["ee09"],
+            "abreviatura": "FIS VET II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV504",
+            "id": "eeo05",
+            "nombre": "Parasitología veterinaria II",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "prerequisitos": ["ee13"],
+            "abreviatura": "PAR VET II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV505",
+            "id": "eeo06",
+            "nombre": "Legislación y deontología veterinaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "LEG VET",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV600",
+            "id": "eeo07",
+            "nombre": "Reproducción veterinaria",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "REP VET",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV601",
+            "id": "eeo08",
+            "nombre": "Dietética veterinaria",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "DIET VET",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV602",
+            "id": "eeo09",
+            "nombre": "Diseños experimentales",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "DIS EXP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV603",
+            "id": "eeo10",
+            "nombre": "Farmacología y farmacia veterinaria",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "FAR VET",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV605",
+            "id": "eeo11",
+            "nombre": "Patología veterinaria sistémica",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "prerequisitos": ["eeo01"],
+            "abreviatura": "PAT SIS",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV606",
+            "id": "ppp02",
+            "nombre": "Anatomía topográfica aplicada",
+            "creditos": 1,
+            "grupoId": "ppp",
+            "abreviatura": "ANAT TOP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV607",
+            "id": "eeo12",
+            "nombre": "Propedéutica y semiología veterinaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROP SEM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV700",
+            "id": "eeo13",
+            "nombre": "Farmacología clínica y terapéutica veterinaria",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "prerequisitos": ["eeo10"],
+            "abreviatura": "FAR CLI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV701",
+            "id": "eeo14",
+            "nombre": "Diagnóstico por imágenes",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "DIAG IMG",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV702",
+            "id": "eeo15",
+            "nombre": "Fisiopatología veterinaria",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "prerequisitos": ["eeo04"],
+            "abreviatura": "FIS PAT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV703",
+            "id": "eeo16",
+            "nombre": "Laboratorio clínico veterinario",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "LAB CLI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV704",
+            "id": "eeo17",
+            "nombre": "Ginecobstetricia y neonatología veterinaria",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "GIN OBS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV705",
+            "id": "ppp03",
+            "nombre": "Fluidoterapia veterinaria",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "abreviatura": "FLUID",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV800",
+            "id": "eeo18",
+            "nombre": "Analgesia y anestesia veterinaria",
+            "creditos": 6,
+            "grupoId": "eeo",
+            "prerequisitos": ["eeo10"],
+            "abreviatura": "ANEST VET",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV801",
+            "id": "eeo19",
+            "nombre": "Salud pública veterinaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "SAL PUB",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV802",
+            "id": "eeo20",
+            "nombre": "Inspección y seguridad alimentaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "INSP ALI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV803",
+            "id": "aec01",
+            "nombre": "Formulación y evaluación de proyectos de inversión",
+            "creditos": 3,
+            "grupoId": "aec",
+            "abreviatura": "FORM PROY",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV804",
+            "id": "eeo21",
+            "nombre": "Medicina interna de animales menores",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "MED INT MEN",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV805",
+            "id": "eeo22",
+            "nombre": "Investigación científica",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "INV CIENT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV900",
+            "id": "eeo23",
+            "nombre": "Clínica y producción de cuyes y conejos",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "CLI CUY",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV901",
+            "id": "eeo24",
+            "nombre": "Cirugía veterinaria I",
+            "creditos": 8,
+            "grupoId": "eeo",
+            "prerequisitos": ["eeo13"],
+            "abreviatura": "CIR VET I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV902",
+            "id": "eeo25",
+            "nombre": "Gestión y administración de empresas veterinarias",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "GEST EMP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV903",
+            "id": "eeo26",
+            "nombre": "Clínica y producción de porcinos",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "CLI PORC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV904",
+            "id": "eeo27",
+            "nombre": "Biotecnología reproductiva",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "BIOT REP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV906",
+            "id": "eeo28",
+            "nombre": "Epidemiología veterinaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "EPID VET",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV1000",
+            "id": "eeo29",
+            "nombre": "Cirugía veterinaria II",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "prerequisitos": ["eeo24"],
+            "abreviatura": "CIR VET II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV1001",
+            "id": "eeo30",
+            "nombre": "Clínica y producción en bovinos",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "CLI BOV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV1002",
+            "id": "eeo31",
+            "nombre": "Clínica y producción de camélidos",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "CLI CAM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV1003",
+            "id": "eeo32",
+            "nombre": "Clínica y producción de equinos",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "CLI EQU",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV1004",
+            "id": "eeo33",
+            "nombre": "Clínica y producción de ovinos y caprinos",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "CLI OVI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV1005",
+            "id": "eeo34",
+            "nombre": "Clínica y producción en aves",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "CLI AVES",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV1006",
+            "id": "eeo35",
+            "nombre": "Seminario de tesis",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "prerequisitos": ["eeo22"],
+            "abreviatura": "SEM TES",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV1007",
+            "id": "aec02",
+            "nombre": "Taller y preparación de ferias",
+            "creditos": 2,
+            "grupoId": "aec",
+            "abreviatura": "TALL FER",
+            "ciclo": 10
+        }
+    ]
+}

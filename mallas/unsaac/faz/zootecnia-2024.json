@@ -1,0 +1,734 @@
+{
+    "facultad": "Agronomía y Zootecnia",
+    "id": "zootecnia_unsaac",
+    "nombre": "Zootecnia",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2024,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 12,
+            "minCreditos": 43,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#3498DB",
+            "minCursos": 13,
+            "minCreditos": 49,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "eeo",
+            "nombre": "Estudios de Especialidad Obligatorios",
+            "color": "#27AE60",
+            "minCursos": 27,
+            "minCreditos": 84,
+            "abreviatura": "EEO"
+        },
+        {
+            "id": "eee",
+            "nombre": "Estudios de Especialidad Electivos",
+            "color": "#82E0AA",
+            "minCursos": 14,
+            "minCreditos": 42,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#F1C40F",
+            "minCursos": 2,
+            "minCreditos": 4,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Preprofesionales",
+            "color": "#F5B041",
+            "minCursos": 2,
+            "minCreditos": 6,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "ME001",
+            "id": "eg01",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LG001",
+            "id": "eg02",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QU003",
+            "id": "eg03",
+            "nombre": "Química General e Inorgánica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QUIM G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HG001",
+            "id": "eg04",
+            "nombre": "Historia crítica del Perú Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ZO001",
+            "id": "eg05",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ZO002",
+            "id": "eg06",
+            "nombre": "Introducción a la Zootecnia",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "INT ZOO",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME007",
+            "id": "eg07",
+            "nombre": "Matemática II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "prerequisitos": ["eg01"],
+            "abreviatura": "MAT II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME003",
+            "id": "eg08",
+            "nombre": "Estadística General",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QU004",
+            "id": "eg09",
+            "nombre": "Química Orgánica",
+            "creditos": 3,
+            "grupoId": "eg",
+            "prerequisitos": ["eg03"],
+            "abreviatura": "QUIM ORG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI001",
+            "id": "eg10",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI003",
+            "id": "eg11",
+            "nombre": "Física General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ZO003",
+            "id": "eg12",
+            "nombre": "Anatomía Animal",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "ANAT",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME102",
+            "id": "ee01",
+            "nombre": "Cálculo Matemático",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg07"],
+            "abreviatura": "CAL MAT",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ZC103",
+            "id": "ee02",
+            "nombre": "Diseños Estadísticos Experimentales",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg08"],
+            "abreviatura": "DEE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "QU101",
+            "id": "ee03",
+            "nombre": "Bioquímica Aplicada",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg09"],
+            "abreviatura": "BIOQ APL",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ZO106",
+            "id": "ee04",
+            "nombre": "Genética Animal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GEN ANI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ZO105",
+            "id": "ee05",
+            "nombre": "Fisiología de Pasturas y Pastizales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FIS PAS",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ZC104",
+            "id": "ee06",
+            "nombre": "Fisiología Animal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FIS ANI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ZO203",
+            "id": "ee07",
+            "nombre": "Microbiología Pecuaria",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MIC PEC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ZO202",
+            "id": "ee08",
+            "nombre": "Métodos Estadísticos No Experimentales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MENE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ZO204",
+            "id": "ee09",
+            "nombre": "Nutrición Animal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee03"],
+            "abreviatura": "NUT ANI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ZO201",
+            "id": "ee10",
+            "nombre": "Mejoramiento Genético Animal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee04"],
+            "abreviatura": "MEJ GEN",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ZO205",
+            "id": "ee11",
+            "nombre": "Principios Farmacológicos y Terapéuticos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PRF TER",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ZO206",
+            "id": "ee12",
+            "nombre": "Reproducción Animal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee06"],
+            "abreviatura": "REP ANI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ZO303",
+            "id": "ee13",
+            "nombre": "Biotecnología de la Reproducción",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee12"],
+            "abreviatura": "BIOT REP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ZO301",
+            "id": "aex01",
+            "nombre": "Actividades de Responsabilidad Social",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "RS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ZO307",
+            "id": "eeo01",
+            "nombre": "Sistemas de Producción Pecuaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "SIS PROD",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ZO302",
+            "id": "eeo02",
+            "nombre": "Alimentación de No Rumiantes",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "prerequisitos": ["ee09"],
+            "abreviatura": "AL NO RUM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ZO306",
+            "id": "eeo03",
+            "nombre": "Planes de Selección Genética",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "prerequisitos": ["ee10"],
+            "abreviatura": "PL SEL GEN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ZO304",
+            "id": "eeo04",
+            "nombre": "Enfermedades Infecciosas",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "prerequisitos": ["ee11"],
+            "abreviatura": "ENF INF",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ZO305",
+            "id": "eeo05",
+            "nombre": "Enfermedades Parasitarias",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "prerequisitos": ["ee11"],
+            "abreviatura": "ENF PAR",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ZO406",
+            "id": "eeo06",
+            "nombre": "Producción de Porcinos",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "PROD PORC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ZO402",
+            "id": "eeo07",
+            "nombre": "Diseño y Construcciones Ganaderas",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "DIS CONST",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ZO401",
+            "id": "eeo08",
+            "nombre": "Alimentación de Rumiantes",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "prerequisitos": ["ee09"],
+            "abreviatura": "AL RUM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ZO407",
+            "id": "eeo09",
+            "nombre": "Producción y Tecnología Apícola",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROD API",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ZO405",
+            "id": "eeo10",
+            "nombre": "Producción de Forrajes",
+            "creditos": 4,
+            "grupoId": "eeo",
+            "abreviatura": "PROD FOR",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ZO403",
+            "id": "eeo11",
+            "nombre": "Economía de la Producción Pecuaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "ECON PEC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ZO404",
+            "id": "eeo12",
+            "nombre": "Planificación de la Producción Pecuaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PLAN PEC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ZO503",
+            "id": "eeo13",
+            "nombre": "Pastizales, Suelo y Agua con SIG",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PST SIG",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ZO504",
+            "id": "eeo14",
+            "nombre": "Producción de Aves",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROD AVES",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ZO506",
+            "id": "eeo15",
+            "nombre": "Producción de Cuyes y Conejos",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROD CUY",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ZO505",
+            "id": "eeo16",
+            "nombre": "Producción de Vacunos de Leche",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "prerequisitos": ["eeo10"],
+            "abreviatura": "PROD VAC L",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ZO507",
+            "id": "eeo17",
+            "nombre": "Tecnología e Industria láctea",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "TEC LAC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ZO502",
+            "id": "eeo18",
+            "nombre": "Administración y Gerencia Ganadera",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "ADM GAN",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ZO501",
+            "id": "aex02",
+            "nombre": "Actividades Recreativas y culturales",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "AR",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ELECT1",
+            "id": "eee01",
+            "nombre": "Electiva 1",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ELECT2",
+            "id": "eee02",
+            "nombre": "Electiva 2",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ZO601",
+            "id": "eeo19",
+            "nombre": "Automatización Pecuaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "AUT PEC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ZO605",
+            "id": "eeo20",
+            "nombre": "Producción de Alimentos Balanceados",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROD ALIM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ZO608",
+            "id": "eeo21",
+            "nombre": "Producción de Vacunos de Carne y Engorde",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROD VAC C",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ZO703",
+            "id": "eeo22",
+            "nombre": "Producción de Ovinos y Caprinos",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROD OVI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ZO704",
+            "id": "eeo23",
+            "nombre": "Producción Hidrobiológica",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROD HID",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ZO603",
+            "id": "eeo24",
+            "nombre": "Metodología de la Investigación Pecuaria",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "MET INV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ZO602",
+            "id": "eeo25",
+            "nombre": "Proyectos Pecuarios",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROY PEC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ZO607",
+            "id": "eeo26",
+            "nombre": "Tecnología de Carnes",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "TEC CAR",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ELECT3",
+            "id": "eee03",
+            "nombre": "Electiva 3",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ELECT4",
+            "id": "eee04",
+            "nombre": "Electiva 4",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT IV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ELECT5",
+            "id": "eee05",
+            "nombre": "Electiva 5",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT V",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ZO701",
+            "id": "eeo27",
+            "nombre": "Manejo de Pastizales",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "prerequisitos": ["eeo10"],
+            "abreviatura": "MAN PST",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ZO702",
+            "id": "eeo28",
+            "nombre": "Producción de Camélidos Andinos",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "PROD CAM",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ZO604",
+            "id": "ppp01",
+            "nombre": "Prácticas Pre Profesionales I",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PPP I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ELECT6",
+            "id": "eee06",
+            "nombre": "Electiva 6",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT VI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ELECT7",
+            "id": "eee07",
+            "nombre": "Electiva 7",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT VII",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ELECT8",
+            "id": "eee08",
+            "nombre": "Electiva 8",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT VIII",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ELECT9",
+            "id": "eee09",
+            "nombre": "Electiva 9",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT IX",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ZO802",
+            "id": "ee14",
+            "nombre": "Extensión Pecuaria",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EXT PEC",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ZO823",
+            "id": "ppp02",
+            "nombre": "Prácticas Pre Profesionales II",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp01"],
+            "abreviatura": "PPP II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ZO824",
+            "id": "eeo29",
+            "nombre": "Seminario de Tesis",
+            "creditos": 3,
+            "grupoId": "eeo",
+            "abreviatura": "SEM TES",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT10",
+            "id": "eee10",
+            "nombre": "Electiva 10",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT X",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT11",
+            "id": "eee11",
+            "nombre": "Electiva 11",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT XI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT12",
+            "id": "eee12",
+            "nombre": "Electiva 12",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT XII",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT13",
+            "id": "eee13",
+            "nombre": "Electiva 13",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT XIII",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT14",
+            "id": "eee14",
+            "nombre": "Electiva 14",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELECT XIV",
+            "ciclo": 10
+        }
+    ]
+}
