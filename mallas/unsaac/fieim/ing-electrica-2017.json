@@ -1,0 +1,685 @@
+{
+    "facultad": "Ingeniería Eléctrica, Electrónica, Informática y Mecánica",
+    "id": "ing_electrica_unsaac_2017",
+    "nombre": "Ingeniería Eléctrica",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 12,
+            "minCreditos": 40,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 22,
+            "minCreditos": 80,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "oe",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 28,
+            "minCreditos": 86,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "ac",
+            "nombre": "Actividades Extra Curriculares",
+            "color": "#F5B7B1",
+            "minCursos": 5,
+            "minCreditos": 5,
+            "abreviatura": "AC"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#C0392B",
+            "minCursos": 4,
+            "minCreditos": 8,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "LC901EI",
+            "id": "eg-c01",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME901EI",
+            "id": "eg-c02",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED901EI",
+            "id": "eg-c03",
+            "nombre": "Estrategias de Aprendizaje",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE901EI",
+            "id": "eg-c04",
+            "nombre": "Constitución Política y DDHH",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDDHH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP901EI",
+            "id": "ee-c01",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FE",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS901EI",
+            "id": "eg-c05",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IF902EI",
+            "id": "eg-c06",
+            "nombre": "Tecnología de Información y Comunicación",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP902EI",
+            "id": "eg-c07",
+            "nombre": "Liderazgo y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME903EI",
+            "id": "eg-c08",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CAL I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI902EI",
+            "id": "eg-c09",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME174EI",
+            "id": "ee-c02",
+            "nombre": "Matemática II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c02"],
+            "abreviatura": "MAT II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF467EI",
+            "id": "eg-c10",
+            "nombre": "Programación Digital",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "PD",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME203EI",
+            "id": "ee-c03",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c08"],
+            "abreviatura": "CAL II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI206EI",
+            "id": "ee-c04",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c09"],
+            "abreviatura": "FIS II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI207EI",
+            "id": "ee-c05",
+            "nombre": "Física III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "FIS III",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AR211EI",
+            "id": "ee-c06",
+            "nombre": "Geometría Descriptiva",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GD",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IE214EI",
+            "id": "ee-c07",
+            "nombre": "Dibujo Asistido por Computador",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "DAC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME204EI",
+            "id": "ee-c08",
+            "nombre": "Estadística y Probabilidad",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IE213EI",
+            "id": "ee-c09",
+            "nombre": "Fundamentos de Ingeniería Eléctrica",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "FIE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME205EI",
+            "id": "ee-c10",
+            "nombre": "Ecuaciones Diferenciales",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c03"],
+            "abreviatura": "ED",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI208EI",
+            "id": "ee-c11",
+            "nombre": "Termodinámica General",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TG",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IF212EI",
+            "id": "ee-c12",
+            "nombre": "Análisis Numérico",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "AN",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI209EI",
+            "id": "ee-c13",
+            "nombre": "Mecánica de los Sólidos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MS",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI210EI",
+            "id": "ee-c14",
+            "nombre": "Teoría de Campos Electromagnéticos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05"],
+            "abreviatura": "TCE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IE301EI",
+            "id": "oe-c01",
+            "nombre": "Análisis de Circuitos Eléctricos I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ACE I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IE401EI",
+            "id": "ac-c01",
+            "nombre": "Actividades Deportivas I",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AD I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IE215EI",
+            "id": "ee-c15",
+            "nombre": "Turbomáquinas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TB",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE304EI",
+            "id": "ee-c16",
+            "nombre": "Circuitos Lógicos y Secuenciales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "CLS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE302EI",
+            "id": "oe-c02",
+            "nombre": "Análisis de Circuitos Eléctricos II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c01"],
+            "abreviatura": "ACE II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ELI303EI",
+            "id": "oe-c03",
+            "nombre": "Dispositivos y Componentes Electrónicos",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DCE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE332EI",
+            "id": "oe-c04",
+            "nombre": "Laboratorio de Circuitos Eléctricos II",
+            "creditos": 1,
+            "grupoId": "oe",
+            "abreviatura": "LCE II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE308EI",
+            "id": "ee-c17",
+            "nombre": "Mediciones Eléctricas e Instrumentación Digital",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MEID",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE301EIb",
+            "id": "oe-c05",
+            "nombre": "Análisis de Circuitos Eléctricos I (Lab)",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ACE I L",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE331EI",
+            "id": "oe-c06",
+            "nombre": "Laboratorio de Circuitos Eléctricos I",
+            "creditos": 1,
+            "grupoId": "oe",
+            "abreviatura": "LCE I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE310EI",
+            "id": "oe-c07",
+            "nombre": "Laboratorio de Mediciones Eléctricas",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "LME",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE402EI",
+            "id": "ac-c02",
+            "nombre": "Actividades Deportivas II",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AD II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE216EI",
+            "id": "ee-c18",
+            "nombre": "Electivo de Formación II",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "EF II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE319EI",
+            "id": "oe-c08",
+            "nombre": "Sistemas de Potencia I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "SP I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE307EI",
+            "id": "oe-c09",
+            "nombre": "Dispositivos de Control Industrial",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DCI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE309EI",
+            "id": "oe-c10",
+            "nombre": "Máquinas Eléctricas I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ME I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE302EIb",
+            "id": "oe-c11",
+            "nombre": "Análisis de Circuitos Eléctricos II (Lab)",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ACE II L",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE305EI",
+            "id": "oe-c12",
+            "nombre": "Circuitos Analógicos Integrados I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c03"],
+            "abreviatura": "CAI I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE312EI",
+            "id": "oe-c13",
+            "nombre": "Laboratorio de Circuitos Analógicos Integrados I",
+            "creditos": 1,
+            "grupoId": "oe",
+            "abreviatura": "LCAI I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE317EI",
+            "id": "oe-c14",
+            "nombre": "Instalaciones Eléctricas I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "IE I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE321EI",
+            "id": "oe-c15",
+            "nombre": "Calidad de la Energía Eléctrica",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "CEE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE320EI",
+            "id": "oe-c16",
+            "nombre": "Análisis de Sistemas de Potencia I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ASP I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE335EI",
+            "id": "oe-c17",
+            "nombre": "Laboratorio de Mediciones Eléctricas",
+            "creditos": 1,
+            "grupoId": "oe",
+            "abreviatura": "LME",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE311EI",
+            "id": "oe-c18",
+            "nombre": "Diseño de Máquinas Eléctricas I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "DME I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE331EIb",
+            "id": "oe-c19",
+            "nombre": "Laboratorio de Circuitos Eléctricos I (II)",
+            "creditos": 1,
+            "grupoId": "oe",
+            "abreviatura": "LCE I-II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE306EI",
+            "id": "oe-c20",
+            "nombre": "Circuitos Analógicos Integrados II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c12"],
+            "abreviatura": "CAI II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE336EI",
+            "id": "oe-c21",
+            "nombre": "Laboratorio de Mediciones de Estado",
+            "creditos": 1,
+            "grupoId": "oe",
+            "abreviatura": "LMedE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE315EI",
+            "id": "oe-c22",
+            "nombre": "Control",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "CTRL",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE312EIb",
+            "id": "oe-c23",
+            "nombre": "Centrales Eléctricas II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CE II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE340EI",
+            "id": "oe-c24",
+            "nombre": "Laboratorio de Sistemas de Potencia",
+            "creditos": 2,
+            "grupoId": "oe",
+            "abreviatura": "LSP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE217EI",
+            "id": "oe-c25",
+            "nombre": "Formulación y Evaluación de Proyectos",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FEP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE404EI",
+            "id": "ac-c03",
+            "nombre": "Actividades Artísticas y Culturales I",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AAC I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE338EI",
+            "id": "oe-c26",
+            "nombre": "Diseño de Máquinas Eléctricas II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c18"],
+            "abreviatura": "DME II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE311EIb",
+            "id": "oe-c27",
+            "nombre": "Máquinas Eléctricas II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c10"],
+            "abreviatura": "ME II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE501EI",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre Profesionales de Proyección Social",
+            "creditos": 2,
+            "grupoId": "ppp",
+            "abreviatura": "PPPPS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE318EI",
+            "id": "oe-c28",
+            "nombre": "Instalaciones Eléctricas II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c14"],
+            "abreviatura": "IE II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IE216EIb",
+            "id": "ee-c19",
+            "nombre": "Electivo de Formación I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EF I",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IE314EI",
+            "id": "ee-c20",
+            "nombre": "Metodología de la Investigación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IE502EI",
+            "id": "ppp-c02",
+            "nombre": "Práctica Pre Profesional I",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PPP I",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IE503EI",
+            "id": "ppp-c03",
+            "nombre": "Práctica Pre Profesional II",
+            "creditos": 7,
+            "grupoId": "ppp",
+            "abreviatura": "PPP II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IE404EIb",
+            "id": "ac-c04",
+            "nombre": "Seminario de Tesis",
+            "creditos": 2,
+            "grupoId": "ac",
+            "abreviatura": "ST",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL001",
+            "id": "el-c01",
+            "nombre": "Electivo de Especialidad III",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EE III",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL002",
+            "id": "el-c02",
+            "nombre": "Electivos de Especialidad IV",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EE IV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL003",
+            "id": "el-c03",
+            "nombre": "Electivos de Especialidad I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EE I",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL004",
+            "id": "el-c04",
+            "nombre": "Electivos de Especialidad II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EE II",
+            "ciclo": 10
+        }
+    ]
+}

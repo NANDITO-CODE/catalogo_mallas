@@ -1,0 +1,568 @@
+{
+    "facultad": "Ciencias Químicas, Físicas y Matemáticas",
+    "id": "fisica_unsaac_2017",
+    "nombre": "Física",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 13,
+            "minCreditos": 47,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#3498DB",
+            "minCursos": 22,
+            "minCreditos": 102,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "eee",
+            "nombre": "Electivos de Especialidad",
+            "color": "#9B59B6",
+            "minCursos": 13,
+            "minCreditos": 51,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#F5B7B7",
+            "minCursos": 5,
+            "minCreditos": 15,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#27AE60",
+            "minCursos": 1,
+            "minCreditos": 8,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "QU152AFI",
+            "id": "eg-c01",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QUI G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME164AFI",
+            "id": "eg-c02",
+            "nombre": "Matemática Básica I",
+            "creditos": 5,
+            "grupoId": "eg",
+            "abreviatura": "MB I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME165AFI",
+            "id": "eg-c03",
+            "nombre": "Matemática Básica II",
+            "creditos": 5,
+            "grupoId": "eg",
+            "abreviatura": "MB II",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME251AFI",
+            "id": "eg-c04",
+            "nombre": "Análisis Matemático I",
+            "creditos": 5,
+            "grupoId": "eg",
+            "abreviatura": "AM I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC154AFI",
+            "id": "eg-c05",
+            "nombre": "Redacción y Composición Castellana",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "RED C",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FI261AFI",
+            "id": "ee-c01",
+            "nombre": "Física I",
+            "creditos": 5,
+            "grupoId": "ee",
+            "abreviatura": "FIS I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI266AFI",
+            "id": "ee-c02",
+            "nombre": "Física Experimental I",
+            "creditos": 2,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "FIS EXP I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME252AFI",
+            "id": "ee-c03",
+            "nombre": "Análisis Matemático II",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c04"],
+            "abreviatura": "AM II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME660AFI",
+            "id": "ee-c04",
+            "nombre": "Estadística y Probabilidades",
+            "creditos": 5,
+            "grupoId": "ee",
+            "abreviatura": "EST P",
+            "ciclo": 2
+        },
+        {
+            "codigo": "DE171AFI",
+            "id": "eg-c06",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI051AFI",
+            "id": "eg-c07",
+            "nombre": "Actividades Artísticas y Deportivas",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "AAD",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI262AFI",
+            "id": "ee-c05",
+            "nombre": "Física II",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "FIS II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI265AFI",
+            "id": "ee-c06",
+            "nombre": "Física Experimental II",
+            "creditos": 2,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c02"],
+            "abreviatura": "FIS EXP II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME253AFI",
+            "id": "ee-c07",
+            "nombre": "Análisis Matemático III",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c03"],
+            "abreviatura": "AM III",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IF167AFI",
+            "id": "eg-c08",
+            "nombre": "Programación Digital",
+            "creditos": 5,
+            "grupoId": "eg",
+            "abreviatura": "PROG",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI581AFI",
+            "id": "eg-c09",
+            "nombre": "Historia de la Ciencia",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST C",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI052AFI",
+            "id": "eg-c10",
+            "nombre": "Actividades de Proyección Social e Investigación",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "APSI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI263AFI",
+            "id": "ee-c08",
+            "nombre": "Física III",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05"],
+            "abreviatura": "FIS III",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI267AFI",
+            "id": "ee-c09",
+            "nombre": "Física Experimental III",
+            "creditos": 2,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c06"],
+            "abreviatura": "FIS EXP III",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI272AFI",
+            "id": "ee-c10",
+            "nombre": "Termodinámica General",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05"],
+            "abreviatura": "TG",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI403AFI",
+            "id": "ee-c11",
+            "nombre": "Mecánica Clásica I",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05"],
+            "abreviatura": "MC I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME255AFI",
+            "id": "ee-c12",
+            "nombre": "Ecuaciones Diferenciales",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "ED",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI264AFI",
+            "id": "ee-c13",
+            "nombre": "Física IV",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c08"],
+            "abreviatura": "FIS IV",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FI268AFI",
+            "id": "ee-c14",
+            "nombre": "Física Experimental IV",
+            "creditos": 2,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c09"],
+            "abreviatura": "FIS EXP IV",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FI272AFI",
+            "id": "ee-c15",
+            "nombre": "Electromagnetismo I",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c08", "ee-c12"],
+            "abreviatura": "EM I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FI274AFI",
+            "id": "ee-c16",
+            "nombre": "Física Experimental V",
+            "creditos": 2,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c14"],
+            "abreviatura": "FIS EXP V",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AEX01",
+            "id": "aex-c01",
+            "nombre": "Electivo de Cultura General I",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "ECG I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FI273AFI",
+            "id": "ee-c17",
+            "nombre": "Física Moderna I",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c10"],
+            "abreviatura": "FM I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FI353AFI",
+            "id": "ee-c18",
+            "nombre": "Electrónica I",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c13"],
+            "abreviatura": "ELC I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FI401AFI",
+            "id": "ee-c19",
+            "nombre": "Métodos Matemáticos de la Física I",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c12"],
+            "abreviatura": "MMF I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AEX02",
+            "id": "aex-c02",
+            "nombre": "Electivo de Cultura General II",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "ECG II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AEX03",
+            "id": "aex-c03",
+            "nombre": "Electivo de Cultura General III",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "ECG III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FI407AFI",
+            "id": "ee-c20",
+            "nombre": "Mecánica Estadística",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c10"],
+            "abreviatura": "ME",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FI354AFI",
+            "id": "ee-c21",
+            "nombre": "Electrónica Experimental I",
+            "creditos": 2,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c18"],
+            "abreviatura": "ELC EXP I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FI402AFI",
+            "id": "ee-c22",
+            "nombre": "Métodos Matemáticos de la Física II",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c19"],
+            "abreviatura": "MMF II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EEE01",
+            "id": "eee-c01",
+            "nombre": "Electivo de Especialidad I",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EEE02",
+            "id": "eee-c02",
+            "nombre": "Electivo de Especialidad II",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FI408AFI",
+            "id": "ee-c23",
+            "nombre": "Física del Estado Sólido I",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c17"],
+            "abreviatura": "FES I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FI055AFI",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre Profesionales",
+            "creditos": 8,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EEE03",
+            "id": "eee-c03",
+            "nombre": "Electivo de Especialidad III",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EEE04",
+            "id": "eee-c04",
+            "nombre": "Electivo de Especialidad IV",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE IV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AEX04",
+            "id": "aex-c04",
+            "nombre": "Electivo de Cultura General IV",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "ECG IV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FI501AFI",
+            "id": "ee-c24",
+            "nombre": "Metodología de la Investigación Científica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MIC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE05",
+            "id": "eee-c05",
+            "nombre": "Electivo de Especialidad V",
+            "creditos": 5,
+            "grupoId": "eee",
+            "abreviatura": "EE V",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE06",
+            "id": "eee-c06",
+            "nombre": "Electivo de Especialidad VI",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE VI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE07",
+            "id": "eee-c07",
+            "nombre": "Electivo de Especialidad VII",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE VII",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE08",
+            "id": "eee-c08",
+            "nombre": "Electivo de Especialidad VIII",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE VIII",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AEX05",
+            "id": "aex-c05",
+            "nombre": "Electivo de Cultura General V",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "ECG V",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AEX06",
+            "id": "aex-c06",
+            "nombre": "Electivo de Cultura General VI",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "ECG VI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FI054AFI",
+            "id": "ee-c25",
+            "nombre": "Seminario de Física",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "SEM FIS",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE09",
+            "id": "eee-c09",
+            "nombre": "Electivo de Especialidad IX",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE IX",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE10",
+            "id": "eee-c10",
+            "nombre": "Electivo de Especialidad X",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE X",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE11",
+            "id": "eee-c11",
+            "nombre": "Electivo de Especialidad XI",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE XI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE12",
+            "id": "eee-c12",
+            "nombre": "Electivo de Especialidad XII",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE XII",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE13",
+            "id": "eee-c13",
+            "nombre": "Electivo de Especialidad XIII",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE XIII",
+            "ciclo": 10
+        }
+    ]
+}

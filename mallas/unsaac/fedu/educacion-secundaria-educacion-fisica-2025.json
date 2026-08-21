@@ -1,0 +1,589 @@
+{
+    "facultad": "Educación",
+    "id": "educacion_secundaria_educacion_fisica_unsaac_2025",
+    "nombre": "Educación Secundaria Especialidad Educación Física",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "ocg",
+            "nombre": "Obligatorias de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 10,
+            "minCreditos": 29,
+            "abreviatura": "OCG"
+        },
+        {
+            "id": "acc",
+            "nombre": "Actividades Co-curriculares",
+            "color": "#F39C12",
+            "minCursos": 5,
+            "minCreditos": 10,
+            "abreviatura": "ACC"
+        },
+        {
+            "id": "oe",
+            "nombre": "Obligatorias de Especialidad",
+            "color": "#5DADE2",
+            "minCursos": 39,
+            "minCreditos": 140,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#27AE60",
+            "minCursos": 5,
+            "minCreditos": 21,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "CB102",
+            "id": "ocg-c01",
+            "nombre": "Biología General",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "BG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP501",
+            "id": "ocg-c02",
+            "nombre": "Psicología General",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "PG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC102",
+            "id": "ocg-c03",
+            "nombre": "Lengua Castellana",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "LC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME101",
+            "id": "ocg-c04",
+            "nombre": "Matemática Básica I",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "MB I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE101",
+            "id": "ocg-c05",
+            "nombre": "Constitución Política y DD.HH.",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "CP DDHH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IF501",
+            "id": "ocg-c06",
+            "nombre": "Computación Básica",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "CB",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED103",
+            "id": "ocg-c07",
+            "nombre": "Metodología del Trabajo Académico",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "MTA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC112",
+            "id": "ocg-c08",
+            "nombre": "Taller de Comunicación",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "TALL COM",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP504",
+            "id": "oe-c01",
+            "nombre": "Psicología Evolutiva",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "PE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED210",
+            "id": "oe-c02",
+            "nombre": "Educación y Salud",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EYS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED203",
+            "id": "oe-c03",
+            "nombre": "Corrientes Pedagógicas Contemporáneas",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "CPC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED630",
+            "id": "oe-c04",
+            "nombre": "Gimnasia Educativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "GE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED631",
+            "id": "oe-c05",
+            "nombre": "Bioantropometría",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "BA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED101",
+            "id": "ocg-c09",
+            "nombre": "Seminario de Filosofía",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "SF",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED206",
+            "id": "oe-c06",
+            "nombre": "Currículo",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CURR",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED202",
+            "id": "oe-c07",
+            "nombre": "Psicología del Aprendizaje",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED214",
+            "id": "oe-c08",
+            "nombre": "Educación Intercultural",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EDIN",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED647",
+            "id": "oe-c09",
+            "nombre": "Juegos y Deportes Alternativos",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "JDA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED635",
+            "id": "oe-c10",
+            "nombre": "Gimnasia Deportiva",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "GD",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED204",
+            "id": "oe-c11",
+            "nombre": "Gerencia Educativa I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GE I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED207",
+            "id": "oe-c12",
+            "nombre": "Estrategias Instruccionales",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ESTINS",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED212",
+            "id": "oe-c13",
+            "nombre": "Filosofía Educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED619",
+            "id": "acc-c01",
+            "nombre": "Educación Artística",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "EA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED633",
+            "id": "oe-c14",
+            "nombre": "Atletismo I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ATL I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED634",
+            "id": "oe-c15",
+            "nombre": "Voleibol I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "VOL I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED638",
+            "id": "oe-c16",
+            "nombre": "Educación Psicomotriz",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EPM",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED211",
+            "id": "oe-c17",
+            "nombre": "Sociología de la Educación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "SE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED205",
+            "id": "oe-c18",
+            "nombre": "Gerencia Educativa II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c11"],
+            "abreviatura": "GE II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED208",
+            "id": "oe-c19",
+            "nombre": "Evaluación Educativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EVAL EDU",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED209",
+            "id": "oe-c20",
+            "nombre": "Educación Ambiental",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EAMB",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED636",
+            "id": "oe-c21",
+            "nombre": "Atletismo II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c14"],
+            "abreviatura": "ATL II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED637",
+            "id": "oe-c22",
+            "nombre": "Voleibol II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c15"],
+            "abreviatura": "VOL II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED215",
+            "id": "oe-c23",
+            "nombre": "Taller de Tutoría Educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TTE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED216",
+            "id": "oe-c24",
+            "nombre": "Tecnología de la Información y Comunicación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TIC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED559",
+            "id": "ppp-c01",
+            "nombre": "Recursos Didácticos (Educación Física)",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "RD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS151",
+            "id": "acc-c02",
+            "nombre": "Folklore y Arte Popular",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "FAP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED644",
+            "id": "oe-c25",
+            "nombre": "Tecnología Didáctica de la Educación Física",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "TDEF",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED639",
+            "id": "oe-c26",
+            "nombre": "Fútbol I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FUT I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED640",
+            "id": "oe-c27",
+            "nombre": "Natación I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "NAT I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED598",
+            "id": "ppp-c02",
+            "nombre": "Práctica Pedagógica I (Educación Física)",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PP I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME652",
+            "id": "oe-c28",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EST GEN",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED642",
+            "id": "oe-c29",
+            "nombre": "Fútbol II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c26"],
+            "abreviatura": "FUT II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED643",
+            "id": "oe-c30",
+            "nombre": "Natación II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c27"],
+            "abreviatura": "NAT II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED641",
+            "id": "oe-c31",
+            "nombre": "Biomecánica del Movimiento",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "BM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED217",
+            "id": "oe-c32",
+            "nombre": "Historia de la Educación Peruana",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "HEP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED104",
+            "id": "oe-c33",
+            "nombre": "Investigación Educativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "IE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED599",
+            "id": "ppp-c03",
+            "nombre": "Práctica Pedagógica II (Educación Física)",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c02"],
+            "abreviatura": "PP II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MH197",
+            "id": "oe-c34",
+            "nombre": "Fisiología del Esfuerzo Físico",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c01"],
+            "abreviatura": "FEF",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED646",
+            "id": "oe-c35",
+            "nombre": "Básquetbol I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "BAS I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED645",
+            "id": "oe-c36",
+            "nombre": "Teoría y Práctica del Entrenamiento Deportivo",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "TPED",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED618",
+            "id": "acc-c03",
+            "nombre": "Educación Física y Deportes",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "EFD",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED600",
+            "id": "ppp-c04",
+            "nombre": "Práctica Docente I (Educación Física)",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c03"],
+            "abreviatura": "PD I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP165",
+            "id": "acc-c04",
+            "nombre": "Desarrollo Personal",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "DP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED649",
+            "id": "oe-c37",
+            "nombre": "Gestión Deportiva",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "GDEP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED648",
+            "id": "oe-c38",
+            "nombre": "Básquetbol II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c35"],
+            "abreviatura": "BAS II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED105",
+            "id": "ocg-c10",
+            "nombre": "Seminario de Investigación Educativa",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "SIE",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED632",
+            "id": "oe-c39",
+            "nombre": "Seminario de Investigación Educación Física",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c33", "ocg-c10"],
+            "abreviatura": "SIEF",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ED601",
+            "id": "ppp-c05",
+            "nombre": "Práctica Docente II (Educación Física)",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c04"],
+            "abreviatura": "PD II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "TU501",
+            "id": "acc-c05",
+            "nombre": "Educación y Turismo",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "ET",
+            "ciclo": 10
+        }
+    ]
+}

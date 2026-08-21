@@ -1,0 +1,610 @@
+{
+    "facultad": "Ciencias Sociales",
+    "id": "arqueologia_unsaac_2025",
+    "nombre": "Arqueología",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 12,
+            "minCreditos": 43,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ac",
+            "nombre": "Actividades Co-Curriculares",
+            "color": "#E67E22",
+            "minCursos": 3,
+            "minCreditos": 6,
+            "abreviatura": "AC"
+        },
+        {
+            "id": "fpb",
+            "nombre": "Formación Profesional Básica",
+            "color": "#5DADE2",
+            "minCursos": 8,
+            "minCreditos": 31,
+            "abreviatura": "FPB"
+        },
+        {
+            "id": "fpe",
+            "nombre": "Formación Especializada",
+            "color": "#27AE60",
+            "minCursos": 28,
+            "minCreditos": 99,
+            "abreviatura": "FPE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#BDC3C7",
+            "minCursos": 1,
+            "minCreditos": 10,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "ME901",
+            "id": "eg-c01",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP901",
+            "id": "eg-c02",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED901",
+            "id": "eg-c03",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC901",
+            "id": "eg-c04",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RED T",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS901",
+            "id": "eg-c05",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SOC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE901",
+            "id": "eg-c06",
+            "nombre": "Constitución Política y DD.HH",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP904",
+            "id": "eg-c07",
+            "nombre": "Introducción a la Epistemología",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EPIST",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP903",
+            "id": "eg-c08",
+            "nombre": "Psicología General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "PS G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF902",
+            "id": "eg-c09",
+            "nombre": "Lenguaje y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP902",
+            "id": "eg-c10",
+            "nombre": "Liderazgo y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LYHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AQ211",
+            "id": "fpb-c01",
+            "nombre": "Arqueología General",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "ARQ G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AQ212",
+            "id": "fpb-c02",
+            "nombre": "Legislación del Patrimonio Cultural",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "LPC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CB503",
+            "id": "fpb-c03",
+            "nombre": "Ecología General Aplicada a la Arqueología",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "EGAA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "GO103",
+            "id": "fpb-c04",
+            "nombre": "Geología Aplicada a la Arqueología",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "GEAA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AQ301",
+            "id": "fpb-c05",
+            "nombre": "Ceramografía",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "CER",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AQ213",
+            "id": "fpb-c06",
+            "nombre": "Arqueología Mesoamérica Comparada",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "prerequisitos": ["fpb-c01"],
+            "abreviatura": "AMC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AQ214",
+            "id": "fpb-c07",
+            "nombre": "Historia de la Arqueología Peruana",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "HAP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AQ702",
+            "id": "fpe-c01",
+            "nombre": "Arqueología del Cerámico Pre-Cerámico",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "ACPC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AQ215",
+            "id": "fpe-c02",
+            "nombre": "Taller I (Dibujo Arqueológico con Ordenador)",
+            "creditos": 2,
+            "grupoId": "fpe",
+            "abreviatura": "T I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AQ703",
+            "id": "fpb-c08",
+            "nombre": "Metodología de la Investigación Arqueológica I",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "MIA I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AQ704",
+            "id": "fpe-c03",
+            "nombre": "Arqueología Andina del Horizonte Temprano",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpb-c01"],
+            "abreviatura": "AAHT",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AQ705",
+            "id": "fpe-c04",
+            "nombre": "Teoría del Patrimonio Cultural",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "TPC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AQ216",
+            "id": "fpe-c05",
+            "nombre": "Taller II (Historia de la Arqueología)",
+            "creditos": 2,
+            "grupoId": "fpe",
+            "abreviatura": "T II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AQ706",
+            "id": "fpe-c06",
+            "nombre": "Tecnología Andina Prehispánica",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "TAP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AQ707",
+            "id": "fpe-c07",
+            "nombre": "Arqueología Sudamericana Comparada",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "ASC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AQ223",
+            "id": "fpe-c08",
+            "nombre": "Etnohistoria",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "ET HIST",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AQ708",
+            "id": "fpe-c09",
+            "nombre": "Gestión del Patrimonio Cultural Arqueológico",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "GPCA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AQ709",
+            "id": "fpe-c10",
+            "nombre": "Conservación y Restauración del Patrimonio Cultural",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "CRPC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AQ710",
+            "id": "fpe-c11",
+            "nombre": "Arqueología del Período Intermedio Temprano",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c03"],
+            "abreviatura": "APIT",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AQ711",
+            "id": "fpe-c12",
+            "nombre": "Museología y Museografía I",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "MUS I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AQ712",
+            "id": "fpe-c13",
+            "nombre": "Teoría Arqueológica",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "TA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AQ716",
+            "id": "fpb-c09",
+            "nombre": "Sistema de la Información Geográfica Aplicada a la Arqueología",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "SIGAA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AQ713",
+            "id": "fpe-c14",
+            "nombre": "Métodos y Técnicas del Horizonte Datación Medio",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "MTHDM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AQ218",
+            "id": "fpe-c15",
+            "nombre": "Taller III (Cerámica)",
+            "creditos": 2,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c02"],
+            "abreviatura": "T III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AQ219",
+            "id": "fpe-c16",
+            "nombre": "Taller IV (Metalurgia)",
+            "creditos": 2,
+            "grupoId": "fpe",
+            "abreviatura": "T IV",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AQ221",
+            "id": "ac-c01",
+            "nombre": "Taller V (Textilería)",
+            "creditos": 2,
+            "grupoId": "ac",
+            "abreviatura": "T V",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EN180",
+            "id": "ac-c02",
+            "nombre": "Primeros Auxilios",
+            "creditos": 2,
+            "grupoId": "ac",
+            "abreviatura": "PA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AQ709",
+            "id": "fpe-c17",
+            "nombre": "Conservación y Restauración del Patrimonio Inmueble",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "CRPI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AQ717",
+            "id": "fpb-c10",
+            "nombre": "Metodología de la Investigación Arqueológica II",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "prerequisitos": ["fpb-c08"],
+            "abreviatura": "MIA II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AQ718",
+            "id": "fpe-c18",
+            "nombre": "Arqueología del Período Intermedio Tardío",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c11"],
+            "abreviatura": "APITa",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AQ720",
+            "id": "fpe-c19",
+            "nombre": "Textilería Prehispánica",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "TEX",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AQ706",
+            "id": "fpe-c20",
+            "nombre": "Arqueología y Urbanismo Prehispánico",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "AUP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AQ731",
+            "id": "fpe-c21",
+            "nombre": "Etnoarqueología",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "ET ARQ",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AQ224",
+            "id": "fpe-c22",
+            "nombre": "Arqueología Andina y Amazónicas",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "AAA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AQ721",
+            "id": "fpe-c23",
+            "nombre": "Iconografía Prehispánica",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "ICO",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AQ726",
+            "id": "fpb-c11",
+            "nombre": "Patrimonio Cultural Ordenador Aplicado a la Arqueología",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "PCOAA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AQ727",
+            "id": "fpe-c24",
+            "nombre": "Seminario de Investigación Arqueológica I",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpb-c10"],
+            "abreviatura": "SIA I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AQ719",
+            "id": "fpe-c25",
+            "nombre": "Arqueología del Período Horizonte Tardío",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c14"],
+            "abreviatura": "APHT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AQ222",
+            "id": "ac-c03",
+            "nombre": "Taller VI (Osteología)",
+            "creditos": 2,
+            "grupoId": "ac",
+            "abreviatura": "T VI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AQ729",
+            "id": "fpe-c26",
+            "nombre": "Arqueobotánica",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "ABT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AQ723",
+            "id": "fpe-c27",
+            "nombre": "Teoría Arqueológica II",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c13"],
+            "abreviatura": "TA II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AQ728",
+            "id": "fpe-c28",
+            "nombre": "Arqueología Histórica",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "AH",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AQ735",
+            "id": "fpe-c29",
+            "nombre": "Seminario de Investigación Etnográfica",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "SIE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AQ725",
+            "id": "fpe-c30",
+            "nombre": "Arqueología Amazónica",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "AAM",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AQ732",
+            "id": "fpe-c31",
+            "nombre": "Seminario de Gestión del Patrimonio Cultural",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "SGPC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AQ734",
+            "id": "fpe-c32",
+            "nombre": "Arqueología del Cusco",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "AC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AQ801",
+            "id": "ppp-c01",
+            "nombre": "Práctica Pre-Profesional en Investigación Arqueológica",
+            "creditos": 10,
+            "grupoId": "ppp",
+            "abreviatura": "PPP IA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AQ802",
+            "id": "ppp-c02",
+            "nombre": "Práctica Pre-Profesional en Gestión del Patrimonio Cultural",
+            "creditos": 10,
+            "grupoId": "ppp",
+            "abreviatura": "PPP GPC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AQ803",
+            "id": "ppp-c03",
+            "nombre": "Práctica Pre-Profesional en Conservación y Restauración del Patrimonio Cultural",
+            "creditos": 10,
+            "grupoId": "ppp",
+            "abreviatura": "PPP CRPC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AQ501",
+            "id": "fpe-c33",
+            "nombre": "Caminata",
+            "creditos": 2,
+            "grupoId": "fpe",
+            "abreviatura": "CAM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AQ801X",
+            "id": "ppp-c04",
+            "nombre": "Práctica Pre-Profesional en Investigación Arqueológica (Ciclo X)",
+            "creditos": 10,
+            "grupoId": "ppp",
+            "abreviatura": "PPP IA X",
+            "ciclo": 10
+        }
+    ]
+}

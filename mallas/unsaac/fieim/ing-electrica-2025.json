@@ -1,0 +1,571 @@
+{
+    "facultad": "Ingeniería Eléctrica, Electrónica, Informática y Mecánica",
+    "id": "ing_electrica_unsaac_2025",
+    "nombre": "Ingeniería Eléctrica",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#5DADE2",
+            "minCursos": 12,
+            "minCreditos": 44,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "fb",
+            "nombre": "Formación Básica",
+            "color": "#F1C40F",
+            "minCursos": 20,
+            "minCreditos": 73,
+            "abreviatura": "FB"
+        },
+        {
+            "id": "fe",
+            "nombre": "Formación Especializada",
+            "color": "#27AE60",
+            "minCursos": 20,
+            "minCreditos": 76,
+            "abreviatura": "FE"
+        },
+        {
+            "id": "el",
+            "nombre": "Cursos Electivos",
+            "color": "#9B59B6",
+            "minCursos": 4,
+            "minCreditos": 15,
+            "abreviatura": "EL"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E67E22",
+            "minCursos": 1,
+            "minCreditos": 4,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MEG01",
+            "id": "eg-c01",
+            "nombre": "Álgebra y Geometría Analítica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "AGA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG02",
+            "id": "eg-c02",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CAL I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FIG01",
+            "id": "eg-c03",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IEG01",
+            "id": "eg-c04",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG01",
+            "id": "eg-c05",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01",
+            "id": "eg-c06",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IE101",
+            "id": "eg-c07",
+            "nombre": "Fundamentos de Ingeniería Eléctrica",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG04",
+            "id": "eg-c08",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "prerequisitos": ["eg-c02"],
+            "abreviatura": "CAL II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI105",
+            "id": "eg-c09",
+            "nombre": "Electromagnetismo y Óptica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "prerequisitos": ["eg-c03"],
+            "abreviatura": "EO",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01",
+            "id": "eg-c10",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03",
+            "id": "eg-c11",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01",
+            "id": "eg-c12",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IE104",
+            "id": "fb-c01",
+            "nombre": "Circuitos Eléctricos I",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "CE I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME105",
+            "id": "fb-c02",
+            "nombre": "Cálculo III",
+            "creditos": 4,
+            "grupoId": "fb",
+            "prerequisitos": ["eg-c08"],
+            "abreviatura": "CAL III",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI106",
+            "id": "fb-c03",
+            "nombre": "Fluidos, Calor y Sonido",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "FCS",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI105B",
+            "id": "fb-c04",
+            "nombre": "Dispositivos Electrónicos",
+            "creditos": 3,
+            "grupoId": "fb",
+            "abreviatura": "DE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IE103",
+            "id": "fb-c05",
+            "nombre": "Dibujo Técnico Asistido por Computador",
+            "creditos": 3,
+            "grupoId": "fb",
+            "abreviatura": "DTAC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IF103",
+            "id": "fb-c06",
+            "nombre": "Algoritmos de Programación",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "AP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IE106",
+            "id": "fb-c07",
+            "nombre": "Circuitos Eléctricos II",
+            "creditos": 4,
+            "grupoId": "fb",
+            "prerequisitos": ["fb-c01"],
+            "abreviatura": "CE II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME106",
+            "id": "fb-c08",
+            "nombre": "Cálculo IV",
+            "creditos": 4,
+            "grupoId": "fb",
+            "prerequisitos": ["fb-c02"],
+            "abreviatura": "CAL IV",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI107",
+            "id": "fb-c09",
+            "nombre": "Teoría de Campos Electromagnéticos",
+            "creditos": 3,
+            "grupoId": "fb",
+            "prerequisitos": ["eg-c09"],
+            "abreviatura": "TCE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IE105",
+            "id": "fb-c10",
+            "nombre": "Circuitos Analógicos Integrados I",
+            "creditos": 3,
+            "grupoId": "fb",
+            "prerequisitos": ["fb-c04"],
+            "abreviatura": "CAI I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MC101",
+            "id": "fb-c11",
+            "nombre": "Termodinámica",
+            "creditos": 3,
+            "grupoId": "fb",
+            "abreviatura": "TERMO",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IF104",
+            "id": "fb-c12",
+            "nombre": "Métodos Numéricos",
+            "creditos": 3,
+            "grupoId": "fb",
+            "abreviatura": "MN",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IE503",
+            "id": "fb-c13",
+            "nombre": "Software Especializados de Ingeniería Eléctrica",
+            "creditos": 2,
+            "grupoId": "fb",
+            "abreviatura": "SEIE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MC102",
+            "id": "fb-c14",
+            "nombre": "Resistencia de Materiales",
+            "creditos": 3,
+            "grupoId": "fb",
+            "abreviatura": "RM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE301",
+            "id": "fb-c15",
+            "nombre": "Turbomáquinas",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "TM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE505",
+            "id": "fb-c16",
+            "nombre": "Energías Renovables y Desarrollo Sostenible",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "ERDS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE504",
+            "id": "fb-c17",
+            "nombre": "Ética en la Ingeniería",
+            "creditos": 3,
+            "grupoId": "fb",
+            "abreviatura": "EI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE501",
+            "id": "fb-c18",
+            "nombre": "Gestión y Liderazgo en Actividades Eléctricas",
+            "creditos": 3,
+            "grupoId": "fb",
+            "abreviatura": "GLAE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE502",
+            "id": "fb-c19",
+            "nombre": "Emprendimiento e Innovación en la Ingeniería Eléctrica",
+            "creditos": 3,
+            "grupoId": "fb",
+            "abreviatura": "EIIE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE403",
+            "id": "fe-c01",
+            "nombre": "Calidad de Energía Eléctrica",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "CEE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE302",
+            "id": "fe-c02",
+            "nombre": "Máquinas Eléctricas I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "ME I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE304",
+            "id": "fe-c03",
+            "nombre": "Diseño de Máquinas Eléctricas I",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "DME I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE405",
+            "id": "fe-c04",
+            "nombre": "Instalaciones Eléctricas en Edificaciones",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "IEE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE205",
+            "id": "fe-c05",
+            "nombre": "Electrónica de Potencia en Sistemas Eléctricos",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "EPSE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE107",
+            "id": "fe-c06",
+            "nombre": "Circuitos Analógicos Integrados II",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fb-c10"],
+            "abreviatura": "CAI II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IE404",
+            "id": "fe-c07",
+            "nombre": "Sistemas Eléctricos de Potencia I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "SEP I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE303",
+            "id": "fe-c08",
+            "nombre": "Máquinas Eléctricas II",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c02"],
+            "abreviatura": "ME II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE305",
+            "id": "fe-c09",
+            "nombre": "Diseño de Máquinas Eléctricas II",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c03"],
+            "abreviatura": "DME II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE507",
+            "id": "fe-c10",
+            "nombre": "Generación Distribuida y Micro Redes",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "GDMR",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE109",
+            "id": "fe-c11",
+            "nombre": "Circuitos Lógicos y Secuenciales",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "CLS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IE407",
+            "id": "fe-c12",
+            "nombre": "Sistemas Eléctricos de Potencia II",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c07"],
+            "abreviatura": "SEP II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE308",
+            "id": "fe-c13",
+            "nombre": "Centrales Eléctricas I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "CE I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE110",
+            "id": "fe-c14",
+            "nombre": "Mediciones Eléctricas I",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "ME I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE110B",
+            "id": "fe-c15",
+            "nombre": "Mediciones Eléctricas II",
+            "creditos": 3,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c14"],
+            "abreviatura": "ME II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE306",
+            "id": "fe-c16",
+            "nombre": "Sistemas de Control",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "SC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IE309",
+            "id": "fe-c17",
+            "nombre": "Centrales Eléctricas II",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c13"],
+            "abreviatura": "CE II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE409",
+            "id": "fe-c18",
+            "nombre": "Formulación y Evaluación de Proyectos",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "FEP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EC101",
+            "id": "fe-c19",
+            "nombre": "Ingeniería Económica Aplicada",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "IEA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE410",
+            "id": "fe-c20",
+            "nombre": "Protección de Sistemas Eléctricos",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c12"],
+            "abreviatura": "PSE",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IE600",
+            "id": "el-c01",
+            "nombre": "Electivo de Especialidad",
+            "creditos": 4,
+            "grupoId": "el",
+            "abreviatura": "EE",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IE506",
+            "id": "el-c02",
+            "nombre": "Metodología de la Investigación",
+            "creditos": 2,
+            "grupoId": "el",
+            "abreviatura": "MI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IE509",
+            "id": "el-c03",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 3,
+            "grupoId": "el",
+            "prerequisitos": ["el-c02"],
+            "abreviatura": "TI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IE410B",
+            "id": "ppp-c01",
+            "nombre": "Proyecto de Tesis",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PT",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IE600B",
+            "id": "el-c04",
+            "nombre": "Electivo de Especialidad II",
+            "creditos": 4,
+            "grupoId": "el",
+            "abreviatura": "EE II",
+            "ciclo": 10
+        }
+    ]
+}

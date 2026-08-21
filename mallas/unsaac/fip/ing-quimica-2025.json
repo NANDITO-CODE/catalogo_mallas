@@ -1,0 +1,683 @@
+{
+    "facultad": "Ingeniería de Procesos",
+    "id": "ing_quimica_unsaac_2025",
+    "nombre": "Ingeniería Química",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 10,
+            "minCreditos": 35,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 19,
+            "minCreditos": 76,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 22,
+            "minCreditos": 84,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "ac",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#C0392B",
+            "minCursos": 3,
+            "minCreditos": 6,
+            "abreviatura": "AC"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre-Profesionales",
+            "color": "#E67E22",
+            "minCursos": 1,
+            "minCreditos": 5,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "ME901",
+            "id": "eg-c01",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC901",
+            "id": "eg-c02",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED901",
+            "id": "eg-c03",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP901",
+            "id": "eg-c04",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FE",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS901",
+            "id": "eg-c05",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE901",
+            "id": "eg-c06",
+            "nombre": "Constitución Política del Perú y DDHH",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDDHH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME903",
+            "id": "eg-c07",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "prerequisitos": ["eg-c01"],
+            "abreviatura": "CAL I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI902",
+            "id": "eg-c08",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QU121",
+            "id": "ee-c01",
+            "nombre": "Química I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "QUI I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IG478",
+            "id": "ee-c02",
+            "nombre": "Introducción a la Tecnología Industrial",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ITI",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP902",
+            "id": "eg-c09",
+            "nombre": "Liderazgo y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF902",
+            "id": "eg-c10",
+            "nombre": "Tecnologías de la Información y Comunicación",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME904",
+            "id": "ee-c03",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c07"],
+            "abreviatura": "CAL II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI903",
+            "id": "ee-c04",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c08"],
+            "abreviatura": "FIS II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "QU122",
+            "id": "ee-c05",
+            "nombre": "Química II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "QUI II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IQ601",
+            "id": "ee-c06",
+            "nombre": "Química Orgánica para Ing. Química",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "QOIQ",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IQ634",
+            "id": "es-c01",
+            "nombre": "Tecnología del Cuero y Pelletería",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TCP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ID004",
+            "id": "ac-c01",
+            "nombre": "Educación Física y Deportes",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "EFD",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IQ648",
+            "id": "es-c02",
+            "nombre": "Programación Aplicada a Ingeniería Química",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PAIQ",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IQ603",
+            "id": "ee-c07",
+            "nombre": "Métodos Matemáticos en Ing. Química",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c03"],
+            "abreviatura": "MMIQ",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI904",
+            "id": "ee-c08",
+            "nombre": "Física III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "FIS III",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EL646",
+            "id": "ee-c09",
+            "nombre": "Electrónica Básica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EB",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IQ626",
+            "id": "ee-c10",
+            "nombre": "Principios de los Procesos I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PP I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "QU124",
+            "id": "es-c03",
+            "nombre": "Química Analítica Instrumental",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "QAI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "QU125",
+            "id": "es-c04",
+            "nombre": "Bioquímica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "BQ",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IQ657",
+            "id": "es-c05",
+            "nombre": "Recursos Orgánicos para Industria",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ROI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ID005",
+            "id": "ac-c02",
+            "nombre": "Actividades Artísticas",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IQ611",
+            "id": "ee-c11",
+            "nombre": "Estadística Industrial",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FI904b",
+            "id": "ee-c12",
+            "nombre": "Materiales de Ingeniería",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ608",
+            "id": "es-c06",
+            "nombre": "Ingeniería Económica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ608b",
+            "id": "es-c07",
+            "nombre": "Balance de Materia y Energía",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "BME",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ630",
+            "id": "es-c08",
+            "nombre": "Principios de los Procesos II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c10"],
+            "abreviatura": "PP II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "QU123",
+            "id": "es-c09",
+            "nombre": "Química Analítica de Aguas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "QAA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ641",
+            "id": "es-c10",
+            "nombre": "Tecnología de los Productos Naturales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TPN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ649",
+            "id": "es-c11",
+            "nombre": "Creatividad e Innovación",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ612",
+            "id": "es-c12",
+            "nombre": "Fenómenos de Transporte",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FT",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ613",
+            "id": "es-c13",
+            "nombre": "Operaciones Unitarias I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c08"],
+            "abreviatura": "OU I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ621",
+            "id": "es-c14",
+            "nombre": "Formulación y Evaluación de Proyectos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "FEP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ616",
+            "id": "es-c15",
+            "nombre": "Administración de Operaciones",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "AO",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ617",
+            "id": "es-c16",
+            "nombre": "Materiales No Metálicos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MNM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CB902",
+            "id": "es-c17",
+            "nombre": "Microbiología Industrial",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ635",
+            "id": "es-c18",
+            "nombre": "Metalurgia General",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MG",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ633",
+            "id": "es-c19",
+            "nombre": "Creatividad e Innovación",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ647",
+            "id": "es-c20",
+            "nombre": "Instrumentación Industrial",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ614",
+            "id": "es-c21",
+            "nombre": "Operaciones Unitarias II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c13"],
+            "abreviatura": "OU II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ651",
+            "id": "es-c22",
+            "nombre": "Tesis I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "T I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ626",
+            "id": "es-c23",
+            "nombre": "Gestión del Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GMA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ626b",
+            "id": "es-c24",
+            "nombre": "Seguridad Industrial",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ624",
+            "id": "es-c25",
+            "nombre": "Ingeniería de las Reacciones Químicas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IRQ",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ637",
+            "id": "es-c26",
+            "nombre": "Metalurgia General",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MG",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ632",
+            "id": "es-c27",
+            "nombre": "Fermentaciones Industriales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "FI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ642",
+            "id": "es-c28",
+            "nombre": "Diseño de Procesos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ638",
+            "id": "es-c29",
+            "nombre": "Ingeniería Electroquímica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IEQ",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ615",
+            "id": "es-c30",
+            "nombre": "Termodinámica para Ingeniería Química",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TIQ",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ID002",
+            "id": "ac-c03",
+            "nombre": "Defensa Nacional",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "DN",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ618",
+            "id": "es-c31",
+            "nombre": "Control de Procesos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ617b",
+            "id": "es-c32",
+            "nombre": "Ingeniería de las Separaciones Mecánica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ISM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ620",
+            "id": "es-c33",
+            "nombre": "Operaciones de Separación no Mecánica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "OSM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ636",
+            "id": "es-c34",
+            "nombre": "Refinación del Petróleo",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "RP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ627",
+            "id": "es-c35",
+            "nombre": "Control de la Contaminación Industrial",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CCI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ628",
+            "id": "es-c36",
+            "nombre": "Procesamiento de Minerales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ630",
+            "id": "es-c37",
+            "nombre": "Tecnología de Alimentos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ652",
+            "id": "es-c38",
+            "nombre": "Tesis II",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["es-c22"],
+            "abreviatura": "T II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ643",
+            "id": "es-c39",
+            "nombre": "Seguridad Industrial II",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SI II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ644",
+            "id": "es-c40",
+            "nombre": "Gestión y Control de Calidad en la Industria",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GCCI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ639",
+            "id": "es-c41",
+            "nombre": "Industria Petroquímica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ619",
+            "id": "es-c42",
+            "nombre": "Diseño de Plantas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ616b",
+            "id": "es-c43",
+            "nombre": "Ingeniería del Gas Natural",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IGN",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ971",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre-Profesionales",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        }
+    ]
+}

@@ -1,0 +1,646 @@
+{
+    "facultad": "Medicina Humana",
+    "id": "odontologia_unsaac_2025",
+    "nombre": "Odontología",
+    "universidad": "UNSAAC",
+    "ciclos": 11,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#D5D8DC",
+            "minCursos": 12,
+            "minCreditos": 44,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos Básicos",
+            "color": "#F5CBA7",
+            "minCursos": 18,
+            "minCreditos": 66,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#AED6F1",
+            "minCursos": 25,
+            "minCreditos": 90,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "pp",
+            "nombre": "Prácticas Preprofesionales",
+            "color": "#A9DFBF",
+            "minCursos": 6,
+            "minCreditos": 14,
+            "abreviatura": "PP"
+        },
+        {
+            "id": "in",
+            "nombre": "Internado",
+            "color": "#D35400",
+            "minCursos": 2,
+            "minCreditos": 16,
+            "abreviatura": "IN"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MEG05AOD",
+            "id": "eg-c01",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LCG01AOD",
+            "id": "eg-c02",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "OD01AOD",
+            "id": "ee-c01",
+            "nombre": "Embriología General Estomatológica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EGE",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AOD",
+            "id": "eg-c03",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG01AOD",
+            "id": "eg-c04",
+            "nombre": "Biología Celular y Molecular",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BCM",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG02AOD",
+            "id": "eg-c05",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FIG02OD",
+            "id": "eg-c06",
+            "nombre": "Biofísica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BF",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QUG02AOD",
+            "id": "ee-c02",
+            "nombre": "Química I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "QUI I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "OD02AOD",
+            "id": "ee-c03",
+            "nombre": "Anatomía Humana General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "AHG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG06AOD",
+            "id": "ee-c04",
+            "nombre": "Bioestadística General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "BG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FPG01AOD",
+            "id": "eg-c07",
+            "nombre": "Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01AOD",
+            "id": "eg-c08",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "OD07AOD",
+            "id": "ee-c05",
+            "nombre": "Bioquímica Aplicada",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "BA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OD08AOD",
+            "id": "ee-c06",
+            "nombre": "Microbiología General y Estomatológica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MGE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OD05AOD",
+            "id": "ee-c07",
+            "nombre": "Anatomía de Cabeza y Cuello",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ACC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OD03AOD",
+            "id": "ee-c08",
+            "nombre": "Histología General y Estomatológica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HGE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OD06AOD",
+            "id": "ee-c09",
+            "nombre": "Fisiología General y Estomatológica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FGE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OD04AOD",
+            "id": "ee-c10",
+            "nombre": "Metodología de la Investigación",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OD09AOD",
+            "id": "ee-c11",
+            "nombre": "Biomateriales",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "BM",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OD11AOD",
+            "id": "ee-c12",
+            "nombre": "Farmacología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FAR",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OD10AOD",
+            "id": "ee-c13",
+            "nombre": "Anatomía de Dentaria",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "AD",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OD13AOD",
+            "id": "es-c01",
+            "nombre": "Diagnóstico por Imágenes",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OD12AOD",
+            "id": "ee-c14",
+            "nombre": "Semiología General y Estomatológica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "SGE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OD14AOD",
+            "id": "ee-c15",
+            "nombre": "Ética y Deontología",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ED",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OD17AOD",
+            "id": "es-c02",
+            "nombre": "Estomatología Rehabilitadora Removible",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ERR",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OD18AOD",
+            "id": "es-c03",
+            "nombre": "Emergencias Odontológicas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EO",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OD19AOD",
+            "id": "es-c04",
+            "nombre": "Operatoria Dental I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "OD I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OD15AOD",
+            "id": "es-c05",
+            "nombre": "Medicina y Patología Estomatológica I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MPE I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OD16AOD",
+            "id": "es-c06",
+            "nombre": "Oclusión",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "OCL",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OD20AOD",
+            "id": "es-c07",
+            "nombre": "Farmacología Aplicada",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c12"],
+            "abreviatura": "FA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OD25AOD",
+            "id": "es-c08",
+            "nombre": "Estomatología Rehabilitadora Fija",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ERF",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OD24AOD",
+            "id": "es-c09",
+            "nombre": "Cirugía Bucal I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CB I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OD22AOD",
+            "id": "es-c10",
+            "nombre": "Medicina y Patología Estomatológica II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c05"],
+            "abreviatura": "MPE II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OD26AOD",
+            "id": "es-c11",
+            "nombre": "Endodoncia I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "END I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OD27AOD",
+            "id": "es-c12",
+            "nombre": "Ortodoncia I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ORT I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OD29AOD",
+            "id": "pp-c01",
+            "nombre": "Odontopediatría I",
+            "creditos": 3,
+            "grupoId": "pp",
+            "abreviatura": "OP I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OD31AOD",
+            "id": "es-c13",
+            "nombre": "Operatoria Dental II",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c04"],
+            "abreviatura": "OD II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OD32AOD",
+            "id": "es-c14",
+            "nombre": "Cirugía Bucal II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c09"],
+            "abreviatura": "CB II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OD33AOD",
+            "id": "es-c15",
+            "nombre": "Periodoncia I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PER I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OD30AOD",
+            "id": "es-c16",
+            "nombre": "Operatoria Dental III",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c13"],
+            "abreviatura": "OD III",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OD34AOD",
+            "id": "es-c17",
+            "nombre": "Clínica Integral del Niño y el Adolescente",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CINA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OD21AOD",
+            "id": "es-c18",
+            "nombre": "Medicina Interna en Odontología",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MIO",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OD40AOD",
+            "id": "es-c19",
+            "nombre": "Operatoria Dental II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "OD II-2",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OD45AOD",
+            "id": "es-c20",
+            "nombre": "Periodoncia II",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c15"],
+            "abreviatura": "PER II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OD37AOD",
+            "id": "es-c21",
+            "nombre": "Odontopediatría II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["pp-c01"],
+            "abreviatura": "OP II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OD38AOD",
+            "id": "es-c22",
+            "nombre": "Periodoncia Rehabilitadora",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PERH",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OD39AOD",
+            "id": "es-c23",
+            "nombre": "Complicaciones en Cirugía Oral",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CCO",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OD41AOD",
+            "id": "es-c24",
+            "nombre": "Diagnóstico Diferencial en Patología Oral Estomatológico",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DDPOE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OD42AOD",
+            "id": "pp-c02",
+            "nombre": "Gestión de los Servicios de Salud",
+            "creditos": 3,
+            "grupoId": "pp",
+            "abreviatura": "GSS",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OD47AOD",
+            "id": "es-c25",
+            "nombre": "Investigación I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "INV I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OD48AOD",
+            "id": "es-c26",
+            "nombre": "Bioestadística Aplicada",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "BA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OD36AOD",
+            "id": "es-c27",
+            "nombre": "Innovación en Odontología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "INO",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OD43AOD",
+            "id": "es-c28",
+            "nombre": "Odontología Social",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "OS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OD44AOD",
+            "id": "es-c29",
+            "nombre": "Ortodoncia II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c12"],
+            "abreviatura": "ORT II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OD46AOD",
+            "id": "es-c30",
+            "nombre": "Imagenología Aplicada",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OD45AOD",
+            "id": "es-c31",
+            "nombre": "Estomatología de Pacientes Especiales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EPE",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OD54AOD",
+            "id": "es-c32",
+            "nombre": "Investigación II",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c25"],
+            "abreviatura": "INV II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ME46AOD",
+            "id": "es-c33",
+            "nombre": "Estomatología de Pacientes Especiales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EPE-2",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OD52AOD",
+            "id": "es-c34",
+            "nombre": "Clínica Integral del Niño y el Adolescente II",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CINA II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OD53AOD",
+            "id": "es-c35",
+            "nombre": "Cirugía Maxilofacial",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CMF",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OD49AOD",
+            "id": "pp-c03",
+            "nombre": "Salud Pública II",
+            "creditos": 2,
+            "grupoId": "pp",
+            "abreviatura": "SP II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OD50AOD",
+            "id": "pp-c04",
+            "nombre": "Odontología Legal y Forense",
+            "creditos": 3,
+            "grupoId": "pp",
+            "abreviatura": "OLF",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OD51AOD",
+            "id": "pp-c05",
+            "nombre": "Clínica Integral del Adulto",
+            "creditos": 4,
+            "grupoId": "pp",
+            "abreviatura": "CIA",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OD55AOD",
+            "id": "in-c01",
+            "nombre": "Internado Hospitalario",
+            "creditos": 8,
+            "grupoId": "in",
+            "abreviatura": "IH",
+            "ciclo": 11
+        },
+        {
+            "codigo": "OD56AOD",
+            "id": "in-c02",
+            "nombre": "Internado Rural",
+            "creditos": 8,
+            "grupoId": "in",
+            "abreviatura": "IR",
+            "ciclo": 11
+        }
+    ]
+}

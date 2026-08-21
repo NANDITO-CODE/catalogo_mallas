@@ -1,0 +1,624 @@
+{
+    "facultad": "Ciencias Biológicas",
+    "id": "biologia_unsaac_2017",
+    "nombre": "Biología",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "ocg",
+            "nombre": "Obligatorias de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 8,
+            "minCreditos": 29,
+            "abreviatura": "OCG"
+        },
+        {
+            "id": "ecg",
+            "nombre": "Electivas de Cultura General",
+            "color": "#F5B041",
+            "minCursos": 2,
+            "minCreditos": 6,
+            "abreviatura": "ECG"
+        },
+        {
+            "id": "oe",
+            "nombre": "Obligatorias de Especialidad",
+            "color": "#3498DB",
+            "minCursos": 36,
+            "minCreditos": 130,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "eee",
+            "nombre": "Electivos de Especialidad",
+            "color": "#D4E6B5",
+            "minCursos": 13,
+            "minCreditos": 42,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#27AE60",
+            "minCursos": 1,
+            "minCreditos": 8,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "CB153",
+            "id": "oe-c01",
+            "nombre": "Técnicas Microscópicas",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TM",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CB186",
+            "id": "ocg-c01",
+            "nombre": "Fundamentos de Biología",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "FB",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME164",
+            "id": "ocg-c02",
+            "nombre": "Matemática Básica I",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "MB I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QU154",
+            "id": "ocg-c03",
+            "nombre": "Química General e Inorgánica",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "QGI",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CB171",
+            "id": "oe-c02",
+            "nombre": "Recursos Naturales Renovables",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "RNR",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ECG01",
+            "id": "ecg-c01",
+            "nombre": "Electivo de Cultura General I",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "ECG I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CB187",
+            "id": "oe-c03",
+            "nombre": "Biología Humana",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c01"],
+            "abreviatura": "BH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CB164",
+            "id": "oe-c04",
+            "nombre": "Zoología General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c01"],
+            "abreviatura": "ZG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME165",
+            "id": "ocg-c04",
+            "nombre": "Matemática Básica II",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "prerequisitos": ["ocg-c02"],
+            "abreviatura": "MB II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QU251",
+            "id": "ocg-c05",
+            "nombre": "Química Orgánica",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "prerequisitos": ["ocg-c03"],
+            "abreviatura": "QO",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CB161",
+            "id": "oe-c05",
+            "nombre": "Botánica General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c01"],
+            "abreviatura": "BG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED251",
+            "id": "oe-c06",
+            "nombre": "Técnicas de Aprendizaje Universitario",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TAU",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CB175",
+            "id": "oe-c07",
+            "nombre": "Anatomía Animal",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "AA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CB243",
+            "id": "oe-c08",
+            "nombre": "Sistemática de Invertebrados",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "SI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME661",
+            "id": "oe-c09",
+            "nombre": "Biometría I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c04"],
+            "abreviatura": "BIO I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CB176",
+            "id": "oe-c10",
+            "nombre": "Anatomía Vegetal",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "AV",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CB241",
+            "id": "oe-c11",
+            "nombre": "Botánica Sistemática I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "BS I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI261",
+            "id": "ocg-c06",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "FIS I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CB268",
+            "id": "oe-c12",
+            "nombre": "Entomología General",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c08"],
+            "abreviatura": "EG",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CB244",
+            "id": "oe-c13",
+            "nombre": "Sistemática de Vertebrados",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c07"],
+            "abreviatura": "SV",
+            "ciclo": 4
+        },
+        {
+            "codigo": "QU351",
+            "id": "oe-c14",
+            "nombre": "Físico-Química",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c05"],
+            "abreviatura": "FQ",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CB242",
+            "id": "oe-c15",
+            "nombre": "Botánica Sistemática II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c11"],
+            "abreviatura": "BS II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI262",
+            "id": "oe-c16",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c06"],
+            "abreviatura": "FIS II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CB160",
+            "id": "oe-c17",
+            "nombre": "Bioclimatología",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "BCL",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CB394",
+            "id": "oe-c18",
+            "nombre": "Biogeografía",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c17"],
+            "abreviatura": "BG",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CB178",
+            "id": "oe-c19",
+            "nombre": "Ecología General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c17"],
+            "abreviatura": "EG",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ME662",
+            "id": "oe-c20",
+            "nombre": "Biometría II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c09"],
+            "abreviatura": "BIO II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "QU206",
+            "id": "oe-c21",
+            "nombre": "Bioquímica I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c14"],
+            "abreviatura": "BQ I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ECG02",
+            "id": "ecg-c02",
+            "nombre": "Electivo de Cultura General II",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "ECG II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AS180",
+            "id": "ocg-c07",
+            "nombre": "Realidad Nacional",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "RN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CB174",
+            "id": "oe-c22",
+            "nombre": "Biología Celular",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c21"],
+            "abreviatura": "BC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CB252",
+            "id": "oe-c23",
+            "nombre": "Limnología",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c19"],
+            "abreviatura": "LIM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CB389",
+            "id": "oe-c24",
+            "nombre": "Métodos y Técnicas de Investigación Científica",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c20"],
+            "abreviatura": "MTIC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CB251",
+            "id": "oe-c25",
+            "nombre": "Microbiología General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c22"],
+            "abreviatura": "MG",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CB357",
+            "id": "oe-c26",
+            "nombre": "Fisiología Vegetal",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c15"],
+            "abreviatura": "FV",
+            "ciclo": 6
+        },
+        {
+            "codigo": "DE151",
+            "id": "ocg-c08",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "CPDH",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CB351",
+            "id": "oe-c27",
+            "nombre": "Biología Molecular",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c22"],
+            "abreviatura": "BM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CB373",
+            "id": "oe-c28",
+            "nombre": "Dinámica de Poblaciones",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c20"],
+            "abreviatura": "DP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CB358",
+            "id": "oe-c29",
+            "nombre": "Fisiología Animal",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c13"],
+            "abreviatura": "FA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EEE01",
+            "id": "eee-c01",
+            "nombre": "Electivo de Especialidad I",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EEE02",
+            "id": "eee-c02",
+            "nombre": "Electivo de Especialidad II",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CB001",
+            "id": "oe-c30",
+            "nombre": "Actividades",
+            "creditos": 2,
+            "grupoId": "oe",
+            "abreviatura": "ACT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CB352",
+            "id": "oe-c31",
+            "nombre": "Genética",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c27"],
+            "abreviatura": "GEN",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EC214",
+            "id": "oe-c32",
+            "nombre": "Elaboración de Proyectos",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c24"],
+            "abreviatura": "EP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EEE03",
+            "id": "eee-c03",
+            "nombre": "Electivo de Especialidad III",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EEE04",
+            "id": "eee-c04",
+            "nombre": "Electivo de Especialidad IV",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE IV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EEE05",
+            "id": "eee-c05",
+            "nombre": "Electivo de Especialidad V",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE V",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CB002",
+            "id": "oe-c33",
+            "nombre": "Práctica Calificada",
+            "creditos": 2,
+            "grupoId": "oe",
+            "abreviatura": "PC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EEE06",
+            "id": "eee-c06",
+            "nombre": "Electivo de Especialidad VI",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE VI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CB356",
+            "id": "oe-c34",
+            "nombre": "Citogenética",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c31"],
+            "abreviatura": "CIT",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CB390",
+            "id": "oe-c35",
+            "nombre": "Evolución Orgánica",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c31"],
+            "abreviatura": "EO",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE07",
+            "id": "eee-c07",
+            "nombre": "Electivo de Especialidad VII",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE VII",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE08",
+            "id": "eee-c08",
+            "nombre": "Electivo de Especialidad VIII",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE VIII",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE09",
+            "id": "eee-c09",
+            "nombre": "Electivo de Especialidad IX",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE IX",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE10",
+            "id": "eee-c10",
+            "nombre": "Electivo de Especialidad X",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE X",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE11",
+            "id": "eee-c11",
+            "nombre": "Electivo de Especialidad XI",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE XI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CB005",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre Profesionales",
+            "creditos": 8,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE12",
+            "id": "eee-c12",
+            "nombre": "Electivo de Especialidad XII",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE XII",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE13",
+            "id": "eee-c13",
+            "nombre": "Electivo de Especialidad XIII",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE XIII",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CB014",
+            "id": "oe-c36",
+            "nombre": "Seminario de Investigación",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c32"],
+            "abreviatura": "SI",
+            "ciclo": 10
+        }
+    ]
+}

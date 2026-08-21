@@ -1,0 +1,611 @@
+{
+    "facultad": "Ciencias Químicas, Físicas y Matemáticas",
+    "id": "quimica_unsaac_2025",
+    "nombre": "Química",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F5F5DC",
+            "minCursos": 13,
+            "minCreditos": 48,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#F39C12",
+            "minCursos": 13,
+            "minCreditos": 50,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 22,
+            "minCreditos": 88,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "eee",
+            "nombre": "Electivos de Especialidad",
+            "color": "#F8B7B7",
+            "minCursos": 8,
+            "minCreditos": 30,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#5DADE2",
+            "minCursos": 1,
+            "minCreditos": 2,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#F8B7B7",
+            "minCursos": 1,
+            "minCreditos": 3,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MEG01AQM",
+            "id": "eg-c01",
+            "nombre": "Álgebra y Geometría Analítica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "AGA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG01AQM",
+            "id": "eg-c02",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AQM",
+            "id": "eg-c03",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG01AQM",
+            "id": "eg-c04",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QUI G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG02AQM",
+            "id": "eg-c05",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CAL I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FIG01AQM",
+            "id": "eg-c06",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IFG01AQM",
+            "id": "eg-c07",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03AQM",
+            "id": "eg-c08",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01AQM",
+            "id": "eg-c09",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QUG02AQM",
+            "id": "eg-c10",
+            "nombre": "Química General II",
+            "creditos": 5,
+            "grupoId": "eg",
+            "prerequisitos": ["eg-c04"],
+            "abreviatura": "QUI G II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG04AQM",
+            "id": "eg-c11",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "prerequisitos": ["eg-c05"],
+            "abreviatura": "CAL II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QUG03AQM",
+            "id": "eg-c12",
+            "nombre": "Introducción a la Química Experimental",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "IQE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QU111AQM",
+            "id": "ee-c01",
+            "nombre": "Química Inorgánica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c10"],
+            "abreviatura": "QI I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "QU211AQM",
+            "id": "ee-c02",
+            "nombre": "Química Orgánica General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c10"],
+            "abreviatura": "QO G",
+            "ciclo": 3
+        },
+        {
+            "codigo": "QU411AQM",
+            "id": "ee-c03",
+            "nombre": "Química Analítica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c10"],
+            "abreviatura": "QA I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME300AQM",
+            "id": "ee-c04",
+            "nombre": "Cálculo III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c11"],
+            "abreviatura": "CAL III",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI102AQM",
+            "id": "ee-c05",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c06"],
+            "abreviatura": "FIS II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "QU112AQM",
+            "id": "ee-c06",
+            "nombre": "Química Inorgánica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "QI II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "QU212AQM",
+            "id": "ee-c07",
+            "nombre": "Química Orgánica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c02"],
+            "abreviatura": "QO I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "QU412AQM",
+            "id": "ee-c08",
+            "nombre": "Química Analítica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c03"],
+            "abreviatura": "QA II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CB201AQM",
+            "id": "eg-c13",
+            "nombre": "Biología General",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "BIO G",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME301AQM",
+            "id": "ee-c09",
+            "nombre": "Ecuaciones Diferenciales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "ED",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI103AQM",
+            "id": "ee-c10",
+            "nombre": "Física III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05"],
+            "abreviatura": "FIS III",
+            "ciclo": 4
+        },
+        {
+            "codigo": "QU113AQM",
+            "id": "ee-c11",
+            "nombre": "Mineralogía General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c06"],
+            "abreviatura": "MIN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "QU213AQM",
+            "id": "ee-c12",
+            "nombre": "Química Orgánica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "QO II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "QU414AQM",
+            "id": "es-c01",
+            "nombre": "Gestión de Laboratorio y Calidad I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GLC I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "QU311AQM",
+            "id": "ee-c13",
+            "nombre": "Termodinámica Química",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05", "ee-c10"],
+            "abreviatura": "TQ",
+            "ciclo": 5
+        },
+        {
+            "codigo": "QU415AQM",
+            "id": "es-c02",
+            "nombre": "Estadística Aplicada a la Investigación",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EAI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "QU416AQM",
+            "id": "es-c03",
+            "nombre": "Análisis Instrumental I",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c08"],
+            "abreviatura": "AI I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "QU215AQM",
+            "id": "es-c04",
+            "nombre": "Química Orgánica III",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c12"],
+            "abreviatura": "QO III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "QU511AQM",
+            "id": "es-c05",
+            "nombre": "Bioquímica I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c12"],
+            "abreviatura": "BQ I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "QU312AQM",
+            "id": "es-c06",
+            "nombre": "Fisicoquímica I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c13"],
+            "abreviatura": "FQ I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "QU417AQM",
+            "id": "es-c07",
+            "nombre": "Análisis Instrumental II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c03"],
+            "abreviatura": "AI II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "QU418AQM",
+            "id": "es-c08",
+            "nombre": "Cromatografía",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c03"],
+            "abreviatura": "CROM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "QU219AQM",
+            "id": "eee-c01",
+            "nombre": "Electivo 1: Química de los Alimentos",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EL I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "QU512AQM",
+            "id": "es-c09",
+            "nombre": "Bioquímica II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c05"],
+            "abreviatura": "BQ II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "QU313AQM",
+            "id": "es-c10",
+            "nombre": "Fisicoquímica II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c06"],
+            "abreviatura": "FQ II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "QU316AQM",
+            "id": "es-c11",
+            "nombre": "Química de Suelos",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "QS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "QU419AQM",
+            "id": "es-c12",
+            "nombre": "Química de Aguas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "QA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "QU420AQM",
+            "id": "eee-c02",
+            "nombre": "Electivo 2",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EL II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME355AQM",
+            "id": "es-c13",
+            "nombre": "Análisis Funcional Orgánico",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c04"],
+            "abreviatura": "AFO",
+            "ciclo": 7
+        },
+        {
+            "codigo": "QU217AQM",
+            "id": "es-c14",
+            "nombre": "Espectroscopia de Compuestos Orgánicos",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c13"],
+            "abreviatura": "ECO",
+            "ciclo": 8
+        },
+        {
+            "codigo": "QU601AQM",
+            "id": "es-c15",
+            "nombre": "Metodología de la Investigación",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "QU314AQM",
+            "id": "es-c16",
+            "nombre": "Fisicoquímica III",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c10"],
+            "abreviatura": "FQ III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "QU316AQM",
+            "id": "aex-c01",
+            "nombre": "Actividades Extracurriculares",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "AEX",
+            "ciclo": 8
+        },
+        {
+            "codigo": "QU421AQM",
+            "id": "eee-c03",
+            "nombre": "Electivo 3",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EL III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "QU216AQM",
+            "id": "eee-c04",
+            "nombre": "Electivo 4",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EL IV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "QU419AQM",
+            "id": "es-c17",
+            "nombre": "Química Ambiental",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "QAM",
+            "ciclo": 9
+        },
+        {
+            "codigo": "QU602AQM",
+            "id": "es-c18",
+            "nombre": "Trabajo de Investigación I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c15"],
+            "abreviatura": "TI I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "QU317AQM",
+            "id": "es-c19",
+            "nombre": "Introducción a la Química Cuántica",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c10"],
+            "abreviatura": "IQC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "QU218AQM",
+            "id": "es-c20",
+            "nombre": "Química de los Productos Naturales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "QPN",
+            "ciclo": 9
+        },
+        {
+            "codigo": "QU422AQM",
+            "id": "eee-c05",
+            "nombre": "Electivo 5",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EL V",
+            "ciclo": 9
+        },
+        {
+            "codigo": "QU423AQM",
+            "id": "eee-c06",
+            "nombre": "Electivo 6",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EL VI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "QU604AQM",
+            "id": "ppp-c01",
+            "nombre": "Práctica Pre-Profesional",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "QU603AQM",
+            "id": "es-c21",
+            "nombre": "Trabajo de Investigación II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c18"],
+            "abreviatura": "TI II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "QU318AQM",
+            "id": "es-c22",
+            "nombre": "Química Computacional",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "QCOMP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "QU424AQM",
+            "id": "eee-c07",
+            "nombre": "Electivo 7",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EL VII",
+            "ciclo": 10
+        },
+        {
+            "codigo": "QU425AQM",
+            "id": "eee-c08",
+            "nombre": "Electivo 8",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EL VIII",
+            "ciclo": 10
+        }
+    ]
+}

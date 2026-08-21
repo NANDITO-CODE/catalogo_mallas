@@ -1,0 +1,556 @@
+{
+    "facultad": "Economía",
+    "id": "economia_unsaac_2017",
+    "nombre": "Economía",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 12,
+            "minCreditos": 42,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 21,
+            "minCreditos": 76,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Electivos de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 17,
+            "minCreditos": 59,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#F5B7B7",
+            "minCursos": 2,
+            "minCreditos": 6,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E74C3C",
+            "minCursos": 1,
+            "minCreditos": 5,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "AS901",
+            "id": "eg-c01",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME901",
+            "id": "eg-c02",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED901",
+            "id": "eg-c03",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP901",
+            "id": "eg-c04",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE901",
+            "id": "eg-c05",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC901",
+            "id": "eg-c06",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RED T",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME175",
+            "id": "ee-c01",
+            "nombre": "Estadística Económica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EE I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME185",
+            "id": "ee-c02",
+            "nombre": "Matemáticas para Economistas I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MAT ECO I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CO902",
+            "id": "eg-c07",
+            "nombre": "Contabilidad General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CONT G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP902",
+            "id": "eg-c08",
+            "nombre": "Liderazgo y Habilidades Directivas",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHD",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF902",
+            "id": "eg-c09",
+            "nombre": "Tecnologías de Información y Comunicación",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CB902",
+            "id": "eg-c10",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "T-0004",
+            "id": "ee-c03",
+            "nombre": "Estadística Económica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "EE II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME186",
+            "id": "ee-c04",
+            "nombre": "Matemáticas para Economistas II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c02"],
+            "abreviatura": "MAT ECO II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EC602",
+            "id": "ee-c05",
+            "nombre": "Análisis de Costos y Formulación de Presupuestos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ACFP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EC600",
+            "id": "ee-c06",
+            "nombre": "Microeconomía I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MIC I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EC601",
+            "id": "ee-c07",
+            "nombre": "Macroeconomía I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MAC I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EC020",
+            "id": "aex-c01",
+            "nombre": "Actividades de Cultura y Recreación",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "ACR",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EC603",
+            "id": "ee-c08",
+            "nombre": "Econometría I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "EC I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EC021",
+            "id": "aex-c02",
+            "nombre": "Actividades de Extensión y Proyección Social",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "AEPS",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EC604",
+            "id": "ee-c09",
+            "nombre": "Ingeniería Económica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ING ECO",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EC605",
+            "id": "ee-c10",
+            "nombre": "Microeconomía II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c06"],
+            "abreviatura": "MIC II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EC606",
+            "id": "ee-c11",
+            "nombre": "Macroeconomía II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "MAC II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EC607",
+            "id": "ee-c12",
+            "nombre": "Investigación Económica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "INV ECO I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EC608",
+            "id": "ee-c13",
+            "nombre": "Econometría II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c08"],
+            "abreviatura": "EC II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EC609",
+            "id": "ee-c14",
+            "nombre": "Economía Pública I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EP I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EC610",
+            "id": "ee-c15",
+            "nombre": "Análisis e Investigación de Mercados",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "AIM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EC611",
+            "id": "ee-c16",
+            "nombre": "Organización Industrial",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "OI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EC617",
+            "id": "ee-c17",
+            "nombre": "Teoría de la Regulación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TR",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EC613",
+            "id": "ee-c18",
+            "nombre": "Historia Económica General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HEG",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EC614",
+            "id": "ee-c19",
+            "nombre": "Economía Ambiental",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EC615",
+            "id": "ee-c20",
+            "nombre": "Economía Política",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EC616",
+            "id": "ee-c21",
+            "nombre": "Proyectos de Inversión Privada",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c09"],
+            "abreviatura": "PIP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EC621",
+            "id": "ee-c22",
+            "nombre": "Política Económica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EC624",
+            "id": "ee-c23",
+            "nombre": "Economía Monetaria",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EC619",
+            "id": "ee-c24",
+            "nombre": "Economía del Emprendimiento e Innovación",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EEI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EC620",
+            "id": "ee-c25",
+            "nombre": "Economía Regional",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ER",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EC622",
+            "id": "ee-c26",
+            "nombre": "Evaluación Social de Proyectos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c21"],
+            "abreviatura": "ESP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ES01",
+            "id": "es-c01",
+            "nombre": "Electivo de Especialidad 1",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE 1",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ES04",
+            "id": "es-c02",
+            "nombre": "Electivo de Especialidad 4",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EE 4",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ES05",
+            "id": "es-c03",
+            "nombre": "Electivo de Especialidad 5",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE 5",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ES02",
+            "id": "es-c04",
+            "nombre": "Electivo de Especialidad 2",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EE 2",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ES03",
+            "id": "es-c05",
+            "nombre": "Electivo de Especialidad 3",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EE 3",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ES06",
+            "id": "es-c06",
+            "nombre": "Electivo de Especialidad 6",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE 6",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ES07",
+            "id": "es-c07",
+            "nombre": "Electivo de Especialidad 7",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE 7",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ES08",
+            "id": "es-c08",
+            "nombre": "Electivo de Especialidad 8",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EE 8",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ES09",
+            "id": "es-c09",
+            "nombre": "Electivo de Especialidad 9",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EE 9",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ES10",
+            "id": "es-c10",
+            "nombre": "Electivo de Especialidad 10",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE 10",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ET01",
+            "id": "es-c11",
+            "nombre": "Electivo Taller 1",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ET 1",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ET02",
+            "id": "es-c12",
+            "nombre": "Electivo Taller 2",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ET 2",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EC625",
+            "id": "ee-c27",
+            "nombre": "Crecimiento Económico",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CREC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ET03",
+            "id": "es-c13",
+            "nombre": "Electivo Taller 3",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ET 3",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EC607",
+            "id": "ee-c28",
+            "nombre": "Investigación Económica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c12"],
+            "abreviatura": "INV ECO II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "PPP01",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre Profesionales",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ES11",
+            "id": "es-c14",
+            "nombre": "Electivo Seminario de Investigación en Especialidad",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "ES SEM",
+            "ciclo": 10
+        }
+    ]
+}

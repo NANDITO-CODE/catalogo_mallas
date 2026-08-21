@@ -123,13 +123,18 @@
           "escuelas": [
             {
               "id": "ciencias-administrativas",
-              "nombre": "Escuela Profesional de Ciencias Administrativas (Administración)",
+              "nombre": "Escuela Profesional de Ciencias Administrativas",
               "abreviatura": "ADM",
               "mallas": [
                 {
                   "id": "administracion-unsaac",
                   "planAnio": 2024,
                   "filename": "unsaac/fat/administracion-2024.json"
+                },
+                {
+                  "id": "administracion-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fat/administracion-2017.json"
                 }
               ]
             },
@@ -139,21 +144,14 @@
               "abreviatura": "TUR",
               "mallas": [
                 {
-                  "id": "turismo-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fat/turismo-2024.json"
-                }
-              ]
-            },
-            {
-              "id": "ecoturismo",
-              "nombre": "Escuela Profesional de Ecoturismo",
-              "abreviatura": "ECT",
-              "mallas": [
+                  "id": "turismo-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fat/turismo-2025.json"
+                },
                 {
-                  "id": "ecoturismo-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fat/ecoturismo-2024.json"
+                  "id": "turismo-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fat/turismo-2017.json"
                 }
               ]
             }
@@ -165,12 +163,17 @@
           "abreviatura": "FAAP",
           "escuelas": [
             {
-              "id": "arquitectura-urbanismo",
-              "nombre": "Escuela Profesional de Arquitectura y Urbanismo",
+              "id": "arquitectura",
+              "nombre": "Escuela Profesional de Arquitectura",
               "abreviatura": "ARQ",
               "mallas": [
                 {
-                  "id": "arquitectura-unsaac",
+                  "id": "arquitectura-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/faap/arquitectura-2025.json"
+                },
+                {
+                  "id": "arquitectura-unsaac-2024",
                   "planAnio": 2024,
                   "filename": "unsaac/faap/arquitectura-2024.json"
                 }
@@ -189,7 +192,17 @@
               "abreviatura": "BIO",
               "mallas": [
                 {
-                  "id": "biologia-unsaac",
+                  "id": "biologia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcb/biologia-2025.json"
+                },
+                {
+                  "id": "biologia-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fcb/biologia-2017.json"
+                },
+                {
+                  "id": "biologia-unsaac-2024",
                   "planAnio": 2024,
                   "filename": "unsaac/fcb/biologia-2024.json"
                 }
@@ -208,14 +221,14 @@
               "abreviatura": "CON",
               "mallas": [
                 {
-                  "id": "contabilidad-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fccf/contabilidad-2024.json"
+                  "id": "contabilidad-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fccf/contabilidad-2025.json"
                 },
                 {
-                  "id": "contabilidad-unsaac-2027",
-                  "planAnio": 2027,
-                  "filename": "unsaac/fccf/contabilidad-2027.json"
+                  "id": "contabilidad-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fccf/contabilidad-2017.json"
                 }
               ]
             }
@@ -232,9 +245,14 @@
               "abreviatura": "FAR",
               "mallas": [
                 {
-                  "id": "farmacia-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcs/farmacia-2024.json"
+                  "id": "farmacia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcs/farmacia-2025.json"
+                },
+                {
+                  "id": "farmacia-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fcs/farmacia-2017.json"
                 }
               ]
             },
@@ -245,9 +263,9 @@
               "filial": "Andahuaylas",
               "mallas": [
                 {
-                  "id": "obstetricia-unsaac-and",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcs/obstetricia-andahuaylas-2024.json"
+                  "id": "obstetricia-unsaac-and-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcs/obstetricia-andahuaylas-2025.json"
                 }
               ]
             },
@@ -257,9 +275,14 @@
               "abreviatura": "PSI",
               "mallas": [
                 {
-                  "id": "psicologia-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcs/psicologia-2024.json"
+                  "id": "psicologia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcs/psicologia-2025.json"
+                },
+                {
+                  "id": "psicologia-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fcs/psicologia-2017.json"
                 }
               ]
             }
@@ -276,9 +299,9 @@
               "abreviatura": "QUI",
               "mallas": [
                 {
-                  "id": "quimica-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcqfm/quimica-2024.json"
+                  "id": "quimica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcqfm/quimica-2025.json"
                 }
               ]
             },
@@ -288,9 +311,9 @@
               "abreviatura": "FIS",
               "mallas": [
                 {
-                  "id": "fisica-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcqfm/fisica-2024.json"
+                  "id": "fisica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fcqfm/fisica-2017.json"
                 }
               ]
             },
@@ -300,9 +323,14 @@
               "abreviatura": "MAT",
               "mallas": [
                 {
-                  "id": "matematica-unsaac",
+                  "id": "matematica-unsaac-2024",
                   "planAnio": 2024,
                   "filename": "unsaac/fcqfm/matematica-2024.json"
+                },
+                {
+                  "id": "matematica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fcqfm/matematica-2017.json"
                 }
               ]
             }
@@ -319,9 +347,14 @@
               "abreviatura": "ANT",
               "mallas": [
                 {
-                  "id": "antropologia-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcsoc/antropologia-2024.json"
+                  "id": "antropologia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcsoc/antropologia-2025.json"
+                },
+                {
+                  "id": "antropologia-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fcsoc/antropologia-2017.json"
                 }
               ]
             },
@@ -331,9 +364,9 @@
               "abreviatura": "ARQ",
               "mallas": [
                 {
-                  "id": "arqueologia-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcsoc/arqueologia-2024.json"
+                  "id": "arqueologia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcsoc/arqueologia-2025.json"
                 }
               ]
             },
@@ -343,9 +376,14 @@
               "abreviatura": "HIS",
               "mallas": [
                 {
-                  "id": "historia-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcsoc/historia-2024.json"
+                  "id": "historia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcsoc/historia-2025.json"
+                },
+                {
+                  "id": "historia-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fcsoc/historia-2017.json"
                 }
               ]
             },
@@ -355,14 +393,19 @@
               "abreviatura": "FIL",
               "mallas": [
                 {
-                  "id": "filosofia-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcsoc/filosofia-2024.json"
-                }
-              ]
-            }
-          ]
-        },
+                  "id": "filosofia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcsoc/filosofia-2025.json"
+                },
+                 {
+                   "id": "filosofia-unsaac-2017",
+                   "planAnio": 2017,
+                   "filename": "unsaac/fcsoc/filosofia-2017.json"
+                 }
+                ]
+              }
+            ]
+          },
         {
           "id": "fcsi",
           "nombre": "Facultad de Comunicación Social e Idiomas",
@@ -374,9 +417,14 @@
               "abreviatura": "COM",
               "mallas": [
                 {
-                  "id": "comunicacion-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcsi/comunicacion-2024.json"
+                  "id": "comunicacion-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcsi/comunicacion-2025.json"
+                },
+                {
+                  "id": "comunicacion-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fcsi/comunicacion-2017.json"
                 }
               ]
             }
@@ -393,9 +441,14 @@
               "abreviatura": "DER",
               "mallas": [
                 {
-                  "id": "derecho-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fdcp/derecho-2024.json"
+                  "id": "derecho-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fdcp/derecho-2025.json"
+                },
+                {
+                  "id": "derecho-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fdcp/derecho-2017.json"
                 }
               ]
             }
@@ -412,9 +465,14 @@
               "abreviatura": "ECO",
               "mallas": [
                 {
-                  "id": "economia-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fe/economia-2024.json"
+                  "id": "economia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fe/economia-2025.json"
+                },
+                {
+                  "id": "economia-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fe/economia-2017.json"
                 }
               ]
             }
@@ -426,14 +484,62 @@
           "abreviatura": "FEDU",
           "escuelas": [
             {
-              "id": "educacion-secundaria",
-              "nombre": "Escuela Profesional de Educación Secundaria (Especialidades: Matemática y Física, Ciencias Naturales, Lengua y Literatura, Ciencias Sociales, Educación Física)",
-              "abreviatura": "ED-S",
+              "id": "educacion-secundaria-matematica-fisica",
+              "nombre": "Escuela Profesional de Educación Secundaria Especialidad Matemática y Física",
+              "abreviatura": "ED-S-MF",
               "mallas": [
                 {
-                  "id": "educacion-secundaria-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fedu/educacion-secundaria-2024.json"
+                  "id": "educacion-secundaria-matematica-fisica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-secundaria-matematica-fisica-2025.json"
+                }
+              ]
+            },
+            {
+              "id": "educacion-secundaria-ciencias-naturales",
+              "nombre": "Escuela Profesional de Educación Secundaria Especialidad Ciencias Naturales",
+              "abreviatura": "ED-S-CN",
+              "mallas": [
+                {
+                  "id": "educacion-secundaria-ciencias-naturales-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-secundaria-ciencias-naturales-2025.json"
+                }
+              ]
+            },
+            {
+              "id": "educacion-secundaria-lengua-literatura",
+              "nombre": "Escuela Profesional de Educación Secundaria Especialidad Lengua y Literatura",
+              "abreviatura": "ED-S-LL",
+              "mallas": [
+                {
+                  "id": "educacion-secundaria-lengua-literatura-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-secundaria-lengua-literatura-2025.json"
+                }
+              ]
+            },
+            {
+              "id": "educacion-secundaria-ciencias-sociales",
+              "nombre": "Escuela Profesional de Educación Secundaria Especialidad Ciencias Sociales",
+              "abreviatura": "ED-S-CS",
+              "mallas": [
+                {
+                  "id": "educacion-secundaria-ciencias-sociales-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-secundaria-ciencias-sociales-2025.json"
+                }
+              ]
+            },
+            {
+              "id": "educacion-secundaria-educacion-fisica",
+              "nombre": "Escuela Profesional de Educación Secundaria Especialidad Educación Física",
+              "abreviatura": "ED-S-EF",
+              "mallas": [
+                {
+                  "id": "educacion-secundaria-educacion-fisica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-secundaria-educacion-fisica-2025.json"
                 }
               ]
             },
@@ -443,48 +549,84 @@
               "abreviatura": "ED-P",
               "mallas": [
                 {
-                  "id": "educacion-primaria-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fedu/educacion-primaria-2024.json"
+                  "id": "educacion-primaria-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-primaria-2025.json"
                 }
               ]
             },
             {
-              "id": "educacion-primaria-canlas",
+              "id": "educacion-primaria-canas",
               "nombre": "Escuela Profesional de Educación Primaria (Filial Canas)",
               "abreviatura": "ED-P",
               "filial": "Canas",
               "mallas": [
                 {
-                  "id": "educacion-primaria-unsaac-can",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fedu/educacion-primaria-canas-2024.json"
+                  "id": "educacion-primaria-canas-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fedu/educacion-primaria-canas-2017.json"
+                },
+                {
+                  "id": "educacion-primaria-canas-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-primaria-canas-2025.json"
                 }
               ]
             },
             {
-              "id": "educacion-inicial-canlas",
+              "id": "educacion-inicial-canas",
               "nombre": "Escuela Profesional de Educación Inicial (Filial Canas)",
               "abreviatura": "ED-I",
               "filial": "Canas",
               "mallas": [
                 {
-                  "id": "educacion-inicial-unsaac-can",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fedu/educacion-inicial-canas-2024.json"
+                  "id": "educacion-inicial-canas-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fedu/educacion-inicial-canas-2017.json"
+                },
+                {
+                  "id": "educacion-inicial-canas-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-inicial-canas-2025.json"
                 }
               ]
             },
             {
-              "id": "educacion-espinar",
-              "nombre": "Escuela Profesional de Educación (Filiales y especialidades descentralizadas en Espinar: Matemática y Física, Ciencias Naturales, Primaria)",
-              "abreviatura": "EDU",
+              "id": "educacion-espinar-ciencias-naturales",
+              "nombre": "Escuela Profesional de Educación Especialidad Ciencias Naturales (Filial Espinar)",
+              "abreviatura": "ED-E-CN",
               "filial": "Espinar",
               "mallas": [
                 {
-                  "id": "educacion-espinar-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fedu/educacion-espinar-2024.json"
+                  "id": "educacion-espinar-ciencias-naturales-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-espinar-ciencias-naturales-2025.json"
+                }
+              ]
+            },
+            {
+              "id": "educacion-espinar-matematica-fisica",
+              "nombre": "Escuela Profesional de Educación Especialidad Matemática y Física (Filial Espinar)",
+              "abreviatura": "ED-E-MF",
+              "filial": "Espinar",
+              "mallas": [
+                {
+                  "id": "educacion-espinar-matematica-fisica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-espinar-matematica-fisica-2025.json"
+                }
+              ]
+            },
+            {
+              "id": "educacion-espinar-primaria",
+              "nombre": "Escuela Profesional de Educación Primaria (Filial Espinar)",
+              "abreviatura": "ED-E-P",
+              "filial": "Espinar",
+              "mallas": [
+                {
+                  "id": "educacion-primaria-espinar-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fedu/educacion-primaria-espinar-2025.json"
                 }
               ]
             }
@@ -501,9 +643,9 @@
               "abreviatura": "ENF",
               "mallas": [
                 {
-                  "id": "enfermeria-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fenf/enfermeria-2024.json"
+                  "id": "enfermeria-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fenf/enfermeria-2025.json"
                 }
               ]
             }
@@ -520,9 +662,9 @@
               "abreviatura": "CIV",
               "mallas": [
                 {
-                  "id": "ing-civil-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fic/ing-civil-2024.json"
+                  "id": "ing-civil-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fic/ing-civil-2025.json"
                 }
               ]
             }
@@ -539,9 +681,14 @@
               "abreviatura": "IEL",
               "mallas": [
                 {
-                  "id": "ing-electrica-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fieim/ing-electrica-2024.json"
+                  "id": "ing-electrica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fieim/ing-electrica-2017.json"
+                },
+                {
+                  "id": "ing-electrica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fieim/ing-electrica-2025.json"
                 }
               ]
             },
@@ -551,9 +698,14 @@
               "abreviatura": "IEE",
               "mallas": [
                 {
-                  "id": "ing-electronica-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fieim/ing-electronica-2024.json"
+                  "id": "ing-electronica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fieim/ing-electronica-2017.json"
+                },
+                {
+                  "id": "ing-electronica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fieim/ing-electronica-2025.json"
                 }
               ]
             },
@@ -563,9 +715,14 @@
               "abreviatura": "IME",
               "mallas": [
                 {
-                  "id": "ing-mecanica-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fieim/ing-mecanica-2024.json"
+                  "id": "ing-mecanica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fieim/ing-mecanica-2017.json"
+                },
+                {
+                  "id": "ing-mecanica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fieim/ing-mecanica-2025.json"
                 }
               ]
             },
@@ -575,9 +732,14 @@
               "abreviatura": "IIS",
               "mallas": [
                 {
-                  "id": "ing-sistemas-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fieim/ing-sistemas-2024.json"
+                  "id": "ing-informatica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fieim/ing-informatica-2017.json"
+                },
+                {
+                  "id": "ing-informatica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fieim/ing-informatica-2025.json"
                 }
               ]
             }
@@ -637,9 +799,9 @@
               "abreviatura": "IQU",
               "mallas": [
                 {
-                  "id": "ing-quimica-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fip/ing-quimica-2024.json"
+                  "id": "ing-quimica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fip/ing-quimica-2025.json"
                 }
               ]
             },
@@ -649,9 +811,14 @@
               "abreviatura": "IPE",
               "mallas": [
                 {
-                  "id": "ing-petroquimica-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fip/ing-petroquimica-2024.json"
+                  "id": "ing-petroquimica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fip/ing-petroquimica-2017.json"
+                },
+                {
+                  "id": "ing-petroquimica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fip/ing-petroquimica-2025.json"
                 }
               ]
             },
@@ -661,9 +828,9 @@
               "abreviatura": "IAG",
               "mallas": [
                 {
-                  "id": "ing-agroindustrial-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fip/ing-agroindustrial-2024.json"
+                  "id": "ing-agroindustrial-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fip/ing-agroindustrial-2025.json"
                 }
               ]
             },
@@ -692,9 +859,14 @@
               "abreviatura": "MED",
               "mallas": [
                 {
-                  "id": "medicina-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fmh/medicina-2024.json"
+                  "id": "medicina-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fmh/medicina-2017.json"
+                },
+                {
+                  "id": "medicina-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fmh/medicina-2025.json"
                 }
               ]
             },
@@ -704,9 +876,9 @@
               "abreviatura": "ODO",
               "mallas": [
                 {
-                  "id": "odontologia-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fmh/odontologia-2024.json"
+                  "id": "odontologia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fmh/odontologia-2025.json"
                 }
               ]
             }

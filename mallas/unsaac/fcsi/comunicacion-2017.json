@@ -1,0 +1,585 @@
+{
+    "facultad": "Ciencias de la Comunicación",
+    "id": "comunicacion_unsaac_2017",
+    "nombre": "Ciencias de la Comunicación",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "ocg",
+            "nombre": "Obligatorias de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 11,
+            "minCreditos": 33,
+            "abreviatura": "OCG"
+        },
+        {
+            "id": "oe",
+            "nombre": "Obligatorias de Especialidad",
+            "color": "#3498DB",
+            "minCursos": 46,
+            "minCreditos": 174,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#27AE60",
+            "minCursos": 2,
+            "minCreditos": 13,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "CC020",
+            "id": "ocg-c01",
+            "nombre": "Animación Socio Cultural",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "ASC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC420",
+            "id": "ocg-c02",
+            "nombre": "Lengua Castellana",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "LC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CC320",
+            "id": "oe-c01",
+            "nombre": "Lenguaje de los Medios",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "L M",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED103",
+            "id": "ocg-c03",
+            "nombre": "Metodología y Técnicas del Estudio",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "MTE",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP501",
+            "id": "ocg-c04",
+            "nombre": "Psicología General",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "PS G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CC220",
+            "id": "ocg-c05",
+            "nombre": "Relaciones Humanas",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "RH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP520",
+            "id": "ocg-c06",
+            "nombre": "Seminario de Filosofía",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "SEM FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CC120",
+            "id": "oe-c02",
+            "nombre": "Comunicación y Sociedad",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CYS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "DE420",
+            "id": "ocg-c07",
+            "nombre": "Constitución Política del Estado y Legislación de Prensa",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "CPELP",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CC322",
+            "id": "oe-c03",
+            "nombre": "Deontología de la Comunicación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "DEON",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CC321",
+            "id": "oe-c04",
+            "nombre": "Diseño Gráfico",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "DG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CC221",
+            "id": "oe-c05",
+            "nombre": "Redacción y Composición Castellana",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "RCC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LC423",
+            "id": "oe-c06",
+            "nombre": "Teoría General de la Comunicación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TGC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CC325",
+            "id": "oe-c07",
+            "nombre": "Producción Gráfica",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PG",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CC324",
+            "id": "oe-c08",
+            "nombre": "Redacción Periodística General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "RPG",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CC334",
+            "id": "oe-c09",
+            "nombre": "Relaciones Industriales I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "RI I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CC323",
+            "id": "oe-c10",
+            "nombre": "Sistemas y Modelos de la Comunicación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "SMC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "LC423",
+            "id": "oe-c11",
+            "nombre": "Taller de Redacción y Composición Castellana",
+            "creditos": 2,
+            "grupoId": "oe",
+            "abreviatura": "TRCC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CC223",
+            "id": "oe-c12",
+            "nombre": "Análisis Cualitativo de Investigación en Comunicación Social",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ACICS",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC222",
+            "id": "oe-c13",
+            "nombre": "Comunicación y Procesos Interculturales",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "CPI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME651",
+            "id": "ocg-c08",
+            "nombre": "Estadística",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "EST",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC339",
+            "id": "oe-c14",
+            "nombre": "Metodología de la Investigación en Comunicación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "MIC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC327",
+            "id": "oe-c15",
+            "nombre": "Relaciones Públicas I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "RP I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC329",
+            "id": "oe-c16",
+            "nombre": "Sociología de la Comunicación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "SC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC333",
+            "id": "oe-c17",
+            "nombre": "Géneros y Formatos en Televisión",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c08"],
+            "abreviatura": "GFT",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC021",
+            "id": "ocg-c09",
+            "nombre": "Ceremonial y Protocolo",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "CP",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC520",
+            "id": "oe-c18",
+            "nombre": "Taller de Oratoria y Expresión Corporal",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "TOEC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC337",
+            "id": "oe-c19",
+            "nombre": "Proyecto de Publicidad y Marketing",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PPM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC420",
+            "id": "oe-c20",
+            "nombre": "Relaciones Públicas II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c15"],
+            "abreviatura": "RP II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC330",
+            "id": "oe-c21",
+            "nombre": "Periodismo de Investigación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC335",
+            "id": "oe-c22",
+            "nombre": "Metodología de Investigación en Comunicación Informativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c14"],
+            "abreviatura": "MICI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC431",
+            "id": "oe-c23",
+            "nombre": "Relaciones Públicas III",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c20"],
+            "abreviatura": "RP III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC341",
+            "id": "oe-c24",
+            "nombre": "Producciones Industriales I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PI I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC336",
+            "id": "oe-c25",
+            "nombre": "Proyecto de Comunicación para el Desarrollo",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PCD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC520",
+            "id": "oe-c26",
+            "nombre": "Teoría y Práctica de la Publicidad y Marketing",
+            "creditos": 2,
+            "grupoId": "oe",
+            "abreviatura": "TPPM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC425",
+            "id": "oe-c27",
+            "nombre": "Comunicación para el Desarrollo I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CD I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC332",
+            "id": "oe-c28",
+            "nombre": "Periodismo Interpretativo en TV",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PIT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC421",
+            "id": "oe-c29",
+            "nombre": "Producciones Industriales II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c24"],
+            "abreviatura": "PI II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC427",
+            "id": "oe-c30",
+            "nombre": "Semiótica de la Comunicación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "SEM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC521",
+            "id": "oe-c31",
+            "nombre": "Taller de Fotografía Periodística",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TFP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC338",
+            "id": "oe-c32",
+            "nombre": "Teoría y Práctica de la Publicidad y Marketing",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TPPM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC424",
+            "id": "oe-c33",
+            "nombre": "Comunicación para el Desarrollo II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c27"],
+            "abreviatura": "CD II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC430",
+            "id": "oe-c34",
+            "nombre": "Periodismo Digital",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PD",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC422",
+            "id": "oe-c35",
+            "nombre": "Producción y Posproducción Audiovisual",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c29"],
+            "abreviatura": "PPA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC429",
+            "id": "oe-c36",
+            "nombre": "Proyecto de Publicidad y Comunicación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PPC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC522",
+            "id": "oe-c37",
+            "nombre": "Taller de Creatividad Audiovisual",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TCA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC525",
+            "id": "oe-c38",
+            "nombre": "Taller de Relaciones Públicas",
+            "creditos": 2,
+            "grupoId": "oe",
+            "abreviatura": "TRP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC526",
+            "id": "oe-c39",
+            "nombre": "Taller de Relaciones Industriales",
+            "creditos": 2,
+            "grupoId": "oe",
+            "abreviatura": "TRI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC121",
+            "id": "oe-c40",
+            "nombre": "Dinámica de Grupos",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "DG",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CC425",
+            "id": "oe-c41",
+            "nombre": "Prensa y Comunicación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "P y C",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CC620",
+            "id": "ppp-c01",
+            "nombre": "PPP en Relaciones Públicas y Comunicación Comunitaria",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "abreviatura": "PPP RPCC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CC428",
+            "id": "oe-c42",
+            "nombre": "Post Producción de Material Educativo Comunicacional",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PPMEC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CC423",
+            "id": "oe-c43",
+            "nombre": "Producción de Material Impresa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PMI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CC427",
+            "id": "oe-c44",
+            "nombre": "Semiótica de la Comunicación Audiovisual",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "SCA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CC430",
+            "id": "oe-c45",
+            "nombre": "Producción y Posproducción Audiovisual (Ciclo X)",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PPA X",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC122",
+            "id": "ocg-c10",
+            "nombre": "Gestión de Empresas en Comunicación",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "GEC",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC621",
+            "id": "ppp-c02",
+            "nombre": "PPP en Medios",
+            "creditos": 8,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PPP MED",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC123",
+            "id": "ocg-c11",
+            "nombre": "Proyectos de Comunicación y Desarrollo Rural",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "PCDR",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC426",
+            "id": "oe-c46",
+            "nombre": "Quechua para Comunicación y Desarrollo Rural",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "QCDR",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC340",
+            "id": "oe-c47",
+            "nombre": "Seminario de Investigación en Comunicación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c14"],
+            "abreviatura": "SEM IC",
+            "ciclo": 10
+        }
+    ]
+}

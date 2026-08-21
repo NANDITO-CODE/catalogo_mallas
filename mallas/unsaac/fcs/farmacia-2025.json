@@ -1,0 +1,666 @@
+{
+    "facultad": "Ciencias de la Salud",
+    "id": "farmacia_unsaac_2025",
+    "nombre": "Farmacia y Bioquímica",
+    "universidad": "UNSAAC",
+    "ciclos": 12,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 10,
+            "minCreditos": 38,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#F0EAD6",
+            "minCursos": 23,
+            "minCreditos": 90,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#5DADE2",
+            "minCursos": 30,
+            "minCreditos": 92,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E67E22",
+            "minCursos": 2,
+            "minCreditos": 40,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "LCG01AQF",
+            "id": "eg-c01",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG01AQF",
+            "id": "eg-c02",
+            "nombre": "Biología Celular y Molecular",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BCM",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG02AQF",
+            "id": "eg-c03",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG05AQF",
+            "id": "eg-c04",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AQF",
+            "id": "eg-c05",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FAG01AQF",
+            "id": "ee-c01",
+            "nombre": "Farmacobotánica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FARM BOT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG06AQF",
+            "id": "eg-c06",
+            "nombre": "Bioestadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BIOEST",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01AQF",
+            "id": "eg-c07",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FPG01AQF",
+            "id": "eg-c08",
+            "nombre": "Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FIG01AQF",
+            "id": "eg-c09",
+            "nombre": "Biofísica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BIF",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QUG02AQF",
+            "id": "eg-c10",
+            "nombre": "Química I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QUI I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FAG02AQF",
+            "id": "ee-c02",
+            "nombre": "Anatomía Humana",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ANAT",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FA101",
+            "id": "ee-c03",
+            "nombre": "Fisicoquímica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c10"],
+            "abreviatura": "FQ",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FA102",
+            "id": "ee-c04",
+            "nombre": "Química Orgánica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c10"],
+            "abreviatura": "QO I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FA103",
+            "id": "ee-c05",
+            "nombre": "Química Analítica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "QA I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FA104",
+            "id": "ee-c06",
+            "nombre": "Química Bio Inorgánica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "QBI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FA105",
+            "id": "ee-c07",
+            "nombre": "Fisiología Humana",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c02"],
+            "abreviatura": "FIS H",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FA106",
+            "id": "ee-c08",
+            "nombre": "Historia y Prospectiva de la Farmacia",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "HPF",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FA107",
+            "id": "ee-c09",
+            "nombre": "Química Orgánica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "QO II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FA108",
+            "id": "ee-c10",
+            "nombre": "Química Analítica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05"],
+            "abreviatura": "QA II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FA109",
+            "id": "ee-c11",
+            "nombre": "Bioquímica General",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04", "ee-c07"],
+            "abreviatura": "BQ G",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FA110",
+            "id": "es-c01",
+            "nombre": "Biofarmacia",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c11"],
+            "abreviatura": "BF",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FA111",
+            "id": "ee-c12",
+            "nombre": "Fisiopatología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "FP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FA112",
+            "id": "es-c02",
+            "nombre": "Bioética y Deontología Farmacéutica",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "BEDF",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FA113",
+            "id": "es-c03",
+            "nombre": "Farmacocinética",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c01"],
+            "abreviatura": "FC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FA114",
+            "id": "es-c04",
+            "nombre": "Farmacognosia I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "FG I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FA115",
+            "id": "ee-c13",
+            "nombre": "Bioquímica Clínica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c11"],
+            "abreviatura": "BQ C I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FA116",
+            "id": "ee-c14",
+            "nombre": "Microbiología Farmacéutica I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c02"],
+            "abreviatura": "MIC F I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FA117",
+            "id": "ee-c15",
+            "nombre": "Ciencia y Tecnología de Alimentos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "CTA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FA118",
+            "id": "ee-c16",
+            "nombre": "Análisis por Instrumentación en Farmacia",
+            "creditos": 2,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c10"],
+            "abreviatura": "AIF",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FA119",
+            "id": "ee-c17",
+            "nombre": "Semiología",
+            "creditos": 2,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c12"],
+            "abreviatura": "SEM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FA120",
+            "id": "es-c05",
+            "nombre": "Farmacoepidemiología y Salud Pública",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "FE SP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FA121",
+            "id": "es-c06",
+            "nombre": "Farmacotecnia I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c01"],
+            "abreviatura": "FT I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FA122",
+            "id": "es-c07",
+            "nombre": "Farmacognosia II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c04"],
+            "abreviatura": "FG II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FA123",
+            "id": "ee-c18",
+            "nombre": "Bioquímica Clínica II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c13"],
+            "abreviatura": "BQ C II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FA124",
+            "id": "es-c08",
+            "nombre": "Microbiología Farmacéutica II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c14"],
+            "abreviatura": "MIC F II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FA125",
+            "id": "es-c09",
+            "nombre": "Farmacodinamia I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c11"],
+            "abreviatura": "FD I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FA126",
+            "id": "es-c10",
+            "nombre": "Farmacodinamia II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c09"],
+            "abreviatura": "FD II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FA127",
+            "id": "es-c11",
+            "nombre": "Farmacotecnia II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c06"],
+            "abreviatura": "FT II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FA128",
+            "id": "es-c12",
+            "nombre": "Fitofarmacia",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c07"],
+            "abreviatura": "FF",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FA129",
+            "id": "es-c13",
+            "nombre": "Gestión de Establecimientos Farmacéuticos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GEF",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FA130",
+            "id": "ee-c19",
+            "nombre": "Análisis Clínico I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c13"],
+            "abreviatura": "AC I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FA131",
+            "id": "es-c14",
+            "nombre": "Farmacodinamia I (Complementaria)",
+            "creditos": 2,
+            "grupoId": "es",
+            "prerequisitos": ["es-c09"],
+            "abreviatura": "FD I C",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FA132",
+            "id": "es-c15",
+            "nombre": "Fármacoquímica",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c09"],
+            "abreviatura": "FQ",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FA133",
+            "id": "es-c16",
+            "nombre": "Farmacodinamia III",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c10"],
+            "abreviatura": "FD III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FA134",
+            "id": "es-c17",
+            "nombre": "Formulación Magistral",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c11"],
+            "abreviatura": "FM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FA135",
+            "id": "es-c18",
+            "nombre": "Farmacia Hospitalaria",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "FH",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FA136",
+            "id": "ee-c20",
+            "nombre": "Análisis Clínico II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c19"],
+            "abreviatura": "AC II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FA137",
+            "id": "es-c19",
+            "nombre": "Asuntos Regulatorios",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "AR",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FA138",
+            "id": "ee-c21",
+            "nombre": "Investigación Científica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "IC I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FA139",
+            "id": "es-c20",
+            "nombre": "Toxicología Clínica y Química Legal I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c11"],
+            "abreviatura": "TC QL I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FA140",
+            "id": "es-c21",
+            "nombre": "Farmacia Clínica y Atención Farmacéutica I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c19"],
+            "abreviatura": "FC AF I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FA141",
+            "id": "es-c22",
+            "nombre": "Control de Calidad en Industria Farmacéutica",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c11"],
+            "abreviatura": "CCIF",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FA142",
+            "id": "es-c23",
+            "nombre": "Aseguramiento de la Calidad",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c13"],
+            "abreviatura": "AC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FAE01",
+            "id": "es-c24",
+            "nombre": "Electivo I",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "EL I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FA143",
+            "id": "es-c25",
+            "nombre": "Toxicología Clínica y Química Legal II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c20"],
+            "abreviatura": "TC QL II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FA144",
+            "id": "ee-c22",
+            "nombre": "Investigación Científica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c21"],
+            "abreviatura": "IC II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FA145",
+            "id": "es-c26",
+            "nombre": "Nutrición Humana",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "NH",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FA146",
+            "id": "es-c27",
+            "nombre": "Farmacia Clínica y Atención Farmacéutica II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c21"],
+            "abreviatura": "FC AF II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FAE02",
+            "id": "es-c28",
+            "nombre": "Electivo II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EL II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FAE03",
+            "id": "es-c29",
+            "nombre": "Electivo III",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "EL III",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FAE04",
+            "id": "es-c30",
+            "nombre": "Electivo IV",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "EL IV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "PPP01",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre Profesionales: Internado Farmacéutico I",
+            "creditos": 22,
+            "grupoId": "ppp",
+            "abreviatura": "PPP I",
+            "ciclo": 11
+        },
+        {
+            "codigo": "PPP02",
+            "id": "ppp-c02",
+            "nombre": "Prácticas Pre Profesionales: Internado Farmacéutico II",
+            "creditos": 18,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PPP II",
+            "ciclo": 12
+        },
+        {
+            "codigo": "FA147",
+            "id": "ee-c23",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c22"],
+            "abreviatura": "TI",
+            "ciclo": 12
+        }
+    ]
+}

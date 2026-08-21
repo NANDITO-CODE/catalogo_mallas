@@ -1,0 +1,678 @@
+{
+    "facultad": "Ingeniería Eléctrica, Electrónica, Informática y Mecánica",
+    "id": "ing_mecanica_unsaac_2017",
+    "nombre": "Ingeniería Mecánica",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 10,
+            "minCreditos": 34,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 18,
+            "minCreditos": 65,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 38,
+            "minCreditos": 111,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "ac",
+            "nombre": "Actividades Extra Curriculares",
+            "color": "#E91E63",
+            "minCursos": 1,
+            "minCreditos": 1,
+            "abreviatura": "AC"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#C0392B",
+            "minCursos": 1,
+            "minCreditos": 2,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "LC901AMC",
+            "id": "eg-c01",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME901AMC",
+            "id": "eg-c02",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED901AMC",
+            "id": "eg-c03",
+            "nombre": "Estrategias de Aprendizaje",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP901AMC",
+            "id": "eg-c04",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FE",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS901AMC",
+            "id": "eg-c05",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE901AMC",
+            "id": "eg-c06",
+            "nombre": "Constitución Política y DDHH",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDDHH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AR702AMC",
+            "id": "ee-c01",
+            "nombre": "Geometría Descriptiva",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GD",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME701AMC",
+            "id": "ee-c02",
+            "nombre": "Matemática II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c02"],
+            "abreviatura": "MAT II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME903AMC",
+            "id": "eg-c07",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CAL I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI902AMC",
+            "id": "eg-c08",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF902AMC",
+            "id": "eg-c09",
+            "nombre": "Tecnologías de la Información y Comunicación",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP902AMC",
+            "id": "eg-c10",
+            "nombre": "Liderazgo y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME703AMC",
+            "id": "ee-c03",
+            "nombre": "Álgebra Lineal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "AL",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME704AMC",
+            "id": "ee-c04",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c07"],
+            "abreviatura": "CAL II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI705AMC",
+            "id": "ee-c05",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c08"],
+            "abreviatura": "FIS II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MC706AMC",
+            "id": "ee-c06",
+            "nombre": "Dibujo Técnico",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DT",
+            "ciclo": 3
+        },
+        {
+            "codigo": "QU707AMC",
+            "id": "ee-c07",
+            "nombre": "Química General",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "QG",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MC708AMC",
+            "id": "ee-c08",
+            "nombre": "Estática",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EST",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AE709AMC",
+            "id": "ac-c01",
+            "nombre": "Actividad Extracurricular",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME710AMC",
+            "id": "ee-c09",
+            "nombre": "Estadística y Probabilidades",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME711AMC",
+            "id": "ee-c10",
+            "nombre": "Cálculo III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "CAL III",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI712AMC",
+            "id": "ee-c11",
+            "nombre": "Física III",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05"],
+            "abreviatura": "FIS III",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MC713AMC",
+            "id": "ee-c12",
+            "nombre": "Dinámica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c08"],
+            "abreviatura": "DIN",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MC714AMC",
+            "id": "es-c01",
+            "nombre": "Mecánica de Fluidos I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MF I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MC715AMC",
+            "id": "es-c02",
+            "nombre": "Termodinámica I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TERMO I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME716AMC",
+            "id": "ee-c13",
+            "nombre": "Ecuaciones Diferenciales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "ED",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE717AMC",
+            "id": "ee-c14",
+            "nombre": "Electrotecnia",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ET",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EL725AMC",
+            "id": "ee-c15",
+            "nombre": "Electrónica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ELEC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MC718AMC",
+            "id": "es-c03",
+            "nombre": "Dibujo Mecánico I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DM I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MC719AMC",
+            "id": "es-c04",
+            "nombre": "Elementos de Máquinas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MC726AMC",
+            "id": "es-c05",
+            "nombre": "Análisis Numérico en Ingeniería Mecánica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ANIM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MC722AMC",
+            "id": "es-c06",
+            "nombre": "Ingeniería de Materiales I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IM I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MC723AMC",
+            "id": "es-c07",
+            "nombre": "Laboratorio de Ingeniería de Materiales I",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "LIM I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IE724AMC",
+            "id": "ee-c16",
+            "nombre": "Máquinas Eléctricas",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ME",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EL725AMCb",
+            "id": "ee-c17",
+            "nombre": "Turbomáquinas I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TM I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MC735AMC",
+            "id": "es-c08",
+            "nombre": "Procesos de Manufactura I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PM I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MC727AMC",
+            "id": "es-c09",
+            "nombre": "Dibujo Mecánico II",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c03"],
+            "abreviatura": "DM II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MC728AMC",
+            "id": "es-c10",
+            "nombre": "Mecánica de Fluidos II",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c01"],
+            "abreviatura": "MF II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MC730AMC",
+            "id": "es-c11",
+            "nombre": "Ingeniería de Materiales II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c06"],
+            "abreviatura": "IM II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MC731AMC",
+            "id": "es-c12",
+            "nombre": "Laboratorio de Resistencia de Materiales I",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "LRM I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MC732AMC",
+            "id": "es-c13",
+            "nombre": "Laboratorio de Mecánica de Fluidos",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "LMF",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MC733AMC",
+            "id": "ee-c18",
+            "nombre": "Ingeniería de Control",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "IC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MC734AMC",
+            "id": "es-c14",
+            "nombre": "Transferencia de Calor y Masa",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c02"],
+            "abreviatura": "TCM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MC735AMCb",
+            "id": "es-c15",
+            "nombre": "Análisis Económico en Ingeniería Mecánica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "AEIM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MC736AMC",
+            "id": "es-c16",
+            "nombre": "Laboratorio de Procesos de Manufactura I",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "LPM I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MC737AMC",
+            "id": "es-c17",
+            "nombre": "Laboratorio de Resistencia de Materiales II",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "LRM II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MC737AMCb",
+            "id": "es-c18",
+            "nombre": "Ingeniería de Mantenimiento I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IMTO I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MC738AMC",
+            "id": "es-c19",
+            "nombre": "Laboratorio de Ingeniería de Materiales II",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "LIM II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MC746AMC",
+            "id": "es-c20",
+            "nombre": "Laboratorio de Procesos de Manufactura II",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "LPM II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MC741AMC",
+            "id": "ee-c19",
+            "nombre": "Tesis I",
+            "creditos": 1,
+            "grupoId": "ee",
+            "abreviatura": "T I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MC750AMC",
+            "id": "es-c21",
+            "nombre": "Motores de Combustión Interna",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MCI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MC751AMC",
+            "id": "es-c22",
+            "nombre": "Laboratorio de Motores de Combustión Interna",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "LMCI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MC752AMC",
+            "id": "es-c23",
+            "nombre": "Cálculo de Elementos de Máquinas I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c04"],
+            "abreviatura": "CEM I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MC753AMC",
+            "id": "es-c24",
+            "nombre": "Turbinas de Gas y Vapor",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TGV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MC754AMC",
+            "id": "es-c25",
+            "nombre": "Vibraciones Mecánicas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "VM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MC758AMC",
+            "id": "es-c26",
+            "nombre": "Diseño de Máquinas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MC755AMC",
+            "id": "ee-c20",
+            "nombre": "Tesis II",
+            "creditos": 1,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c19"],
+            "abreviatura": "T II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MC756AMC",
+            "id": "ee-c21",
+            "nombre": "Gestión Empresarial",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GE",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MC757AMC",
+            "id": "es-c27",
+            "nombre": "Análisis de Ingeniería Mecánica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "AIM",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MC757AMCb",
+            "id": "es-c28",
+            "nombre": "Proyecto de Ingeniería Mecánica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PIM",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MC743AMC",
+            "id": "es-c29",
+            "nombre": "Electivo I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MC747AMC",
+            "id": "es-c30",
+            "nombre": "Electivo II",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MC748AMC",
+            "id": "es-c31",
+            "nombre": "Cálculo de Elementos de Máquinas II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c23"],
+            "abreviatura": "CEM II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MC749AMC",
+            "id": "es-c32",
+            "nombre": "Laboratorio de Máquinas Térmicas",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "LMT",
+            "ciclo": 9
+        },
+        {
+            "codigo": "PP100AMC",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre-Profesionales",
+            "creditos": 2,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELC52AMC",
+            "id": "es-c33",
+            "nombre": "Electivo III",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE III",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELC53AMC",
+            "id": "es-c34",
+            "nombre": "Electivo IV",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE IV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELC54AMC",
+            "id": "es-c35",
+            "nombre": "Electivo V",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EE V",
+            "ciclo": 10
+        }
+    ]
+}

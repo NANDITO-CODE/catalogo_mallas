@@ -1,0 +1,639 @@
+{
+    "facultad": "Administración y Turismo",
+    "id": "turismo_unsaac_2017",
+    "nombre": "Turismo",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "ocg",
+            "nombre": "Obligatorios de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 16,
+            "minCreditos": 51,
+            "abreviatura": "OCG"
+        },
+        {
+            "id": "oe",
+            "nombre": "Obligatorios de Especialidad",
+            "color": "#3498DB",
+            "minCursos": 47,
+            "minCreditos": 147,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#27AE60",
+            "minCursos": 2,
+            "minCreditos": 16,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "DE111",
+            "id": "ocg-c01",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC151",
+            "id": "ocg-c02",
+            "nombre": "Lengua y Comunicación",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "LYC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP111",
+            "id": "ocg-c03",
+            "nombre": "Psicología Social",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "PSI S",
+            "ciclo": 1
+        },
+        {
+            "codigo": "TU111",
+            "id": "oe-c01",
+            "nombre": "Teoría del Turismo",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "TEO TUR",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CB111",
+            "id": "ocg-c04",
+            "nombre": "Flora y Fauna del Perú",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "FL FA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED111",
+            "id": "ocg-c05",
+            "nombre": "Métodos y Técnicas del Aprendizaje Universitario",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "MTAU",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME101",
+            "id": "ocg-c06",
+            "nombre": "Matemática Básica",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "MAT B",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS605",
+            "id": "ocg-c07",
+            "nombre": "Antropología Social del Perú",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "ANT SP",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AQ320",
+            "id": "ocg-c08",
+            "nombre": "Arqueología General",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "ARQ G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "TU601",
+            "id": "ocg-c09",
+            "nombre": "Actividades de Extensión Universitaria",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "AEU",
+            "ciclo": 2
+        },
+        {
+            "codigo": "TU112",
+            "id": "ocg-c10",
+            "nombre": "Realidad Nacional Turística",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "RNT",
+            "ciclo": 2
+        },
+        {
+            "codigo": "GE270",
+            "id": "ocg-c11",
+            "nombre": "Biogeografía Turística",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "BIOG T",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME112",
+            "id": "oe-c02",
+            "nombre": "Matemática Financiera",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c06"],
+            "abreviatura": "MAT FIN",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF120",
+            "id": "oe-c03",
+            "nombre": "Informática Turística",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "INF T",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AQ321",
+            "id": "ocg-c12",
+            "nombre": "Folklore del Cusco y del Perú",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "FOLK",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI351",
+            "id": "ocg-c13",
+            "nombre": "Historia del Arte",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "HIST A",
+            "ciclo": 3
+        },
+        {
+            "codigo": "TU451",
+            "id": "oe-c04",
+            "nombre": "Cusco Turístico I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CUS T I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "TU380",
+            "id": "ocg-c14",
+            "nombre": "Ética y Sociedad",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "ET SOC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "TU355",
+            "id": "oe-c05",
+            "nombre": "Turismo y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TUR MA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME351",
+            "id": "oe-c06",
+            "nombre": "Estadística Turística",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EST T",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MH451",
+            "id": "oe-c07",
+            "nombre": "Instrucción Básica Médica",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "IBM",
+            "ciclo": 3
+        },
+        {
+            "codigo": "TU352",
+            "id": "oe-c08",
+            "nombre": "Organismos Turísticos",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ORG T",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU351",
+            "id": "oe-c09",
+            "nombre": "Gestión de Empresas Turísticas",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c01"],
+            "abreviatura": "GET",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU453",
+            "id": "oe-c10",
+            "nombre": "Cusco Turístico II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "CUS T II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU452",
+            "id": "oe-c11",
+            "nombre": "Turismo de Aventura",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TUR AV",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU356",
+            "id": "oe-c12",
+            "nombre": "Atractivos Naturales del Cusco y del Perú",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ANCP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CO351",
+            "id": "oe-c13",
+            "nombre": "Fundamentos de Contabilidad General",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FCG",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU354",
+            "id": "oe-c14",
+            "nombre": "Economía Turística",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ECO T",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU464",
+            "id": "ocg-c15",
+            "nombre": "Calidad de Servicios Turísticos",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "CST",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU357",
+            "id": "oe-c15",
+            "nombre": "Fundamentos de Hotelería",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FUND H",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU366",
+            "id": "oe-c16",
+            "nombre": "Atractivos Culturales del Cusco y del Perú",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ACCP",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU358",
+            "id": "oe-c17",
+            "nombre": "Transporte Turístico",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "TRANS T",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU365",
+            "id": "oe-c18",
+            "nombre": "Gestión de Recursos Humanos en Empresas Turísticas",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GRHET",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU454",
+            "id": "oe-c19",
+            "nombre": "Inglés I",
+            "creditos": 2,
+            "grupoId": "oe",
+            "abreviatura": "ING I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU359",
+            "id": "oe-c20",
+            "nombre": "Análisis de Costos y Presupuestos en Servicios Turísticos",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c13"],
+            "abreviatura": "ACPST",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU114",
+            "id": "ocg-c16",
+            "nombre": "Investigación Turística I",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "prerequisitos": ["oe-c06"],
+            "abreviatura": "INV T I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU360",
+            "id": "oe-c21",
+            "nombre": "Organización Hotelera",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c15"],
+            "abreviatura": "ORG H",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU459",
+            "id": "oe-c22",
+            "nombre": "Ecoturismo",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ECOTUR",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU361",
+            "id": "oe-c23",
+            "nombre": "Aviación Comercial",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "AV COM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU113",
+            "id": "oe-c24",
+            "nombre": "Potencial Turístico",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "POT T",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU455",
+            "id": "oe-c25",
+            "nombre": "Inglés Turístico II",
+            "creditos": 2,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c19"],
+            "abreviatura": "ING T II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU363",
+            "id": "oe-c26",
+            "nombre": "Microeconomía Turística",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c14"],
+            "abreviatura": "MICRO T",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU362",
+            "id": "oe-c27",
+            "nombre": "Investigación Turística II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c16"],
+            "abreviatura": "INV T II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU368",
+            "id": "oe-c28",
+            "nombre": "Servicios de Recepción, Reserva y House Keeping",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c21"],
+            "abreviatura": "SRRHK",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU367",
+            "id": "oe-c29",
+            "nombre": "Interpretación Ambiental",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "INT AMB",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU461",
+            "id": "oe-c30",
+            "nombre": "Circuitos Turísticos del Perú",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CIRC TP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU372",
+            "id": "oe-c31",
+            "nombre": "Gestión de Museos y Centros de Interpretación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GEMUS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU456",
+            "id": "oe-c32",
+            "nombre": "Inglés Turístico III",
+            "creditos": 2,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c25"],
+            "abreviatura": "ING T III",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU364",
+            "id": "oe-c33",
+            "nombre": "Macroeconomía Turística",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c26"],
+            "abreviatura": "MACRO T",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU61",
+            "id": "oe-c34",
+            "nombre": "Seminario I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "SEM I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU460",
+            "id": "oe-c35",
+            "nombre": "Gestión en Alimentos y Bebidas",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GAB",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU369",
+            "id": "oe-c36",
+            "nombre": "Organización de Congresos y Convenciones",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "OCC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU462",
+            "id": "oe-c37",
+            "nombre": "Circuitos Turísticos Internacionales",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c30"],
+            "abreviatura": "CIRC TI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU375",
+            "id": "oe-c38",
+            "nombre": "Gestión de Destino Turístico",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GDT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU457",
+            "id": "oe-c39",
+            "nombre": "Inglés Turístico IV",
+            "creditos": 2,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c32"],
+            "abreviatura": "ING T IV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU371",
+            "id": "oe-c40",
+            "nombre": "Planificación Turística",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PLAN T",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU562",
+            "id": "oe-c41",
+            "nombre": "Seminario II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c34"],
+            "abreviatura": "SEM II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU465",
+            "id": "oe-c42",
+            "nombre": "Turismo Sostenible",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c22"],
+            "abreviatura": "TUR SOS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU370",
+            "id": "oe-c43",
+            "nombre": "Marketing Turístico",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "MKT T",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU353",
+            "id": "oe-c44",
+            "nombre": "Gestión de Agencias de Viajes",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GAV",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU463",
+            "id": "oe-c45",
+            "nombre": "Turismo Alternativo",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TUR ALT",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU458",
+            "id": "oe-c46",
+            "nombre": "Inglés Turístico V",
+            "creditos": 2,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c39"],
+            "abreviatura": "ING T V",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU374",
+            "id": "oe-c47",
+            "nombre": "Proyectos Turísticos",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c40"],
+            "abreviatura": "PROY T",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU651",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre Profesionales: Agencias de Viajes",
+            "creditos": 8,
+            "grupoId": "ppp",
+            "abreviatura": "PPP AV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "TU652",
+            "id": "ppp-c02",
+            "nombre": "Prácticas Pre Profesionales: Hotelería",
+            "creditos": 8,
+            "grupoId": "ppp",
+            "abreviatura": "PPP H",
+            "ciclo": 10
+        }
+    ]
+}

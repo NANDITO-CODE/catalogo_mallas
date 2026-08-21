@@ -1,0 +1,583 @@
+{
+    "facultad": "Educación",
+    "id": "educacion_secundaria_ciencias_naturales_unsaac_2025",
+    "nombre": "Educación Secundaria Especialidad Ciencias Naturales",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "ocg",
+            "nombre": "Obligatorias de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 9,
+            "minCreditos": 26,
+            "abreviatura": "OCG"
+        },
+        {
+            "id": "acc",
+            "nombre": "Actividades Co-curriculares",
+            "color": "#F39C12",
+            "minCursos": 5,
+            "minCreditos": 10,
+            "abreviatura": "ACC"
+        },
+        {
+            "id": "oe",
+            "nombre": "Obligatorias de Especialidad",
+            "color": "#5DADE2",
+            "minCursos": 39,
+            "minCreditos": 143,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#27AE60",
+            "minCursos": 5,
+            "minCreditos": 21,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "CB102",
+            "id": "ocg-c01",
+            "nombre": "Biología General",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "BG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP501",
+            "id": "ocg-c02",
+            "nombre": "Psicología General",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "PG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC102",
+            "id": "ocg-c03",
+            "nombre": "Lengua Castellana",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "LC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME101",
+            "id": "ocg-c04",
+            "nombre": "Matemática Básica I",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "MB I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE101",
+            "id": "ocg-c05",
+            "nombre": "Constitución Política y DD.HH.",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "CP DDHH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IF501",
+            "id": "ocg-c06",
+            "nombre": "Computación Básica",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "CB",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED103",
+            "id": "ocg-c07",
+            "nombre": "Metodología del Trabajo Académico",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "MTA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC112",
+            "id": "oe-c01",
+            "nombre": "Taller de Comunicación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TALL COM",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP504",
+            "id": "oe-c02",
+            "nombre": "Psicología Evolutiva",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "PE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED210",
+            "id": "oe-c03",
+            "nombre": "Educación y Salud",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EYS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED203",
+            "id": "oe-c04",
+            "nombre": "Corrientes Pedagógicas Contemporáneas",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "CPC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CB211",
+            "id": "oe-c05",
+            "nombre": "Botánica General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "BOT G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CB311",
+            "id": "oe-c06",
+            "nombre": "Zoología General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ZOO G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED101",
+            "id": "ocg-c08",
+            "nombre": "Seminario de Filosofía",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "SF",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED206",
+            "id": "oe-c07",
+            "nombre": "Currículo",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CURR",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED202",
+            "id": "oe-c08",
+            "nombre": "Psicología del Aprendizaje",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED214",
+            "id": "oe-c09",
+            "nombre": "Educación Intercultural",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EDIN",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME106",
+            "id": "oe-c10",
+            "nombre": "Matemática Básica II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ocg-c04"],
+            "abreviatura": "MB II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MH104",
+            "id": "oe-c11",
+            "nombre": "Anatomía y Fisiología Humana",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "AFH",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED204",
+            "id": "oe-c12",
+            "nombre": "Gerencia Educativa I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GE I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED207",
+            "id": "oe-c13",
+            "nombre": "Estrategias Instruccionales",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ESTINS",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED212",
+            "id": "oe-c14",
+            "nombre": "Filosofía Educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED619",
+            "id": "acc-c01",
+            "nombre": "Educación Artística",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "EA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI201",
+            "id": "oe-c15",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FIS I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "QU111",
+            "id": "oe-c16",
+            "nombre": "Química I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "QUI I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED211",
+            "id": "oe-c17",
+            "nombre": "Sociología de la Educación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "SE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED205",
+            "id": "oe-c18",
+            "nombre": "Gerencia Educativa II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c12"],
+            "abreviatura": "GE II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED208",
+            "id": "oe-c19",
+            "nombre": "Evaluación Educativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EVAL EDU",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED209",
+            "id": "oe-c20",
+            "nombre": "Educación Ambiental",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EAMB",
+            "ciclo": 5
+        },
+        {
+            "codigo": "QU112",
+            "id": "oe-c21",
+            "nombre": "Química II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c16"],
+            "abreviatura": "QUI II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FI202",
+            "id": "oe-c22",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c15"],
+            "abreviatura": "FIS II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED215",
+            "id": "oe-c23",
+            "nombre": "Taller de Tutoría Educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TTE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED216",
+            "id": "oe-c24",
+            "nombre": "Tecnología de la Información y Comunicación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TIC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED587",
+            "id": "ppp-c01",
+            "nombre": "Recursos Didácticos (Cs. Naturales)",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "RD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS151",
+            "id": "acc-c02",
+            "nombre": "Folklore y Arte Popular",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "FAP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FI203",
+            "id": "oe-c25",
+            "nombre": "Física III",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c22"],
+            "abreviatura": "FIS III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "QU301",
+            "id": "oe-c26",
+            "nombre": "Química Orgánica",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c21"],
+            "abreviatura": "QUI ORG",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED319",
+            "id": "oe-c27",
+            "nombre": "Módulos de Laboratorios",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "MDL",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED588",
+            "id": "ppp-c02",
+            "nombre": "Práctica Pedagógica I (Cs. Naturales)",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PP I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME652",
+            "id": "oe-c28",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EST GEN",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED318",
+            "id": "oe-c29",
+            "nombre": "Didáctica de las Ciencias Naturales",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05", "oe-c06"],
+            "abreviatura": "DCN",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FI204",
+            "id": "oe-c30",
+            "nombre": "Física IV",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c25"],
+            "abreviatura": "FIS IV",
+            "ciclo": 7
+        },
+        {
+            "codigo": "GO105",
+            "id": "oe-c31",
+            "nombre": "Geología General",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GEO G",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED217",
+            "id": "oe-c32",
+            "nombre": "Historia de la Educación Peruana",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "HEP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED104",
+            "id": "oe-c33",
+            "nombre": "Investigación Educativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "IE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED589",
+            "id": "ppp-c03",
+            "nombre": "Práctica Pedagógica II (Cs. Naturales)",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c02"],
+            "abreviatura": "PP II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "QU601",
+            "id": "oe-c34",
+            "nombre": "Bioquímica",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c26"],
+            "abreviatura": "BQ",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CB535",
+            "id": "oe-c35",
+            "nombre": "Biología Molecular y Celular",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c11"],
+            "abreviatura": "BMC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CB331",
+            "id": "oe-c36",
+            "nombre": "Fitogeografía y Zoogeografía",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05", "oe-c06"],
+            "abreviatura": "FGZG",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED618",
+            "id": "acc-c03",
+            "nombre": "Educación Física y Deportes",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "EFD",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED590",
+            "id": "ppp-c04",
+            "nombre": "Práctica Docente I (Cs. Naturales)",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c03"],
+            "abreviatura": "PD I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP165",
+            "id": "acc-c04",
+            "nombre": "Desarrollo Personal",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "DP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CB115",
+            "id": "oe-c37",
+            "nombre": "Genética General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c35"],
+            "abreviatura": "GEN G",
+            "ciclo": 9
+        },
+        {
+            "codigo": "QU702",
+            "id": "oe-c38",
+            "nombre": "Tecnología Química",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c26"],
+            "abreviatura": "TQ",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED105",
+            "id": "ocg-c09",
+            "nombre": "Seminario de Investigación Educativa",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "SIE",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED320",
+            "id": "oe-c39",
+            "nombre": "Seminario de Investigación de Ciencias Naturales",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c33", "ocg-c09"],
+            "abreviatura": "SICN",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ED591",
+            "id": "ppp-c05",
+            "nombre": "Práctica Docente II (Cs. Naturales)",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c04"],
+            "abreviatura": "PD II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "TU501",
+            "id": "acc-c05",
+            "nombre": "Educación y Turismo",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "ET",
+            "ciclo": 10
+        }
+    ]
+}

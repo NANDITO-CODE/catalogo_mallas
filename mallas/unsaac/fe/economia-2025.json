@@ -1,0 +1,549 @@
+{
+    "facultad": "Economía",
+    "id": "economia_unsaac_2025",
+    "nombre": "Economía",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#5DADE2",
+            "minCursos": 6,
+            "minCreditos": 21,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#F39C12",
+            "minCursos": 27,
+            "minCreditos": 102,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 17,
+            "minCreditos": 76,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E91E63",
+            "minCursos": 7,
+            "minCreditos": 14,
+            "abreviatura": "AEX"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "T-ME901",
+            "id": "eg-c01",
+            "nombre": "Matemática 1",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT 1",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EGNEW7",
+            "id": "eg-c02",
+            "nombre": "Economía General",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EGNEW2",
+            "id": "eg-c03",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EGNEW1",
+            "id": "eg-c04",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EGNEW4",
+            "id": "eg-c05",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EGNEW5",
+            "id": "eg-c06",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EGNEW9",
+            "id": "ee-c01",
+            "nombre": "Economía Cuantitativa I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EC I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "EGNEW10",
+            "id": "ee-c02",
+            "nombre": "Introducción a la Micro y Macro Economía",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "IME",
+            "ciclo": 2
+        },
+        {
+            "codigo": "EGNEW3",
+            "id": "ee-c03",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ECO MA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "T-FP901",
+            "id": "ee-c04",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FIL",
+            "ciclo": 2
+        },
+        {
+            "codigo": "T-CO902",
+            "id": "ee-c05",
+            "nombre": "Contabilidad General",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "CONT G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "EGNEW6",
+            "id": "ee-c06",
+            "nombre": "Administración General",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ADM G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "EGNEW8",
+            "id": "ee-c07",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "SOC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "T-0004",
+            "id": "ee-c08",
+            "nombre": "Economía Cuantitativa II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "EC II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "T-ME175",
+            "id": "ee-c09",
+            "nombre": "Estadística Económica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c06"],
+            "abreviatura": "EST ECO",
+            "ciclo": 3
+        },
+        {
+            "codigo": "T-EC602",
+            "id": "ee-c10",
+            "nombre": "Análisis de Costos y Formulación de Presupuestos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ACFP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "T-EC600",
+            "id": "ee-c11",
+            "nombre": "Microeconomía I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MIC I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "T-10003",
+            "id": "ee-c12",
+            "nombre": "Historia Económica del Perú",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HEP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "T-10018",
+            "id": "aex-c01",
+            "nombre": "Taller de Redacción y Narrativa",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "TRN",
+            "ciclo": 3
+        },
+        {
+            "codigo": "T-10019",
+            "id": "ee-c13",
+            "nombre": "Análisis de Datos Cuantitativos II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c08"],
+            "abreviatura": "ADC II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "T-10020",
+            "id": "ee-c14",
+            "nombre": "Pensamiento Económico Moderno",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PEM",
+            "ciclo": 4
+        },
+        {
+            "codigo": "T-EC604",
+            "id": "ee-c15",
+            "nombre": "Ingeniería Económica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ING ECO",
+            "ciclo": 4
+        },
+        {
+            "codigo": "T-EC605",
+            "id": "ee-c16",
+            "nombre": "Microeconomía II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c11"],
+            "abreviatura": "MIC II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "T-EC601",
+            "id": "ee-c17",
+            "nombre": "Macroeconomía I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MAC I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "T-10021",
+            "id": "aex-c02",
+            "nombre": "Taller de Liderazgo y Oratoria",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "TLO",
+            "ciclo": 4
+        },
+        {
+            "codigo": "T-EC603",
+            "id": "ee-c18",
+            "nombre": "Econometría I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c09"],
+            "abreviatura": "EC I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "T-EC609",
+            "id": "ee-c19",
+            "nombre": "Economía Pública",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ECO P",
+            "ciclo": 5
+        },
+        {
+            "codigo": "T-EC610",
+            "id": "ee-c20",
+            "nombre": "Análisis e Investigación de Mercados",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "AIM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "T-EC606",
+            "id": "ee-c21",
+            "nombre": "Macroeconomía II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c17"],
+            "abreviatura": "MAC II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "T-EC611",
+            "id": "ee-c22",
+            "nombre": "Organización Industrial",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "OI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "T-10022",
+            "id": "aex-c03",
+            "nombre": "Taller de Habilidades para el Trabajo Colaborativo",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "THTC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "T-10004",
+            "id": "ee-c23",
+            "nombre": "Econometría II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c18"],
+            "abreviatura": "EC II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "T-10007",
+            "id": "ee-c24",
+            "nombre": "Crecimiento Económico",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CREC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "T-EC616",
+            "id": "ee-c25",
+            "nombre": "Proyectos de Inversión Privada",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c15"],
+            "abreviatura": "PIP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "T-EC620",
+            "id": "ee-c26",
+            "nombre": "Economía Regional",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ECO R",
+            "ciclo": 6
+        },
+        {
+            "codigo": "T-10005",
+            "id": "ee-c27",
+            "nombre": "Macroeconomía Internacional I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c21"],
+            "abreviatura": "MAC INT I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "T-EC020",
+            "id": "aex-c04",
+            "nombre": "Taller de Cultura y Recreación",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "TCR",
+            "ciclo": 6
+        },
+        {
+            "codigo": "T-EC607",
+            "id": "ee-c28",
+            "nombre": "Investigación Económica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c23"],
+            "abreviatura": "INV ECO I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "T-EC623",
+            "id": "ee-c29",
+            "nombre": "Teorías del Desarrollo Económico",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TDE",
+            "ciclo": 7
+        },
+        {
+            "codigo": "T-EC618",
+            "id": "ee-c30",
+            "nombre": "Economía Monetaria y Finanzas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EMF",
+            "ciclo": 7
+        },
+        {
+            "codigo": "T-EC621",
+            "id": "ee-c31",
+            "nombre": "Economía Internacional",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ECO INT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "T-10023",
+            "id": "aex-c05",
+            "nombre": "Política Económica",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "PE",
+            "ciclo": 7
+        },
+        {
+            "codigo": "T-10024",
+            "id": "es-c01",
+            "nombre": "Economía Sectorial",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ECO S",
+            "ciclo": 8
+        },
+        {
+            "codigo": "T-EC653",
+            "id": "es-c02",
+            "nombre": "Fundamentos de Inversión Privada",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FIP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "T-10027",
+            "id": "es-c03",
+            "nombre": "Evaluación Social de Proyectos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ESP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "T-10010",
+            "id": "es-c04",
+            "nombre": "Planificación Estratégica para el Sector Público",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PESP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "T-10025",
+            "id": "aex-c06",
+            "nombre": "Taller de Ética e Integridad en la Gestión Pública",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "TEIGP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "T-10011",
+            "id": "es-c05",
+            "nombre": "Economía Pública y Productiva",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "EPP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "T-10027",
+            "id": "es-c06",
+            "nombre": "Trabajo de Investigación: Economía Pública y Desarrollo",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TI EPD",
+            "ciclo": 9
+        },
+        {
+            "codigo": "T-10028",
+            "id": "es-c07",
+            "nombre": "Economía del Capital Humano",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ECH",
+            "ciclo": 9
+        },
+        {
+            "codigo": "T-10012",
+            "id": "es-c08",
+            "nombre": "Economía de la Regulación",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ER",
+            "ciclo": 9
+        },
+        {
+            "codigo": "T-10029",
+            "id": "es-c09",
+            "nombre": "Gerencia de Proyectos de Inversión Pública",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GPIP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "T-10026",
+            "id": "aex-c07",
+            "nombre": "Taller Tributario y Aduanero",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "TTA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "T-EC659",
+            "id": "es-c10",
+            "nombre": "Práctica Pre Profesional",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "T-10011",
+            "id": "es-c11",
+            "nombre": "Trabajo de Investigación: Economía Pública y Desarrollo (Ciclo X)",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "TI EPD X",
+            "ciclo": 10
+        }
+    ]
+}

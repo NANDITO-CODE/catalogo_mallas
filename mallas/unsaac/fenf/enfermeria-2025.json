@@ -1,0 +1,573 @@
+{
+    "facultad": "Enfermería",
+    "id": "enfermeria_unsaac_2025",
+    "nombre": "Enfermería",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 6,
+            "minCreditos": 36,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 19,
+            "minCreditos": 76,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "oe",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 23,
+            "minCreditos": 73,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "ac",
+            "nombre": "Asignaturas Complementarias",
+            "color": "#F4D03F",
+            "minCursos": 4,
+            "minCreditos": 4,
+            "abreviatura": "AC"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E67E22",
+            "minCursos": 2,
+            "minCreditos": 31,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MEG05",
+            "id": "eg-c01",
+            "nombre": "Matemáticas",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LCG01",
+            "id": "eg-c02",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01",
+            "id": "eg-c03",
+            "nombre": "Historia Crítica del Perú e Identidad Humana",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CNG02",
+            "id": "eg-c04",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG01",
+            "id": "eg-c05",
+            "nombre": "Biología Celular y Molecular",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BCM",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ENG01",
+            "id": "eg-c06",
+            "nombre": "Epistemología",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EPI",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG02",
+            "id": "eg-c07",
+            "nombre": "Química",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QUI",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FIG02",
+            "id": "eg-c08",
+            "nombre": "Biofísica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BF",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01",
+            "id": "eg-c09",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FPG01",
+            "id": "eg-c10",
+            "nombre": "Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ENG02",
+            "id": "ee-c01",
+            "nombre": "Anatomía y Fisiología I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "AF I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "EN301",
+            "id": "oe-c01",
+            "nombre": "Fundamentos de Enfermería Básica I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FEB I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "EN302",
+            "id": "ee-c02",
+            "nombre": "Semiología en Enfermería I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "SE I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EN303",
+            "id": "ee-c03",
+            "nombre": "Anatomía y Fisiología II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "AF II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EN304",
+            "id": "ee-c04",
+            "nombre": "Proceso de Enfermería, Teorías y Modelos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PETM",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EN305",
+            "id": "ee-c05",
+            "nombre": "Farmacología General",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FG",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EN306",
+            "id": "oe-c02",
+            "nombre": "Salud Pública",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "SP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EN307",
+            "id": "oe-c03",
+            "nombre": "Fundamentos de Enfermería Básica II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c01"],
+            "abreviatura": "FEB II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EN308",
+            "id": "ee-c06",
+            "nombre": "Microbiología y Parasitología",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EN309",
+            "id": "ee-c07",
+            "nombre": "Psicología del Desarrollo",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PD",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EN310",
+            "id": "ee-c08",
+            "nombre": "Terapéutica Clínica en Enfermería",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TCE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EN311",
+            "id": "ee-c09",
+            "nombre": "Semiología en Enfermería II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c02"],
+            "abreviatura": "SE II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EN312",
+            "id": "oe-c04",
+            "nombre": "Enfermería en Geriatría y Gerontología",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "EGG",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EN313",
+            "id": "oe-c05",
+            "nombre": "Enfermería Médico Quirúrgico I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "EMQ I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME314",
+            "id": "ee-c10",
+            "nombre": "Bioestadística Aplicada a la Investigación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "BAI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EN315",
+            "id": "ee-c11",
+            "nombre": "Educación para la Salud",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EpS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EN317",
+            "id": "ee-c12",
+            "nombre": "Epidemiología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EPI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EN318",
+            "id": "oe-c06",
+            "nombre": "Enfermería en Urgencias y Emergencias",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EUE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EN319",
+            "id": "oe-c07",
+            "nombre": "Enfermería Médico Quirúrgico II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "EMQ II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EN325",
+            "id": "oe-c08",
+            "nombre": "Enfermería en Salud Sexual y Reproductiva",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ESSR",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EN320",
+            "id": "ee-c13",
+            "nombre": "Medicina Complementaria y Alternativa",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MCA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EN321",
+            "id": "ee-c14",
+            "nombre": "Semiología Pediátrica en Enfermería",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "SPE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EN322",
+            "id": "oe-c09",
+            "nombre": "Enfermería en Salud Ocupacional y Ambiental",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ESOA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EN316",
+            "id": "oe-c10",
+            "nombre": "Nutrición y Dietoterapia",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ND",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EN323",
+            "id": "oe-c11",
+            "nombre": "Enfermería en Crecimiento y Desarrollo I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "ECD I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EN324",
+            "id": "oe-c12",
+            "nombre": "Enfermería en Salud Escolar y Pediátrica",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ESEP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EN326",
+            "id": "ee-c15",
+            "nombre": "Investigación en Salud I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c10"],
+            "abreviatura": "IS I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EN327",
+            "id": "ee-c16",
+            "nombre": "Liderazgo en Enfermería",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "LE",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EN328",
+            "id": "oe-c13",
+            "nombre": "Intervención Temprana Infantil",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ITI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EN329",
+            "id": "oe-c14",
+            "nombre": "Enfermería en Crecimiento y Desarrollo II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c11"],
+            "abreviatura": "ECD II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EN330",
+            "id": "oe-c15",
+            "nombre": "Enfermería Neonatal y Pediátrica",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "ENP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EN3017",
+            "id": "oe-c16",
+            "nombre": "Enfermería en Salud Sexual y Reproductiva II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "ESSR II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EN331",
+            "id": "ee-c17",
+            "nombre": "Investigación en Salud II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c15"],
+            "abreviatura": "IS II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EN332",
+            "id": "ee-c18",
+            "nombre": "Gestión de Proyectos de Salud",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GPS",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EN333",
+            "id": "oe-c17",
+            "nombre": "Enfermería en Gestión de Riesgos y Desastres",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EGRD",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EN334",
+            "id": "oe-c18",
+            "nombre": "Enfermería Familiar y Comunitaria I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EFC I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EN335",
+            "id": "oe-c19",
+            "nombre": "Enfermería en Salud Mental y Psiquiátrica",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "ESMP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AC801",
+            "id": "ac-c01",
+            "nombre": "Asignatura Complementaria 1",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AC 1",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AC802",
+            "id": "ac-c02",
+            "nombre": "Asignatura Complementaria 2",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AC 2",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AC803",
+            "id": "ac-c03",
+            "nombre": "Asignatura Complementaria 3",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AC 3",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EN337",
+            "id": "ee-c19",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EN338",
+            "id": "ee-c20",
+            "nombre": "Comunicación en Salud",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "CS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EN340",
+            "id": "oe-c20",
+            "nombre": "Enfermería Familiar y Comunitaria II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c18"],
+            "abreviatura": "EFC II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EN336",
+            "id": "oe-c21",
+            "nombre": "Gestión en Servicios de Salud",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GSS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AC901",
+            "id": "ac-c04",
+            "nombre": "Asignatura Complementaria 4",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AC 4",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EN341",
+            "id": "ppp-c01",
+            "nombre": "Internado Clínico",
+            "creditos": 13,
+            "grupoId": "ppp",
+            "abreviatura": "IC",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EN339",
+            "id": "ppp-c02",
+            "nombre": "Internado Rural",
+            "creditos": 9,
+            "grupoId": "ppp",
+            "abreviatura": "IR",
+            "ciclo": 10
+        }
+    ]
+}

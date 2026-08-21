@@ -1,0 +1,543 @@
+{
+    "facultad": "Ciencias de la Comunicación",
+    "id": "comunicacion_unsaac_2025",
+    "nombre": "Ciencias de la Comunicación",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 6,
+            "minCreditos": 21,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#3498DB",
+            "minCursos": 15,
+            "minCreditos": 59,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 20,
+            "minCreditos": 82,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E74C3C",
+            "minCursos": 3,
+            "minCreditos": 7,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre-Profesionales",
+            "color": "#E91E63",
+            "minCursos": 3,
+            "minCreditos": 18,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "DE901",
+            "id": "eg-c01",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED901",
+            "id": "eg-c02",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP901",
+            "id": "eg-c03",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME901",
+            "id": "eg-c04",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC901",
+            "id": "eg-c05",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RED T",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS901",
+            "id": "eg-c06",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SOC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP904",
+            "id": "eg-c07",
+            "nombre": "Introducción a la Epistemología",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EPIST",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP902",
+            "id": "eg-c08",
+            "nombre": "Liderazgo y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP903",
+            "id": "eg-c09",
+            "nombre": "Psicología General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "PS G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF902",
+            "id": "eg-c10",
+            "nombre": "Tecnologías de la Información y la Comunicación",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CC101",
+            "id": "ee-c01",
+            "nombre": "Lenguaje de los Medios",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "L M",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CC102",
+            "id": "ee-c02",
+            "nombre": "Relaciones Humanas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "RH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CC103",
+            "id": "ee-c03",
+            "nombre": "Teorías de la Comunicación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "T COM",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CC104",
+            "id": "ee-c04",
+            "nombre": "Comunicación, Identidad e Interculturalidad",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CII",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CC110",
+            "id": "ee-c05",
+            "nombre": "Epistemología de las Relaciones Públicas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EPI RP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CC105",
+            "id": "ee-c06",
+            "nombre": "Historia de los Medios",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "H MED",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CC201",
+            "id": "es-c01",
+            "nombre": "Comunicación Democracia y Desarrollo",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CDD",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CC113",
+            "id": "ee-c07",
+            "nombre": "Sistemas y Modelos de Comunicación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "SMC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC104",
+            "id": "ee-c08",
+            "nombre": "Teoría y Práctica de los Géneros Periodísticos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TPGP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC214",
+            "id": "ee-c09",
+            "nombre": "Relaciones Públicas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "RP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC106",
+            "id": "es-c02",
+            "nombre": "Gestión y Gerencia de las Organizaciones",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GGO",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC010",
+            "id": "aex-c01",
+            "nombre": "Electivo 1",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "EL 1",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CC113",
+            "id": "ee-c10",
+            "nombre": "Ética y Responsabilidad Social",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ET RS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC112",
+            "id": "ee-c11",
+            "nombre": "Fundamentos de Marketing",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "F MKT",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC215",
+            "id": "es-c03",
+            "nombre": "Géneros y Formatos Periodísticos en la Organización",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GFPO",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC202",
+            "id": "es-c04",
+            "nombre": "Comunicación para el Desarrollo",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CD",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC012",
+            "id": "aex-c02",
+            "nombre": "Electivo 2",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "EL 2",
+            "ciclo": 5
+        },
+        {
+            "codigo": "CC111",
+            "id": "ee-c12",
+            "nombre": "Comunicación Política y Gestión de Gobierno",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CPGG",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC217",
+            "id": "es-c05",
+            "nombre": "Estrategias de Comunicación para el Desarrollo",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ECD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC216",
+            "id": "es-c06",
+            "nombre": "Géneros, Formatos y Programas en Radio",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GFPR",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC218",
+            "id": "es-c07",
+            "nombre": "Proyectos de Comunicación",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c04"],
+            "abreviatura": "P COM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC118",
+            "id": "es-c08",
+            "nombre": "Taller de Gerencia Laboral",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "T GL",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC108",
+            "id": "es-c09",
+            "nombre": "Análisis de Públicos y Demandas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "APD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "CC208",
+            "id": "ee-c13",
+            "nombre": "Comunicación Política y Gestión de Gobierno II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c12"],
+            "abreviatura": "CPGG II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC211",
+            "id": "es-c10",
+            "nombre": "Estrategias de Comunicación para el Desarrollo II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c05"],
+            "abreviatura": "ECD II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC216",
+            "id": "es-c11",
+            "nombre": "Géneros, Formatos y Programas en Televisión",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GFPT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC205",
+            "id": "es-c12",
+            "nombre": "Teoría y Práctica de la Publicidad",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TPP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC219",
+            "id": "es-c13",
+            "nombre": "Taller de Marketing",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "T MKT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC108",
+            "id": "es-c14",
+            "nombre": "Periodismo de Investigación",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "P INV",
+            "ciclo": 7
+        },
+        {
+            "codigo": "CC210",
+            "id": "ee-c14",
+            "nombre": "Metodología de la Investigación Científica en Comunicación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MICC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC211",
+            "id": "es-c15",
+            "nombre": "Producción de Materiales Educativo Comunicacionales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PMEC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC114",
+            "id": "es-c16",
+            "nombre": "Taller de Evaluación de Proyectos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "T EP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC116",
+            "id": "es-c17",
+            "nombre": "Producción de Materiales de Comunicación",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PMC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC212",
+            "id": "es-c18",
+            "nombre": "Taller de Fotografía Periodística",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "T FP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC109",
+            "id": "es-c19",
+            "nombre": "Taller de Relaciones Públicas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "T RP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC221",
+            "id": "ee-c15",
+            "nombre": "Enfoque Cuantitativo y Cualitativo de Investigación en Comunicación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c14"],
+            "abreviatura": "ECIC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CC301",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre-Profesionales de Relaciones Públicas, Comunicación para el Desarrollo",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "abreviatura": "PPP RP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CC302",
+            "id": "ppp-c02",
+            "nombre": "Prácticas Pre-Profesionales de Marketing y Comunicación para el Desarrollo",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "abreviatura": "PPP MKT",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CC222",
+            "id": "ee-c16",
+            "nombre": "Seminario de Investigación en Comunicación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c15"],
+            "abreviatura": "SEM IC",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC300",
+            "id": "ppp-c03",
+            "nombre": "Prácticas Pre-Profesionales de Producción en Medios",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "abreviatura": "PPP PM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC213",
+            "id": "ee-c17",
+            "nombre": "Expresión y Discurso Audiovisual",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EDA",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC115",
+            "id": "ee-c18",
+            "nombre": "Comunicación y Manejo de Conflictos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CMC",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC209",
+            "id": "es-c20",
+            "nombre": "Taller de Locución y Conducción para Medios Radiales y Audiovisuales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "T LCM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "CC011",
+            "id": "aex-c03",
+            "nombre": "Electivo 3",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "EL 3",
+            "ciclo": 10
+        }
+    ]
+}

@@ -1,0 +1,412 @@
+{
+    "facultad": "Administración y Turismo",
+    "id": "turismo_unsaac",
+    "nombre": "Turismo",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F8B7B7",
+            "minCursos": 5,
+            "minCreditos": 17,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "oees",
+            "nombre": "Obligatorios de Estudios Específicos",
+            "color": "#B0CEE5",
+            "minCursos": 16,
+            "minCreditos": 51,
+            "abreviatura": "OEES"
+        },
+        {
+            "id": "oees-esp",
+            "nombre": "Obligatorios de Especialidad",
+            "color": "#A8E0E0",
+            "minCursos": 2,
+            "minCreditos": 8,
+            "abreviatura": "OEEP"
+        },
+        {
+            "id": "eeep",
+            "nombre": "Electivos de Especialidad",
+            "color": "#B5E5B5",
+            "minCursos": 13,
+            "minCreditos": 49,
+            "abreviatura": "EEEP"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#F5DC8A",
+            "minCursos": 1,
+            "minCreditos": 2,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "oppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#D896E5",
+            "minCursos": 1,
+            "minCreditos": 16,
+            "abreviatura": "OPPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "LCG01ATU",
+            "id": "eg-c01",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "TUG01ATU",
+            "id": "oees-c01",
+            "nombre": "Introducción al Turismo",
+            "creditos": 4,
+            "grupoId": "oees",
+            "abreviatura": "INT TUR",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG05ATU",
+            "id": "eg-c02",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG01ATU",
+            "id": "eg-c03",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO AMB",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG03ATU",
+            "id": "oees-c02",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "oees",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01ATU",
+            "id": "eg-c04",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FPG02ATU",
+            "id": "eg-c05",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 2
+        },
+        {
+            "codigo": "TU101ATU",
+            "id": "oees-c03",
+            "nombre": "Realidad Turística del Perú",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "RT PER",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME902ATU",
+            "id": "oees-c04",
+            "nombre": "Matemática Financiera",
+            "creditos": 3,
+            "grupoId": "oees",
+            "prerequisitos": ["eg-c02"],
+            "abreviatura": "MAT FIN",
+            "ciclo": 3
+        },
+        {
+            "codigo": "TU401ATU",
+            "id": "oees-c05",
+            "nombre": "Biogeografía Turística",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "BIOG T",
+            "ciclo": 3
+        },
+        {
+            "codigo": "TU402ATU",
+            "id": "oees-c06",
+            "nombre": "Turismo y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "TUR MA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "TU403ATU",
+            "id": "oees-c07",
+            "nombre": "Primeros Auxilios en Servicios Turísticos",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "PAST",
+            "ciclo": 3
+        },
+        {
+            "codigo": "TU406ATU",
+            "id": "oees-c08",
+            "nombre": "Costos y Presupuestos en Servicios Turísticos",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "CPSST",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU407ATU",
+            "id": "eeep-c01",
+            "nombre": "Turismo Alternativo",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "abreviatura": "TUR ALT",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU408ATU",
+            "id": "oees-c09",
+            "nombre": "Calidad en Servicios Turísticos",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "CST",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU410ATU",
+            "id": "oees-c10",
+            "nombre": "Potencial Turístico",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "POT T",
+            "ciclo": 4
+        },
+        {
+            "codigo": "TU412ATU",
+            "id": "oees-c11",
+            "nombre": "Cultura de Servicio y Atención al Cliente",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "CSAC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU413ATU",
+            "id": "eeep-c02",
+            "nombre": "Turismo de Aventura",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "prerequisitos": ["eeep-c01"],
+            "abreviatura": "TUR AV",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU414ATU",
+            "id": "oees-c12",
+            "nombre": "Marketing Turístico",
+            "creditos": 4,
+            "grupoId": "oees",
+            "abreviatura": "MKT T",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU415ATU",
+            "id": "oees-c13",
+            "nombre": "Investigación Turística I",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "INV T I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "TU418ATU",
+            "id": "oees-c14",
+            "nombre": "Deontología Turística",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "DEON T",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU419ATU",
+            "id": "oees-esp-c01",
+            "nombre": "Gestión de Museos y Centro de Interpretación",
+            "creditos": 4,
+            "grupoId": "oees-esp",
+            "abreviatura": "GEMUS",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU420ATU",
+            "id": "eeep-c03",
+            "nombre": "Ecoturismo",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "abreviatura": "ECOTUR",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU416ATU",
+            "id": "oees-c15",
+            "nombre": "Investigación Turística II",
+            "creditos": 3,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c13"],
+            "abreviatura": "INV T II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "TU424ATU",
+            "id": "eeep-c04",
+            "nombre": "Atractivos Turísticos del Cusco",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "abreviatura": "ATC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU425ATU",
+            "id": "eeep-c05",
+            "nombre": "Gestión del Turismo Comunitario",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "abreviatura": "GTC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU426ATU",
+            "id": "eeep-c06",
+            "nombre": "Turismo Sostenible",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "prerequisitos": ["eeep-c03"],
+            "abreviatura": "TUR SOS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU427ATU",
+            "id": "oees-esp-c02",
+            "nombre": "Estadística Aplicada a la Investigación Turística",
+            "creditos": 4,
+            "grupoId": "oees-esp",
+            "prerequisitos": ["oees-c15"],
+            "abreviatura": "EST AIT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "TU430ATU",
+            "id": "eeep-c07",
+            "nombre": "Circuitos Turísticos",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "prerequisitos": ["eeep-c04"],
+            "abreviatura": "CIRC T",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU431ATU",
+            "id": "eeep-c08",
+            "nombre": "Gestión Pública y Base Legal del Turismo",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "abreviatura": "GPBLT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU432ATU",
+            "id": "oees-c16",
+            "nombre": "Planificación Turística",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c02"],
+            "abreviatura": "PLAN T",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AC801ATU",
+            "id": "aex-c01",
+            "nombre": "Actividades Culturales",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "ACT C",
+            "ciclo": 8
+        },
+        {
+            "codigo": "TU436ATU",
+            "id": "eeep-c09",
+            "nombre": "Gestión de Agencias de Viajes y Turismo",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "abreviatura": "GAVT",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU437ATU",
+            "id": "eeep-c10",
+            "nombre": "Gestión de Destinos Turísticos",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "abreviatura": "GDT",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU438ATU",
+            "id": "eeep-c11",
+            "nombre": "Proyectos Turísticos",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "prerequisitos": ["oees-c16"],
+            "abreviatura": "PROY T",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU439ATU",
+            "id": "eeep-c12",
+            "nombre": "Trabajo de Investigación I",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "prerequisitos": ["oees-esp-c02"],
+            "abreviatura": "TRAB INV I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "TU442ATU",
+            "id": "oppp-c01",
+            "nombre": "Prácticas Pre Profesionales",
+            "creditos": 16,
+            "grupoId": "oppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "TU440ATU",
+            "id": "eeep-c13",
+            "nombre": "Trabajo de Investigación II",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "prerequisitos": ["eeep-c12"],
+            "abreviatura": "TRAB INV II",
+            "ciclo": 10
+        }
+    ]
+}

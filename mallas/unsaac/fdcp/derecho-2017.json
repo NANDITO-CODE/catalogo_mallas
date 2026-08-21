@@ -1,0 +1,614 @@
+{
+    "facultad": "Derecho y Ciencias Políticas",
+    "id": "derecho_unsaac_2017",
+    "nombre": "Derecho",
+    "universidad": "UNSAAC",
+    "ciclos": 12,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "fcg",
+            "nombre": "Área de Formación de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 12,
+            "minCreditos": 37,
+            "abreviatura": "FCG"
+        },
+        {
+            "id": "fpb",
+            "nombre": "Área de Formación Profesional Básica",
+            "color": "#F5CBA7",
+            "minCursos": 7,
+            "minCreditos": 27,
+            "abreviatura": "FPB"
+        },
+        {
+            "id": "fpe",
+            "nombre": "Área de Formación Especializada",
+            "color": "#3498DB",
+            "minCursos": 32,
+            "minCreditos": 130,
+            "abreviatura": "FPE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Área de Prácticas Pre Profesionales",
+            "color": "#27AE60",
+            "minCursos": 4,
+            "minCreditos": 12,
+            "abreviatura": "PPP"
+        },
+        {
+            "id": "oa",
+            "nombre": "Otras Actividades",
+            "color": "#BDC3C7",
+            "minCursos": 1,
+            "minCreditos": 3,
+            "abreviatura": "OA"
+        },
+        {
+            "id": "eee",
+            "nombre": "Electivos de Especialidad",
+            "color": "#82E0AA",
+            "minCursos": 5,
+            "minCreditos": 10,
+            "abreviatura": "EEE"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "CB157",
+            "id": "fcg-c01",
+            "nombre": "Biología General",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "BIO G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS151",
+            "id": "fcg-c02",
+            "nombre": "Sociología",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "SOC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP151",
+            "id": "fcg-c03",
+            "nombre": "Introducción a la Filosofía",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "INT FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME151",
+            "id": "fcg-c04",
+            "nombre": "Matemáticas",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "MAT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC152",
+            "id": "fcg-c05",
+            "nombre": "Elocución Castellana",
+            "creditos": 4,
+            "grupoId": "fcg",
+            "abreviatura": "EC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP155",
+            "id": "fcg-c06",
+            "nombre": "Lógica",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "LOG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS458",
+            "id": "fcg-c07",
+            "nombre": "Métodos de Investigación",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "MI",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IF173",
+            "id": "fcg-c08",
+            "nombre": "Informática",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "INF",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MH153",
+            "id": "fcg-c09",
+            "nombre": "Anatomía y Fisiología H",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "AFH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP252",
+            "id": "fcg-c10",
+            "nombre": "Psicología General",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "PS G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "HI377",
+            "id": "fcg-c11",
+            "nombre": "Historia Crítica del Perú Republicano",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "HCP",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME651",
+            "id": "fcg-c12",
+            "nombre": "Estadística",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "EST",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CO350",
+            "id": "fcg-c13",
+            "nombre": "Fundamentos de Contabilidad",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "FC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "DE451A",
+            "id": "fpb-c01",
+            "nombre": "Teoría General del Estado",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "TGE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "DE675",
+            "id": "fpb-c02",
+            "nombre": "Historia del Derecho Peruano",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "HDP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "DE150",
+            "id": "fpb-c03",
+            "nombre": "Introducción al Derecho",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "INT DER",
+            "ciclo": 3
+        },
+        {
+            "codigo": "DE651",
+            "id": "fpb-c04",
+            "nombre": "Derecho Romano",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "DR",
+            "ciclo": 3
+        },
+        {
+            "codigo": "DE152",
+            "id": "fpe-c01",
+            "nombre": "Derecho Civil I (Teor. Gral. del Der. Civ. y Pers.)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DC I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "DE251",
+            "id": "fpe-c02",
+            "nombre": "Derecho Penal I (Parte Gral.)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DP I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "DE452",
+            "id": "fpe-c03",
+            "nombre": "Derecho Constitucional del Perú I",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DCP I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EEE01",
+            "id": "eee-c01",
+            "nombre": "Electivo de Especialidad I",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "DE153",
+            "id": "fpe-c04",
+            "nombre": "Derecho Civil II (Acto Jurídico)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c01"],
+            "abreviatura": "DC II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "DE252",
+            "id": "fpe-c05",
+            "nombre": "Derecho Penal II (Parte Especial)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c02"],
+            "abreviatura": "DP II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "DE351",
+            "id": "fpe-c06",
+            "nombre": "Derecho Procesal Penal I (La Investigación)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DPP I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MH454",
+            "id": "fpb-c05",
+            "nombre": "Medicina Legal",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "ML",
+            "ciclo": 5
+        },
+        {
+            "codigo": "DE154",
+            "id": "fpe-c07",
+            "nombre": "Derecho Civil III (Reales)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c04"],
+            "abreviatura": "DC III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "DE551",
+            "id": "fpe-c08",
+            "nombre": "Derecho Comercial I (Parte Gral. y Sociedades)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DC I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "DE453",
+            "id": "fpe-c09",
+            "nombre": "Derecho Procesal Constitucional",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DPC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EEE02",
+            "id": "eee-c02",
+            "nombre": "Electivo de Especialidad II",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "DE155",
+            "id": "fpe-c10",
+            "nombre": "Derecho Civil IV (Obligaciones)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c07"],
+            "abreviatura": "DC IV",
+            "ciclo": 7
+        },
+        {
+            "codigo": "DE253",
+            "id": "fpe-c11",
+            "nombre": "Derecho Procesal Penal II",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c06"],
+            "abreviatura": "DPP II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "DE352",
+            "id": "fpe-c12",
+            "nombre": "Derecho Procesal Administrativo",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DPA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EEE03",
+            "id": "eee-c03",
+            "nombre": "Electivo de Especialidad III",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE III",
+            "ciclo": 7
+        },
+        {
+            "codigo": "DE156",
+            "id": "fpe-c13",
+            "nombre": "Derecho Civil V (Contratos I)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c10"],
+            "abreviatura": "DC V",
+            "ciclo": 8
+        },
+        {
+            "codigo": "DE353",
+            "id": "fpe-c14",
+            "nombre": "Derecho Procesal Penal II",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c11"],
+            "abreviatura": "DPP II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "DE463",
+            "id": "fpb-c06",
+            "nombre": "DD. HH y Defensoría del Pueblo",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "DDHH",
+            "ciclo": 8
+        },
+        {
+            "codigo": "DE562",
+            "id": "fpe-c15",
+            "nombre": "DD. HH y Defensa al Consumidor",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "DDHH DC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "DE157",
+            "id": "fpe-c16",
+            "nombre": "Derecho Civil VI (Contratos II)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c13"],
+            "abreviatura": "DC VI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "DE671",
+            "id": "fpe-c17",
+            "nombre": "Derecho del Medio Ambiente",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DMA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "DE751",
+            "id": "fpe-c18",
+            "nombre": "Derecho Laboral I",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DL I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "DE952",
+            "id": "fpb-c07",
+            "nombre": "Deontología Jurídica",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "DEON",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE04",
+            "id": "eee-c04",
+            "nombre": "Electivo de Especialidad IV",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE IV",
+            "ciclo": 9
+        },
+        {
+            "codigo": "DE158",
+            "id": "fpe-c19",
+            "nombre": "Derecho Civil VII (Familia)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c16"],
+            "abreviatura": "DC VII",
+            "ciclo": 10
+        },
+        {
+            "codigo": "DE357",
+            "id": "fpe-c20",
+            "nombre": "Derecho Procesal del Trabajo",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DPT",
+            "ciclo": 10
+        },
+        {
+            "codigo": "DE552",
+            "id": "fpe-c21",
+            "nombre": "Derecho Comercial II (Seguro Social)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c08"],
+            "abreviatura": "DC II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "DE354",
+            "id": "fpe-c22",
+            "nombre": "Derecho Procesal Civil II",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DPC II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "DE151",
+            "id": "fpb-c08",
+            "nombre": "Introducción a la Filosofía del Derecho",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "IFD",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE05",
+            "id": "eee-c05",
+            "nombre": "Electivo de Especialidad V",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE V",
+            "ciclo": 10
+        },
+        {
+            "codigo": "DE159",
+            "id": "fpe-c23",
+            "nombre": "Derecho Civil VIII (Sucesiones)",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c19"],
+            "abreviatura": "DC VIII",
+            "ciclo": 11
+        },
+        {
+            "codigo": "DE559",
+            "id": "fpe-c24",
+            "nombre": "Derecho Internacional Público",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DIP",
+            "ciclo": 11
+        },
+        {
+            "codigo": "DE355",
+            "id": "fpe-c25",
+            "nombre": "Derecho Procesal Civil III",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c22"],
+            "abreviatura": "DPC III",
+            "ciclo": 11
+        },
+        {
+            "codigo": "DE560",
+            "id": "fpe-c26",
+            "nombre": "Derecho Tributario I",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "DT I",
+            "ciclo": 11
+        },
+        {
+            "codigo": "DE860",
+            "id": "ppp-c01",
+            "nombre": "Práctica de Derecho Civil",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PP DC",
+            "ciclo": 12
+        },
+        {
+            "codigo": "DE855",
+            "id": "ppp-c02",
+            "nombre": "Práctica de Derecho Penal y Procesal Penal",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PP DP",
+            "ciclo": 12
+        },
+        {
+            "codigo": "DE862",
+            "id": "ppp-c03",
+            "nombre": "Práctica de Derecho Laboral y Proc. Tributario I",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PP DL",
+            "ciclo": 12
+        },
+        {
+            "codigo": "LC196",
+            "id": "oa-c01",
+            "nombre": "Redacción y Oratoria Forense",
+            "creditos": 3,
+            "grupoId": "oa",
+            "abreviatura": "ROF",
+            "ciclo": 12
+        },
+        {
+            "codigo": "DE561",
+            "id": "fpe-c27",
+            "nombre": "Derecho Tributario II",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c26"],
+            "abreviatura": "DT II",
+            "ciclo": 12
+        },
+        {
+            "codigo": "DE858",
+            "id": "fpe-c28",
+            "nombre": "Seminario de Investigación",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fcg-c07"],
+            "abreviatura": "SEM INV",
+            "ciclo": 12
+        },
+        {
+            "codigo": "DE859",
+            "id": "fpe-c29",
+            "nombre": "Seminario de la Realidad Político Nacional",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "SEM RPN",
+            "ciclo": 12
+        },
+        {
+            "codigo": "DE861",
+            "id": "ppp-c04",
+            "nombre": "Práctica de Derecho Procesal Civil y Laboral",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PP DPCL",
+            "ciclo": 12
+        }
+    ]
+}

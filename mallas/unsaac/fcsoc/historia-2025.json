@@ -1,0 +1,721 @@
+{
+    "facultad": "Ciencias Sociales",
+    "id": "historia_unsaac_2025",
+    "nombre": "Historia",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 12,
+            "minCreditos": 42,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#1A237E",
+            "minCursos": 19,
+            "minCreditos": 71,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 17,
+            "minCreditos": 64,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#5DADE2",
+            "minCursos": 15,
+            "minCreditos": 45,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E74C3C",
+            "minCursos": 2,
+            "minCreditos": 8,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MEG05AHI",
+            "id": "eg-c01",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AHI",
+            "id": "eg-c02",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ASG02AHI",
+            "id": "eg-c03",
+            "nombre": "Realidad Nacional y Globalización",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "RNG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FPG02AHI",
+            "id": "eg-c04",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FPG03AHI",
+            "id": "eg-c05",
+            "nombre": "Desarrollo Personal y Social",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "DPS",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EDG01AHI",
+            "id": "eg-c06",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DEG01AHI",
+            "id": "eg-c07",
+            "nombre": "Constitución Política y DD.HH",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG02AHI",
+            "id": "eg-c08",
+            "nombre": "Introducción a la Historia",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "INT HIST",
+            "ciclo": 2
+        },
+        {
+            "codigo": "HIG03AHI",
+            "id": "eg-c09",
+            "nombre": "Historia y Género",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "H G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CBG02AHI",
+            "id": "eg-c10",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03AHI",
+            "id": "eg-c11",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01AHI",
+            "id": "eg-c12",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01AHI",
+            "id": "eg-c13",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "HI301AHI",
+            "id": "ee-c01",
+            "nombre": "Teoría Social",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "T SOC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "GE302AHI",
+            "id": "ee-c02",
+            "nombre": "Geografía Histórica del Perú y SIG aplicados a la Gestión de Datos Históricos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GEO HIST",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI303AHI",
+            "id": "ee-c03",
+            "nombre": "Historia del Perú: Pre Inca e Inca",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HP PI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI304AHI",
+            "id": "ee-c04",
+            "nombre": "Historia del Cusco: Prehispánico",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "HC PRE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI305AHI",
+            "id": "ee-c05",
+            "nombre": "Historia Universal: Pre Historia - La Antigüedad",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HU ANT",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI306AHI",
+            "id": "ee-c06",
+            "nombre": "Historia de América: Prehispánica y Colonial",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "HA PC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI401AHI",
+            "id": "ee-c07",
+            "nombre": "Teoría de la Historia",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "T HIST",
+            "ciclo": 4
+        },
+        {
+            "codigo": "HI402AHI",
+            "id": "ee-c08",
+            "nombre": "Bibliotecología",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "BIBL",
+            "ciclo": 4
+        },
+        {
+            "codigo": "HI403AHI",
+            "id": "ee-c09",
+            "nombre": "Historia del Perú: Invasión y Colonia",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c03"],
+            "abreviatura": "HP IC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "HI404AHI",
+            "id": "ee-c10",
+            "nombre": "Historia del Cusco: Colonia y República",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "HC CR",
+            "ciclo": 4
+        },
+        {
+            "codigo": "HI405AHI",
+            "id": "ee-c11",
+            "nombre": "Historia Universal: Medieval y Moderna",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05"],
+            "abreviatura": "HU MM",
+            "ciclo": 4
+        },
+        {
+            "codigo": "HI406AHI",
+            "id": "ee-c12",
+            "nombre": "Historia de América: República",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c06"],
+            "abreviatura": "HA R",
+            "ciclo": 4
+        },
+        {
+            "codigo": "HI501AHI",
+            "id": "ee-c13",
+            "nombre": "Historias: Históricas: Prehispánica y Colonial",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "FHP PC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI502AHI",
+            "id": "ee-c14",
+            "nombre": "Archivología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ARCH",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI502AHI",
+            "id": "ee-c15",
+            "nombre": "Historia del Perú: Emancipación e Independencia",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HP EI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI502AHI",
+            "id": "ee-c16",
+            "nombre": "Historia del Perú: Siglos XIX, XX y XXI",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HP SXX",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI505AHI",
+            "id": "ee-c17",
+            "nombre": "Historia del Cusco: Contemporánea",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c10"],
+            "abreviatura": "HC CONT",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI506AHI",
+            "id": "ee-c18",
+            "nombre": "Historiografía Universal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "HIST U",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI601AHI",
+            "id": "ee-c19",
+            "nombre": "Fuentes Históricas Republicanas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FHR",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI602AHI",
+            "id": "es-c01",
+            "nombre": "Preservación, Conservación de Documentos y Puesta en Valor",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PCDPV",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI504AHI",
+            "id": "es-c02",
+            "nombre": "Historia de la Iglesia y las Religiones en el Perú",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "HIRP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "LC604AHI",
+            "id": "es-c03",
+            "nombre": "Historia de la Quechua y Lingüística Andina",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "HQLA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI603AHI",
+            "id": "ee-c20",
+            "nombre": "Historia de la Ciencia y la Tecnología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HCT",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI701AHI",
+            "id": "ee-c21",
+            "nombre": "Metodología de la Investigación Histórica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "MIH I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI702AHI",
+            "id": "es-c04",
+            "nombre": "Paleografía I: Siglos XVIII y XIX",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PAL I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI603AHI",
+            "id": "es-c05",
+            "nombre": "Historia de la Ciencia y la Tecnología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "HCT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI703AHI",
+            "id": "es-c06",
+            "nombre": "Historia del Arte Peruano y Americano",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "HAPA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI605AHI",
+            "id": "es-c07",
+            "nombre": "Etnohistoria Andino Amazónica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EHAA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI705AHI",
+            "id": "es-c08",
+            "nombre": "Taller de Redacción Histórica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TRH",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI801AHI",
+            "id": "ee-c22",
+            "nombre": "Metodología de la Investigación Histórica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c21"],
+            "abreviatura": "MIH II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI802AHI",
+            "id": "es-c09",
+            "nombre": "Paleografía II: Siglos XVI y XVII",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c04"],
+            "abreviatura": "PAL II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI804AHI",
+            "id": "es-c10",
+            "nombre": "Historia Social",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "HS",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI805AHI",
+            "id": "es-c11",
+            "nombre": "Historia Económica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "HE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI606AHI",
+            "id": "aex-c01",
+            "nombre": "Historiografía Americana y Peruana",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "HAP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI901AHI",
+            "id": "es-c12",
+            "nombre": "Trabajo de Investigación I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c22"],
+            "abreviatura": "TI I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI902AHI",
+            "id": "es-c13",
+            "nombre": "Museología y Gestión de Proyectos Culturales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MGPC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI903AHI",
+            "id": "es-c14",
+            "nombre": "Historia del Arte Cusqueño",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "HAC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI904AHI",
+            "id": "aex-c02",
+            "nombre": "Actividades Artísticas, Culturales y Deportivas",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "AACD",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI805AHI",
+            "id": "es-c15",
+            "nombre": "Demografía Histórica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DH",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AEX01",
+            "id": "aex-c03",
+            "nombre": "Electivo 01",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "EL 01",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI1001AHI",
+            "id": "es-c16",
+            "nombre": "Trabajo de Investigación II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c12"],
+            "abreviatura": "TI II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI1002AHI",
+            "id": "es-c17",
+            "nombre": "Gestión de Proyectos Sociales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GPS",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI1003AHI",
+            "id": "es-c18",
+            "nombre": "Didáctica de la Enseñanza Superior de la Historia",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DESH",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI1004AHI",
+            "id": "es-c19",
+            "nombre": "Historia del Pensamiento Político Peruano y Latinoamericano",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "HPPPL",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AEX02",
+            "id": "aex-c04",
+            "nombre": "Electivo 02",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "EL 02",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AEX03",
+            "id": "aex-c05",
+            "nombre": "Electivo 03",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "EL 03",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI901AHI",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre-Profesionales I",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "abreviatura": "PPP I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI1005AHI",
+            "id": "ppp-c02",
+            "nombre": "Prácticas Pre-Profesionales II",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PPP II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI706AHI",
+            "id": "aex-c06",
+            "nombre": "Archivología II",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "ARCH II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP707AHI",
+            "id": "aex-c07",
+            "nombre": "Filosofía de la Historia",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "FH",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI708AHI",
+            "id": "aex-c08",
+            "nombre": "Genealogía y Heráldica",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "G H",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AQ709AHI",
+            "id": "aex-c09",
+            "nombre": "Arqueología Peruana y Cusqueña",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "APC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI806AHI",
+            "id": "aex-c10",
+            "nombre": "Historia del Arte General",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "HA G",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI807AHI",
+            "id": "aex-c11",
+            "nombre": "Historia Oral",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "HO",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI908AHI",
+            "id": "aex-c12",
+            "nombre": "Historia de la Colonialidad y Decolonialidad",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "HCD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI909AHI",
+            "id": "aex-c13",
+            "nombre": "Humanidades Digitales",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "HD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS808AHI",
+            "id": "aex-c14",
+            "nombre": "Antropología Histórica",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "AH",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI809AHI",
+            "id": "aex-c15",
+            "nombre": "Historia Cultural",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "HC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI906AHI",
+            "id": "aex-c16",
+            "nombre": "Historia Política",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "HP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI907AHI",
+            "id": "aex-c17",
+            "nombre": "Historia Económica del Sur Peruano",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "HESP",
+            "ciclo": 6
+        }
+    ]
+}

@@ -1,0 +1,656 @@
+{
+    "facultad": "Ingeniería Eléctrica, Electrónica, Informática y Mecánica",
+    "id": "ing_informatica_unsaac_2025",
+    "nombre": "Ingeniería Informática y de Sistemas",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 6,
+            "minCreditos": 22,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "cc",
+            "nombre": "Ciencias de la Computación",
+            "color": "#85C1E9",
+            "minCursos": 12,
+            "minCreditos": 42,
+            "abreviatura": "CC"
+        },
+        {
+            "id": "ge",
+            "nombre": "Gestión",
+            "color": "#F5B7B1",
+            "minCursos": 1,
+            "minCreditos": 4,
+            "abreviatura": "GE"
+        },
+        {
+            "id": "in",
+            "nombre": "Investigación",
+            "color": "#F7DC6F",
+            "minCursos": 4,
+            "minCreditos": 14,
+            "abreviatura": "IN"
+        },
+        {
+            "id": "is",
+            "nombre": "Ingeniería de Software",
+            "color": "#5DADE2",
+            "minCursos": 5,
+            "minCreditos": 19,
+            "abreviatura": "IS"
+        },
+        {
+            "id": "ic",
+            "nombre": "Ingeniería Computacional",
+            "color": "#A9CCE3",
+            "minCursos": 7,
+            "minCreditos": 27,
+            "abreviatura": "IC"
+        },
+        {
+            "id": "el",
+            "nombre": "Electivos de Especialidad",
+            "color": "#7DCEA0",
+            "minCursos": 6,
+            "minCreditos": 24,
+            "abreviatura": "EL"
+        },
+        {
+            "id": "ac",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E59866",
+            "minCursos": 2,
+            "minCreditos": 6,
+            "abreviatura": "AC"
+        },
+        {
+            "id": "ia",
+            "nombre": "Inteligencia Artificial",
+            "color": "#BB8FCE",
+            "minCursos": 3,
+            "minCreditos": 11,
+            "abreviatura": "IA"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Práctica Pre-Profesional",
+            "color": "#85929E",
+            "minCursos": 1,
+            "minCreditos": 4,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "QUG01",
+            "id": "eg-c01",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CFG01",
+            "id": "eg-c02",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01",
+            "id": "eg-c03",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FIG01",
+            "id": "eg-c04",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG03",
+            "id": "eg-c05",
+            "nombre": "Álgebra y Geometría Analítica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "AGA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG02",
+            "id": "eg-c06",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CAL I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IF101",
+            "id": "cc-c01",
+            "nombre": "Fundamentos de Programación",
+            "creditos": 3,
+            "grupoId": "cc",
+            "abreviatura": "FP",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG04b",
+            "id": "cc-c02",
+            "nombre": "Matemáticas Discretas I",
+            "creditos": 4,
+            "grupoId": "cc",
+            "abreviatura": "MD I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01",
+            "id": "ia-c01",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "ia",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01",
+            "id": "eg-c07",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03b",
+            "id": "cc-c03",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "cc",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG04",
+            "id": "cc-c04",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "cc",
+            "prerequisitos": ["eg-c06"],
+            "abreviatura": "CAL II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF102",
+            "id": "cc-c05",
+            "nombre": "Algoritmos y Estructuras de Datos I",
+            "creditos": 4,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c01"],
+            "abreviatura": "AED I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IF103",
+            "id": "cc-c06",
+            "nombre": "Programación I",
+            "creditos": 2,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c01"],
+            "abreviatura": "PRG I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MEG06",
+            "id": "cc-c07",
+            "nombre": "Matemáticas Discretas II",
+            "creditos": 4,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c02"],
+            "abreviatura": "MD II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI02",
+            "id": "eg-c08",
+            "nombre": "Física Aplicada a la Informática",
+            "creditos": 4,
+            "grupoId": "eg",
+            "prerequisitos": ["eg-c04"],
+            "abreviatura": "FAI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MEG05",
+            "id": "cc-c08",
+            "nombre": "Álgebra Lineal",
+            "creditos": 4,
+            "grupoId": "cc",
+            "abreviatura": "AL",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MEG09",
+            "id": "cc-c09",
+            "nombre": "Cálculo III",
+            "creditos": 4,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c04"],
+            "abreviatura": "CAL III",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IF104",
+            "id": "cc-c10",
+            "nombre": "Algoritmos y Estructuras de Datos II",
+            "creditos": 4,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c05"],
+            "abreviatura": "AED II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IF105",
+            "id": "cc-c11",
+            "nombre": "Programación II",
+            "creditos": 2,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c06"],
+            "abreviatura": "PRG II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AD601",
+            "id": "ge-c01",
+            "nombre": "Organización y Dirección de Empresas",
+            "creditos": 4,
+            "grupoId": "ge",
+            "abreviatura": "ODE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EU01",
+            "id": "ic-c01",
+            "nombre": "Electrónica y Diseño Digital",
+            "creditos": 4,
+            "grupoId": "ic",
+            "abreviatura": "EDD",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IF107",
+            "id": "cc-c12",
+            "nombre": "Modelos Probabilísticos",
+            "creditos": 4,
+            "grupoId": "cc",
+            "abreviatura": "MP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MEG08",
+            "id": "cc-c13",
+            "nombre": "Ecuaciones Diferenciales",
+            "creditos": 4,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c09"],
+            "abreviatura": "ED",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IF108",
+            "id": "cc-c14",
+            "nombre": "Análisis y Diseño de Algoritmos",
+            "creditos": 4,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c10"],
+            "abreviatura": "ADA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IF109",
+            "id": "cc-c15",
+            "nombre": "Programación III",
+            "creditos": 2,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c11"],
+            "abreviatura": "PRG III",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IF110",
+            "id": "is-c01",
+            "nombre": "Análisis y Diseño de Sistemas de Información",
+            "creditos": 4,
+            "grupoId": "is",
+            "abreviatura": "ADSI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IF111",
+            "id": "ic-c02",
+            "nombre": "Organización y Arquitectura del Computador",
+            "creditos": 4,
+            "grupoId": "ic",
+            "abreviatura": "OAC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IF105b",
+            "id": "cc-c16",
+            "nombre": "Teoría de la Computación",
+            "creditos": 4,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c10"],
+            "abreviatura": "TC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IF112",
+            "id": "cc-c17",
+            "nombre": "Métodos Numéricos",
+            "creditos": 4,
+            "grupoId": "cc",
+            "prerequisitos": ["cc-c13"],
+            "abreviatura": "MN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EU01b",
+            "id": "ac-c01",
+            "nombre": "Actividades Extracurriculares (Deportes)",
+            "creditos": 2,
+            "grupoId": "ac",
+            "abreviatura": "AE-D",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IF114",
+            "id": "ia-c02",
+            "nombre": "Inteligencia Artificial",
+            "creditos": 4,
+            "grupoId": "ia",
+            "prerequisitos": ["cc-c14"],
+            "abreviatura": "IA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IF110b",
+            "id": "ic-c03",
+            "nombre": "Fundamentos y Diseño de Bases de Datos",
+            "creditos": 4,
+            "grupoId": "ic",
+            "abreviatura": "FDBD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IF116",
+            "id": "ic-c04",
+            "nombre": "Redes de Computadoras I",
+            "creditos": 4,
+            "grupoId": "ic",
+            "abreviatura": "RC I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EL601",
+            "id": "el-c01",
+            "nombre": "Electivo de Especialidad I",
+            "creditos": 4,
+            "grupoId": "el",
+            "abreviatura": "EL I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IF123",
+            "id": "ic-c05",
+            "nombre": "Modelado y Simulación",
+            "creditos": 4,
+            "grupoId": "ic",
+            "abreviatura": "MS",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IF122",
+            "id": "ia-c03",
+            "nombre": "Ciencias de Datos",
+            "creditos": 3,
+            "grupoId": "ia",
+            "prerequisitos": ["ic-c03"],
+            "abreviatura": "CD",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IF119",
+            "id": "ia-c04",
+            "nombre": "Aprendizaje Automático",
+            "creditos": 4,
+            "grupoId": "ia",
+            "prerequisitos": ["ia-c02"],
+            "abreviatura": "AA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IF115",
+            "id": "is-c02",
+            "nombre": "Metodología de Desarrollo de Software",
+            "creditos": 4,
+            "grupoId": "is",
+            "abreviatura": "MDS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IF124",
+            "id": "ic-c06",
+            "nombre": "Sistemas Operativos",
+            "creditos": 4,
+            "grupoId": "ic",
+            "prerequisitos": ["ic-c02"],
+            "abreviatura": "SO",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IF127",
+            "id": "ic-c07",
+            "nombre": "Redes de Computadoras II",
+            "creditos": 4,
+            "grupoId": "ic",
+            "prerequisitos": ["ic-c04"],
+            "abreviatura": "RC II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EL701",
+            "id": "el-c02",
+            "nombre": "Electivo de Especialidad II",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IF124b",
+            "id": "cc-c18",
+            "nombre": "Programación Paralela y Distribuida",
+            "creditos": 4,
+            "grupoId": "cc",
+            "abreviatura": "PPD",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IF125",
+            "id": "ia-c05",
+            "nombre": "Aprendizaje Profundo",
+            "creditos": 3,
+            "grupoId": "ia",
+            "prerequisitos": ["ia-c04"],
+            "abreviatura": "AP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IF120",
+            "id": "is-c03",
+            "nombre": "Ingeniería de Software I",
+            "creditos": 5,
+            "grupoId": "is",
+            "prerequisitos": ["is-c02"],
+            "abreviatura": "IS I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IF131",
+            "id": "ic-c08",
+            "nombre": "Redes de Computadoras III",
+            "creditos": 4,
+            "grupoId": "ic",
+            "prerequisitos": ["ic-c07"],
+            "abreviatura": "RC III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IF132",
+            "id": "ge-c02",
+            "nombre": "Formulación de Proyectos de Tecnologías de Información",
+            "creditos": 3,
+            "grupoId": "ge",
+            "abreviatura": "FPTI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EL801",
+            "id": "el-c03",
+            "nombre": "Electivo de Especialidad III",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IF129",
+            "id": "in-c01",
+            "nombre": "Seminario de Investigación",
+            "creditos": 3,
+            "grupoId": "in",
+            "abreviatura": "SI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EL901",
+            "id": "el-c04",
+            "nombre": "Electivo de Especialidad IV",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL IV",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IF126",
+            "id": "is-c04",
+            "nombre": "Ingeniería de Software II",
+            "creditos": 4,
+            "grupoId": "is",
+            "prerequisitos": ["is-c03"],
+            "abreviatura": "IS II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IF128",
+            "id": "ic-c09",
+            "nombre": "Sistemas de Internet de las Cosas",
+            "creditos": 4,
+            "grupoId": "ic",
+            "abreviatura": "IoT",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IF135",
+            "id": "in-c02",
+            "nombre": "Ciberseguridad",
+            "creditos": 4,
+            "grupoId": "in",
+            "abreviatura": "CS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IF128b",
+            "id": "ac-c02",
+            "nombre": "Actividades Extracurriculares (Debate)",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "AE-DB",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IF133",
+            "id": "in-c03",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 4,
+            "grupoId": "in",
+            "prerequisitos": ["in-c01"],
+            "abreviatura": "TI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IF166",
+            "id": "ppp-c01",
+            "nombre": "Práctica Pre-Profesional",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IF134",
+            "id": "is-c05",
+            "nombre": "Desarrollo de Proyectos de Ingeniería de Software",
+            "creditos": 4,
+            "grupoId": "is",
+            "prerequisitos": ["is-c04"],
+            "abreviatura": "DPIS",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IF125b",
+            "id": "ge-c03",
+            "nombre": "Administración de Tecnologías de Información",
+            "creditos": 4,
+            "grupoId": "ge",
+            "abreviatura": "ATI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL1001",
+            "id": "el-c05",
+            "nombre": "Electivo de Especialidad V",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL V",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL1002",
+            "id": "el-c06",
+            "nombre": "Electivo de Especialidad VI",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL VI",
+            "ciclo": 10
+        }
+    ]
+}

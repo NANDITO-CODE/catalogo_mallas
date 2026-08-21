@@ -1,0 +1,506 @@
+{
+    "facultad": "Ciencias Químicas, Físicas y Matemáticas",
+    "id": "matematica_unsaac_2017",
+    "nombre": "Matemática",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "ocg",
+            "nombre": "Obligatorias de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 8,
+            "minCreditos": 29,
+            "abreviatura": "OCG"
+        },
+        {
+            "id": "ecg",
+            "nombre": "Electivas de Cultura General",
+            "color": "#F5B7B7",
+            "minCursos": 3,
+            "minCreditos": 9,
+            "abreviatura": "ECG"
+        },
+        {
+            "id": "oe",
+            "nombre": "Obligatorias de Especialidad",
+            "color": "#3498DB",
+            "minCursos": 31,
+            "minCreditos": 123,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "eee",
+            "nombre": "Electivas de Especialidad",
+            "color": "#82E0AA",
+            "minCursos": 5,
+            "minCreditos": 21,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#27AE60",
+            "minCursos": 1,
+            "minCreditos": 4,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "ME164",
+            "id": "ocg-c01",
+            "nombre": "Matemática Básica I",
+            "creditos": 5,
+            "grupoId": "ocg",
+            "abreviatura": "MB I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC154",
+            "id": "ocg-c02",
+            "nombre": "Redacción y Composición Castellana",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "RED C",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QU152",
+            "id": "ocg-c03",
+            "nombre": "Química General",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "QUI G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME165",
+            "id": "ocg-c04",
+            "nombre": "Matemática Básica II",
+            "creditos": 5,
+            "grupoId": "ocg",
+            "abreviatura": "MB II",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED251",
+            "id": "ocg-c05",
+            "nombre": "Métodos y Técnicas de Aprendizaje Universitario",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "MTAU",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME055",
+            "id": "ocg-c06",
+            "nombre": "Ajedrez",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "AJ",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME351",
+            "id": "oe-c01",
+            "nombre": "Álgebra I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "ALG I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME251",
+            "id": "oe-c02",
+            "nombre": "Análisis Matemático I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "AM I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "DE151",
+            "id": "ocg-c07",
+            "nombre": "Constitución Política del Perú y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "CPDH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME652",
+            "id": "oe-c03",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF172",
+            "id": "ocg-c08",
+            "nombre": "Introducción a la Informática",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "INT INF",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ECG01",
+            "id": "ecg-c01",
+            "nombre": "Electivo de Cultura General I",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "ECG I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME352",
+            "id": "oe-c04",
+            "nombre": "Álgebra II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c01"],
+            "abreviatura": "ALG II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME252",
+            "id": "oe-c05",
+            "nombre": "Análisis Matemático II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c02"],
+            "abreviatura": "AM II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI261",
+            "id": "oe-c06",
+            "nombre": "Física I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "FIS I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IF463",
+            "id": "oe-c07",
+            "nombre": "Lenguaje de Programación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "LP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME551",
+            "id": "oe-c08",
+            "nombre": "Topología I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "TOP I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME353",
+            "id": "oe-c09",
+            "nombre": "Álgebra III",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "ALG III",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FI262",
+            "id": "oe-c10",
+            "nombre": "Física II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c06"],
+            "abreviatura": "FIS II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME253",
+            "id": "oe-c11",
+            "nombre": "Análisis Matemático III",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "AM III",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AS151",
+            "id": "oe-c12",
+            "nombre": "Sociología",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "SOC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ME452",
+            "id": "oe-c13",
+            "nombre": "Geometría Lineal",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c02", "oe-c05"],
+            "abreviatura": "GEO LIN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ME655",
+            "id": "oe-c14",
+            "nombre": "Cálculo de Probabilidades",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c11"],
+            "abreviatura": "CAL PROB",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FI263",
+            "id": "oe-c15",
+            "nombre": "Física III",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c10"],
+            "abreviatura": "FIS III",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ECG02",
+            "id": "ecg-c02",
+            "nombre": "Electivo de Cultura General II",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "ECG II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ME656",
+            "id": "oe-c16",
+            "nombre": "Estadística Matemática I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c14"],
+            "abreviatura": "EM I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME267",
+            "id": "oe-c17",
+            "nombre": "Ecuaciones Diferenciales Ordinarias",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c11"],
+            "abreviatura": "EDO",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME766",
+            "id": "oe-c18",
+            "nombre": "Investigación Operativa I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "IO I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME268",
+            "id": "oe-c19",
+            "nombre": "Teoría de la Medida",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c11"],
+            "abreviatura": "TM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED277",
+            "id": "ecg-c03",
+            "nombre": "Métodos de Investigación I",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "MI I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME356",
+            "id": "oe-c20",
+            "nombre": "Tópicos en Álgebra",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c09"],
+            "abreviatura": "T ALG",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME552",
+            "id": "oe-c21",
+            "nombre": "Topología II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c08"],
+            "abreviatura": "TOP II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME272",
+            "id": "oe-c22",
+            "nombre": "Investigación Operativa II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c18"],
+            "abreviatura": "IO II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME270",
+            "id": "oe-c23",
+            "nombre": "Análisis Real",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c19"],
+            "abreviatura": "AN R",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME453",
+            "id": "oe-c24",
+            "nombre": "Geometría Diferencial I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c13"],
+            "abreviatura": "GD I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ME357",
+            "id": "oe-c25",
+            "nombre": "Análisis Complejo",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c23"],
+            "abreviatura": "AN COM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ME269",
+            "id": "oe-c26",
+            "nombre": "Ecuaciones Diferenciales Parciales",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c17"],
+            "abreviatura": "EDP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EEE01",
+            "id": "eee-c01",
+            "nombre": "Electivo de Especialidad I",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ME454",
+            "id": "oe-c27",
+            "nombre": "Geometría Diferencial II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c24"],
+            "abreviatura": "GD II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ME271",
+            "id": "oe-c28",
+            "nombre": "Álgebra Multilineal",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c20"],
+            "abreviatura": "ALG ML",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE02",
+            "id": "eee-c02",
+            "nombre": "Electivo de Especialidad II",
+            "creditos": 5,
+            "grupoId": "eee",
+            "abreviatura": "EE II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ME054",
+            "id": "oe-c29",
+            "nombre": "Asesoría en Matemáticas para Estudiantes de Educación Secundaria",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "AMES",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE03",
+            "id": "eee-c03",
+            "nombre": "Electivo de Especialidad III",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE III",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ME059",
+            "id": "oe-c30",
+            "nombre": "Métodos de Investigación II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["ecg-c03"],
+            "abreviatura": "MI II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE04",
+            "id": "eee-c04",
+            "nombre": "Electivo de Especialidad IV",
+            "creditos": 5,
+            "grupoId": "eee",
+            "abreviatura": "EE IV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE05",
+            "id": "eee-c05",
+            "nombre": "Electivo de Especialidad V",
+            "creditos": 5,
+            "grupoId": "eee",
+            "abreviatura": "EE V",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ME060",
+            "id": "oe-c31",
+            "nombre": "Seminario",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "SEM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ME061",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre Profesionales",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        }
+    ]
+}

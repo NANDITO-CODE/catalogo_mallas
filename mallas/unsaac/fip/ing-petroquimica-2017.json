@@ -1,0 +1,583 @@
+{
+    "facultad": "Ingeniería de Procesos",
+    "id": "ing_petroquimica_unsaac_2017",
+    "nombre": "Ingeniería Petroquímica",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "ocg",
+            "nombre": "Obligatorios de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 12,
+            "minCreditos": 38,
+            "abreviatura": "OCG"
+        },
+        {
+            "id": "ecg",
+            "nombre": "Electivos de Cultura General",
+            "color": "#F5CBA7",
+            "minCursos": 4,
+            "minCreditos": 13,
+            "abreviatura": "ECG"
+        },
+        {
+            "id": "oe",
+            "nombre": "Obligatorios de Especialidad",
+            "color": "#2E86C1",
+            "minCursos": 25,
+            "minCreditos": 99,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "ee",
+            "nombre": "Electivos de Especialidad",
+            "color": "#E91E63",
+            "minCursos": 10,
+            "minCreditos": 40,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#239B56",
+            "minCursos": 1,
+            "minCreditos": 4,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "LC101",
+            "id": "ocg-c01",
+            "nombre": "Lengua y Comunicación",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "LC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED101",
+            "id": "ocg-c02",
+            "nombre": "Métodos y Técnicas de Aprendizaje",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "MTA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "GE264",
+            "id": "ocg-c03",
+            "nombre": "Recursos Económicos de la Región y del Perú",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "RERP",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IQ001",
+            "id": "ocg-c04",
+            "nombre": "Educación Física y Deporte",
+            "creditos": 1,
+            "grupoId": "ocg",
+            "abreviatura": "EFD",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME211",
+            "id": "ocg-c05",
+            "nombre": "Cálculo Diferencial e Integral I",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "CDI I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME166",
+            "id": "ocg-c06",
+            "nombre": "Matemática Integrada",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "MI",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QU104",
+            "id": "ocg-c07",
+            "nombre": "Química General",
+            "creditos": 5,
+            "grupoId": "ocg",
+            "abreviatura": "QG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IQ002",
+            "id": "ocg-c08",
+            "nombre": "Actividades Artísticas I",
+            "creditos": 1,
+            "grupoId": "ocg",
+            "abreviatura": "AA I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME261",
+            "id": "ocg-c09",
+            "nombre": "Cálculo Diferencial e Integral II",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "prerequisitos": ["ocg-c05"],
+            "abreviatura": "CDI II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI205",
+            "id": "oe-c01",
+            "nombre": "Física A",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FIS A",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI252",
+            "id": "oe-c02",
+            "nombre": "Física B",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FIS B",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QU244",
+            "id": "oe-c03",
+            "nombre": "Química Orgánica I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "QO I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IQ411",
+            "id": "oe-c04",
+            "nombre": "Fundamentos de Contaminación Ambiental",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FCA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IQ003",
+            "id": "ecg-c01",
+            "nombre": "Actividades Artísticas II",
+            "creditos": 1,
+            "grupoId": "ecg",
+            "abreviatura": "AA II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IQ312",
+            "id": "oe-c05",
+            "nombre": "Métodos Matemáticos para Ingeniería Química",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "MMIQ",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI253",
+            "id": "oe-c06",
+            "nombre": "Física C",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FIS C",
+            "ciclo": 3
+        },
+        {
+            "codigo": "QU245",
+            "id": "oe-c07",
+            "nombre": "Fisicoquímica I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FQ I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IQ127",
+            "id": "oe-c08",
+            "nombre": "Fisicoquímica II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c07"],
+            "abreviatura": "FQ II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "QU245b",
+            "id": "ecg-c02",
+            "nombre": "Química Orgánica II",
+            "creditos": 4,
+            "grupoId": "ecg",
+            "prerequisitos": ["oe-c03"],
+            "abreviatura": "QO II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IQ123",
+            "id": "oe-c09",
+            "nombre": "Dibujo Industrial",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IQ313",
+            "id": "oe-c10",
+            "nombre": "Estadística Industrial",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IQ314",
+            "id": "oe-c11",
+            "nombre": "Ingeniería Económica",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "IE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IQ220",
+            "id": "oe-c12",
+            "nombre": "Balance de Materia y Energía",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "BME",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IQ127b",
+            "id": "oe-c13",
+            "nombre": "Termodinámica I para Ingeniería Química",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "TIQ I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ECG401",
+            "id": "ecg-c03",
+            "nombre": "Electivo (FGH)",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "EL FGH",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IQ128",
+            "id": "oe-c14",
+            "nombre": "Termodinámica II para Ingeniería Química",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c13"],
+            "abreviatura": "TIQ II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ315",
+            "id": "oe-c15",
+            "nombre": "Formulación y Evaluación de Proyectos",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FEP",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ222",
+            "id": "oe-c16",
+            "nombre": "Fenómenos de Transporte",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "FT",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ221",
+            "id": "oe-c17",
+            "nombre": "Materiales y Corrosión",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "MC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ECG501",
+            "id": "ecg-c04",
+            "nombre": "Electivo (FCB)",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "EL FCB I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ECG501b",
+            "id": "ecg-c05",
+            "nombre": "Electivo (FGH)",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "EL FGH II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IQ224",
+            "id": "oe-c18",
+            "nombre": "Ingeniería de las Reacciones I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c08"],
+            "abreviatura": "IR I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ235",
+            "id": "oe-c19",
+            "nombre": "Distribución y Comercialización de Hidrocarburos",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DCH",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IQ217",
+            "id": "oe-c20",
+            "nombre": "Operaciones Unitarias I",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "OU I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ECG601",
+            "id": "ecg-c06",
+            "nombre": "Electivo (FCB)",
+            "creditos": 4,
+            "grupoId": "ecg",
+            "abreviatura": "EL FCB II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ECG601b",
+            "id": "ecg-c07",
+            "nombre": "Electivo (FCB)",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "EL FCB III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ECG601c",
+            "id": "ecg-c08",
+            "nombre": "Electivo (FTB)",
+            "creditos": 3,
+            "grupoId": "ecg",
+            "abreviatura": "EL FTB",
+            "ciclo": 6
+        },
+        {
+            "codigo": "DE102",
+            "id": "ocg-c10",
+            "nombre": "Defensa Nacional",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "DN",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ218",
+            "id": "oe-c21",
+            "nombre": "Ingeniería de las Reacciones II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c18"],
+            "abreviatura": "IR II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ317",
+            "id": "oe-c22",
+            "nombre": "Control de Procesos",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ225",
+            "id": "oe-c23",
+            "nombre": "Operaciones Unitarias II",
+            "creditos": 5,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c20"],
+            "abreviatura": "OU II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ050",
+            "id": "oe-c24",
+            "nombre": "Seminario Curricular",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "SC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EE701",
+            "id": "ee-c01",
+            "nombre": "Electivo (FCB)",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EL FCB IV",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IQ503",
+            "id": "ocg-c11",
+            "nombre": "Ética Profesional de Ingeniero Petroquímico",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "EPIP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ226",
+            "id": "ee-c02",
+            "nombre": "Ingeniería de las Reacciones III",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["oe-c21"],
+            "abreviatura": "IR III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ318",
+            "id": "ee-c03",
+            "nombre": "Simulación y Optimización para Sistemas de Ingeniería",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "SOSI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ228",
+            "id": "ee-c04",
+            "nombre": "Ingeniería del Gas Natural",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "IGN",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EE801",
+            "id": "ee-c05",
+            "nombre": "Electivo (FPE)",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EL FPE I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IQ413",
+            "id": "oe-c25",
+            "nombre": "Control de la Contaminación Ambiental",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CCA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ230",
+            "id": "oe-c26",
+            "nombre": "Diseño de Procesos",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "DP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ218b",
+            "id": "ee-c06",
+            "nombre": "Petroquímica I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PET I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ476",
+            "id": "oe-c27",
+            "nombre": "Métodos de Investigación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "MI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IQ464",
+            "id": "oe-c28",
+            "nombre": "Petroquímica II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ee-c06"],
+            "abreviatura": "PET II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EE901",
+            "id": "ee-c07",
+            "nombre": "Electivo (FPE)",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EL FPE II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EE901b",
+            "id": "ee-c08",
+            "nombre": "Electivo (FPE)",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EL FPE III",
+            "ciclo": 9
+        },
+        {
+            "codigo": "DE151",
+            "id": "ocg-c12",
+            "nombre": "Constitución Política del Perú y Derechos Humanos",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "CPPDH",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EE1001",
+            "id": "ee-c09",
+            "nombre": "Electivo (FPE)",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EL FPE IV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IQ070",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre-Profesionales",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        }
+    ]
+}

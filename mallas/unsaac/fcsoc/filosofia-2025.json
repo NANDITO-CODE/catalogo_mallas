@@ -1,0 +1,647 @@
+{
+    "facultad": "Ciencias Sociales",
+    "id": "filosofia_unsaac_2025",
+    "nombre": "Filosofía",
+    "universidad": "UNSAAC",
+    "ciclos": 9,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 13,
+            "minCreditos": 44,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#1A237E",
+            "minCursos": 8,
+            "minCreditos": 32,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 21,
+            "minCreditos": 84,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#F5B7B7",
+            "minCursos": 8,
+            "minCreditos": 30,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E74C3C",
+            "minCursos": 1,
+            "minCreditos": 8,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MEG05AFL",
+            "id": "eg-c01",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AFL",
+            "id": "eg-c02",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ASG02AFL",
+            "id": "eg-c03",
+            "nombre": "Realidad Nacional y Globalización",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "RNG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FPG02AFL",
+            "id": "eg-c04",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FPG03AFL",
+            "id": "eg-c05",
+            "nombre": "Desarrollo Personal y Social",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "DPS",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EDG01AFL",
+            "id": "eg-c06",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DEG01AFL",
+            "id": "eg-c07",
+            "nombre": "Constitución Política y DD.HH",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG02AFL",
+            "id": "eg-c08",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03AFL",
+            "id": "eg-c09",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01AFL",
+            "id": "eg-c10",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01AFL",
+            "id": "eg-c11",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ASG04AFL",
+            "id": "ee-c01",
+            "nombre": "Antropología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ANT",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ECG04AFL",
+            "id": "ee-c02",
+            "nombre": "Economía",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ECO",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP301AFL",
+            "id": "es-c01",
+            "nombre": "Filosofía Antigua",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "F ANT",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP302AFL",
+            "id": "es-c02",
+            "nombre": "Seminario de Filosofía Antigua",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c01"],
+            "abreviatura": "SEM F ANT",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP303AFL",
+            "id": "ee-c03",
+            "nombre": "Lógica Formal y Proposicional",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "LOG F",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP304AFL",
+            "id": "es-c03",
+            "nombre": "Antropología Filosófica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ANT F",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EEE01",
+            "id": "aex-c01",
+            "nombre": "Electivo 01",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "EL 01",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP401AFL",
+            "id": "ee-c04",
+            "nombre": "Ética y Axiología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c04"],
+            "abreviatura": "ET AX",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP402AFL",
+            "id": "es-c04",
+            "nombre": "Filosofía de la Tecnología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "F TEC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP403AFL",
+            "id": "ee-c05",
+            "nombre": "Lógica Argumentativa",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c03"],
+            "abreviatura": "LOG A",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP404AFL",
+            "id": "es-c05",
+            "nombre": "Ontología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ONT",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EEE02",
+            "id": "aex-c02",
+            "nombre": "Electivo 02",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "EL 02",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP501AFL",
+            "id": "es-c06",
+            "nombre": "Filosofía Oriental",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "F OR",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP502AFL",
+            "id": "es-c07",
+            "nombre": "Filosofía Medieval",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c01"],
+            "abreviatura": "F MED",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP503AFL",
+            "id": "ee-c06",
+            "nombre": "Teoría del Conocimiento",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "T CON",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP504AFL",
+            "id": "es-c08",
+            "nombre": "Filosofía de la Naturaleza",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "F NAT",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EEE03",
+            "id": "aex-c03",
+            "nombre": "Electivo 03",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "EL 03",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP601AFL",
+            "id": "es-c09",
+            "nombre": "Filosofía Moderna",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c07"],
+            "abreviatura": "F MOD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP602AFL",
+            "id": "es-c10",
+            "nombre": "Seminario de Filosofía Moderna",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c09"],
+            "abreviatura": "SEM F MOD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP603AFL",
+            "id": "ee-c07",
+            "nombre": "Estética",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EST",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP604AFL",
+            "id": "ee-c08",
+            "nombre": "Filosofía Intercultural",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "F IC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EEE04",
+            "id": "aex-c04",
+            "nombre": "Electivo 04",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "EL 04",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP701AFL",
+            "id": "es-c11",
+            "nombre": "Filosofía Contemporánea",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c09"],
+            "abreviatura": "F CONT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP702AFL",
+            "id": "es-c12",
+            "nombre": "Seminario de Filosofía Contemporánea",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c11"],
+            "abreviatura": "SEM F CONT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP703AFL",
+            "id": "ee-c09",
+            "nombre": "Filosofía del Lenguaje y de la Mente",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "F LM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP704AFL",
+            "id": "ee-c10",
+            "nombre": "Epistemología de las Ciencias Sociales",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c06"],
+            "abreviatura": "EPI CS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EEE05",
+            "id": "aex-c05",
+            "nombre": "Electivo 05",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "EL 05",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP801AFL",
+            "id": "es-c13",
+            "nombre": "Filosofía Política",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "F POL",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP802AFL",
+            "id": "es-c14",
+            "nombre": "Seminario de Filosofía Moderna Contemporánea",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SEM F M C",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP803AFL",
+            "id": "ee-c11",
+            "nombre": "Metodología de la Investigación Filosófica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MIF",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP804AFL",
+            "id": "ee-c12",
+            "nombre": "Enseñanza y Filosofía de la Educación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EFE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EEE06",
+            "id": "aex-c06",
+            "nombre": "Electivo 06",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "EL 06",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP901AFL",
+            "id": "es-c15",
+            "nombre": "Filosofía Peruana",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "F PER",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP1002AFL",
+            "id": "es-c16",
+            "nombre": "Trabajo de Investigación Filosófica II",
+            "creditos": 6,
+            "grupoId": "es",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "TIF II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP805AFL",
+            "id": "aex-c07",
+            "nombre": "Promoción Social",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "P SOC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE07",
+            "id": "aex-c08",
+            "nombre": "Electivo 07",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "EL 07",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP1003AFL",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre-Profesionales",
+            "creditos": 8,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP306AFL",
+            "id": "aex-c09",
+            "nombre": "Filosofía del Género",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "F GEN",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP405AFL",
+            "id": "aex-c10",
+            "nombre": "Lógica Modal",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "LOG M",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP406AFL",
+            "id": "aex-c11",
+            "nombre": "Historia de los Paradigmas Científicos",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "HPC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP407AFL",
+            "id": "aex-c12",
+            "nombre": "Filosofía de la Cultura",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "F CUL",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP505AFL",
+            "id": "aex-c13",
+            "nombre": "Problemas de Ética Contemporánea",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "PE CONT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP506AFL",
+            "id": "aex-c14",
+            "nombre": "Seminario de Ética y Axiología",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "SEM ET AX",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP507AFL",
+            "id": "aex-c15",
+            "nombre": "Filosofía de la Religión",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "F REL",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP605AFL",
+            "id": "aex-c16",
+            "nombre": "Seminario de Filosofía Medieval",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "SEM F MED",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP606AFL",
+            "id": "aex-c17",
+            "nombre": "Seminario de Filosofía de la Ciencia",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "SEM F C",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP607AFL",
+            "id": "aex-c18",
+            "nombre": "Seminario de Filosofía Oriental",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "SEM F OR",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP705AFL",
+            "id": "aex-c19",
+            "nombre": "Filosofía de la Historia",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "F HIST",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP706AFL",
+            "id": "aex-c20",
+            "nombre": "Filosofía del Arte",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "F ART",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP708AFL",
+            "id": "aex-c21",
+            "nombre": "Introducción a la Neurociencia",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "INT NEURO",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP806AFL",
+            "id": "aex-c22",
+            "nombre": "Epistemologías Locales",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "EP LOC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP807AFL",
+            "id": "aex-c23",
+            "nombre": "Materialismo Dialéctico e Histórico",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "MDH",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP905AFL",
+            "id": "aex-c24",
+            "nombre": "Ideologías Políticas en el Perú Latinoamericano",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "IP PL",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP906AFL",
+            "id": "aex-c25",
+            "nombre": "Pensamiento Latinoamericano",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "P LAT",
+            "ciclo": 9
+        }
+    ]
+}

@@ -1,0 +1,630 @@
+{
+    "facultad": "Ingeniería Civil",
+    "id": "ing_civil_unsaac_2025",
+    "nombre": "Ingeniería Civil",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 10,
+            "minCreditos": 34,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "fb",
+            "nombre": "Formación Básica",
+            "color": "#5DADE2",
+            "minCursos": 20,
+            "minCreditos": 79,
+            "abreviatura": "FB"
+        },
+        {
+            "id": "fe",
+            "nombre": "Formación Especializada",
+            "color": "#27AE60",
+            "minCursos": 21,
+            "minCreditos": 82,
+            "abreviatura": "FE"
+        },
+        {
+            "id": "ac",
+            "nombre": "Actividades Complementarias",
+            "color": "#E67E22",
+            "minCursos": 2,
+            "minCreditos": 2,
+            "abreviatura": "AC"
+        },
+        {
+            "id": "el",
+            "nombre": "Cursos Electivos",
+            "color": "#9B59B6",
+            "minCursos": 13,
+            "minCreditos": 39,
+            "abreviatura": "EL"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "EG101",
+            "id": "eg-c01",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EG102",
+            "id": "eg-c02",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EG103",
+            "id": "eg-c03",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EG104",
+            "id": "eg-c04",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FE",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EG105",
+            "id": "eg-c05",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EG106",
+            "id": "eg-c06",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EG107",
+            "id": "eg-c07",
+            "nombre": "Tecnologías de la Información y la Comunicación",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FB201",
+            "id": "fb-c01",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "FIS I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FB202",
+            "id": "fb-c02",
+            "nombre": "Dibujo en Ingeniería",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "DI",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FB203",
+            "id": "fb-c03",
+            "nombre": "Geometría Analítica",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "GA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FB204",
+            "id": "fb-c04",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "CAL I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "EG108",
+            "id": "eg-c08",
+            "nombre": "Liderazgo y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FB205",
+            "id": "fb-c05",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "fb",
+            "prerequisitos": ["fb-c01"],
+            "abreviatura": "FIS II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FB206",
+            "id": "fb-c06",
+            "nombre": "Química",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "QUI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FB207",
+            "id": "fb-c07",
+            "nombre": "Estadística y Probabilidades",
+            "creditos": 4,
+            "grupoId": "fb",
+            "abreviatura": "EP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FB208",
+            "id": "fb-c08",
+            "nombre": "Métodos Numéricos",
+            "creditos": 3,
+            "grupoId": "fb",
+            "abreviatura": "MN",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FB209",
+            "id": "fb-c09",
+            "nombre": "Ecuaciones Diferenciales",
+            "creditos": 3,
+            "grupoId": "fb",
+            "prerequisitos": ["fb-c04"],
+            "abreviatura": "ED",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FB210",
+            "id": "fb-c10",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "fb",
+            "prerequisitos": ["fb-c04"],
+            "abreviatura": "CAL II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FE401",
+            "id": "fe-c01",
+            "nombre": "Estática",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "EST",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FE402",
+            "id": "fe-c02",
+            "nombre": "Tecnología de Materiales",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "TM",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FE403",
+            "id": "fe-c03",
+            "nombre": "Topografía I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "TOP I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FE404",
+            "id": "fe-c04",
+            "nombre": "Introducción a la Geotecnia",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "IG",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FE405",
+            "id": "fe-c05",
+            "nombre": "Mecánica de Fluidos I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "MF I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EG109",
+            "id": "eg-c09",
+            "nombre": "Ingeniería y Realidad Nacional",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "IRN",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FE501",
+            "id": "fe-c06",
+            "nombre": "Resistencia de Materiales I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c01"],
+            "abreviatura": "RM I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FE502",
+            "id": "fe-c07",
+            "nombre": "Topografía II",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c03"],
+            "abreviatura": "TOP II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FE503",
+            "id": "fe-c08",
+            "nombre": "Mecánica de Suelos I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c04"],
+            "abreviatura": "MS I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FE504",
+            "id": "fe-c09",
+            "nombre": "Hidráulica General",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c05"],
+            "abreviatura": "HG",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AC501",
+            "id": "ac-c01",
+            "nombre": "Actividades Físico - Culturales I",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AFC I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "EL501",
+            "id": "el-c01",
+            "nombre": "Cursos Electivos I (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FE601",
+            "id": "fe-c10",
+            "nombre": "Análisis Estructural I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c06"],
+            "abreviatura": "AE I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FE602",
+            "id": "fe-c11",
+            "nombre": "Tecnología del Concreto",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c02"],
+            "abreviatura": "TC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FE603",
+            "id": "fe-c12",
+            "nombre": "Fotogrametría y Fotointerpretación",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c07"],
+            "abreviatura": "FF",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FE604",
+            "id": "fe-c13",
+            "nombre": "Mecánica de Suelos II",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c08"],
+            "abreviatura": "MS II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FE605",
+            "id": "fe-c14",
+            "nombre": "Hidrología General",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "HIG",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AC601",
+            "id": "ac-c02",
+            "nombre": "Actividades Físico - Culturales II",
+            "creditos": 1,
+            "grupoId": "ac",
+            "abreviatura": "AFC II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EL601",
+            "id": "el-c02",
+            "nombre": "Cursos Electivos II (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FE701",
+            "id": "fe-c15",
+            "nombre": "Dinámica Estructural",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c10"],
+            "abreviatura": "DE",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FE702",
+            "id": "fe-c16",
+            "nombre": "Construcciones I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "CONS I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FE703",
+            "id": "fe-c17",
+            "nombre": "Ingeniería de Carreteras I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "abreviatura": "IC I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FE704",
+            "id": "fe-c18",
+            "nombre": "Ingeniería de Cimentaciones",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c13"],
+            "abreviatura": "ICIM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EL701",
+            "id": "el-c03",
+            "nombre": "Cursos Electivos III (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL III",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EL702",
+            "id": "el-c04",
+            "nombre": "Cursos Electivos IV (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL IV",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FE801",
+            "id": "fe-c19",
+            "nombre": "Ingeniería Sismorresistente",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c15"],
+            "abreviatura": "ISR",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FE802",
+            "id": "fe-c20",
+            "nombre": "Gestión de Empresas Constructoras",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "GEC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FE803",
+            "id": "fe-c21",
+            "nombre": "Ingeniería de Carreteras II",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c17"],
+            "abreviatura": "IC II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FE804",
+            "id": "fe-c22",
+            "nombre": "Pavimentos",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c17"],
+            "abreviatura": "PAV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FE805",
+            "id": "fe-c23",
+            "nombre": "Abastecimiento de Agua y Alcantarillado",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c14"],
+            "abreviatura": "AAA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EL801",
+            "id": "el-c05",
+            "nombre": "Cursos Electivos V (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL V",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FE901",
+            "id": "fe-c24",
+            "nombre": "Concreto Armado I",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c19"],
+            "abreviatura": "CA I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FE902",
+            "id": "fe-c25",
+            "nombre": "Costos y Presupuestos",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "CP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EL901",
+            "id": "el-c06",
+            "nombre": "Cursos Electivos VI (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL VI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FE903",
+            "id": "fe-c26",
+            "nombre": "Taller de Investigación I",
+            "creditos": 3,
+            "grupoId": "fe",
+            "abreviatura": "TI I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EL902",
+            "id": "el-c07",
+            "nombre": "Cursos Electivos VII (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL VII",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EL903",
+            "id": "el-c08",
+            "nombre": "Cursos Electivos VIII (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL VIII",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FE1001",
+            "id": "fe-c27",
+            "nombre": "Diseño de Estructuras de Albañilería",
+            "creditos": 4,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c19"],
+            "abreviatura": "DEA",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL1001",
+            "id": "el-c09",
+            "nombre": "Cursos Electivos IX (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL IX",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL1002",
+            "id": "el-c10",
+            "nombre": "Cursos Electivos X (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL X",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL1003",
+            "id": "el-c11",
+            "nombre": "Cursos Electivos XI (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL XI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FE1002",
+            "id": "fe-c28",
+            "nombre": "Taller de Investigación II",
+            "creditos": 3,
+            "grupoId": "fe",
+            "prerequisitos": ["fe-c26"],
+            "abreviatura": "TI II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL1004",
+            "id": "el-c12",
+            "nombre": "Cursos Electivos XII (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL XII",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EL1005",
+            "id": "el-c13",
+            "nombre": "Cursos Electivos XIII (3cr)",
+            "creditos": 3,
+            "grupoId": "el",
+            "abreviatura": "EL XIII",
+            "ciclo": 10
+        }
+    ]
+}

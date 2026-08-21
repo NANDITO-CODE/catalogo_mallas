@@ -1,0 +1,586 @@
+{
+    "facultad": "Ciencias Sociales",
+    "id": "antropologia_unsaac_2025",
+    "nombre": "Antropología",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 11,
+            "minCreditos": 32,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "oe",
+            "nombre": "Estudios Específicos",
+            "color": "#3498DB",
+            "minCursos": 41,
+            "minCreditos": 150,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 4,
+            "minCreditos": 12,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E74C3C",
+            "minCursos": 1,
+            "minCreditos": 10,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MEG05AAN",
+            "id": "eg-c01",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LCG01AAN",
+            "id": "eg-c02",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AAN",
+            "id": "eg-c03",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG02AAN",
+            "id": "eg-c04",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IFG01AAN",
+            "id": "eg-c05",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG03AAN",
+            "id": "eg-c06",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ASG02AAN",
+            "id": "eg-c07",
+            "nombre": "Realidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "RN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FPG02AAN",
+            "id": "eg-c08",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FPG03AAN",
+            "id": "eg-c09",
+            "nombre": "Desarrollo Personal y Social",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "DPS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "EDG01AAN",
+            "id": "eg-c10",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "DEG01AAN",
+            "id": "eg-c11",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ASG20AAN",
+            "id": "oe-c01",
+            "nombre": "Introducción a la Antropología",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "INT ANT",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AS921AAN",
+            "id": "oe-c02",
+            "nombre": "Introducción a la Sociología",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "INT SOC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AS301AAN",
+            "id": "oe-c03",
+            "nombre": "Evolución Biocultural",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c01"],
+            "abreviatura": "EV BIO",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AS302AAN",
+            "id": "oe-c04",
+            "nombre": "Ecología Cultural",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c01"],
+            "abreviatura": "ECO CUL",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AS303AAN",
+            "id": "oe-c05",
+            "nombre": "Etnología Andina",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c01"],
+            "abreviatura": "ET AND",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AS304AAN",
+            "id": "oe-c06",
+            "nombre": "Teoría Sociológica",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c02"],
+            "abreviatura": "T SOC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AS306AAN",
+            "id": "oe-c07",
+            "nombre": "Introducción a la Demografía General",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "INT DEM",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AS307AAN",
+            "id": "oe-c08",
+            "nombre": "Etnología Amazónica",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "ET AMA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "GE806AAN",
+            "id": "es-c01",
+            "nombre": "Sistemas de Información Geográfica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SIG",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AS401AAN",
+            "id": "oe-c09",
+            "nombre": "Teorías Clásicas de la Antropología",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c01"],
+            "abreviatura": "TCA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AS402AAN",
+            "id": "oe-c10",
+            "nombre": "Antropología Política I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c06"],
+            "abreviatura": "AP I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AS403AAN",
+            "id": "oe-c11",
+            "nombre": "Etnohistoria",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ET HIST",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AS404AAN",
+            "id": "oe-c12",
+            "nombre": "Etnicidad, Multiculturalidad e Interculturalidad",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EMI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AS405AAN",
+            "id": "oe-c13",
+            "nombre": "Folklore",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FOLK",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AS406AAN",
+            "id": "oe-c14",
+            "nombre": "Tecnología Andina",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TEC AND",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AS501AAN",
+            "id": "oe-c15",
+            "nombre": "Teorías Modernas de la Antropología",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c09"],
+            "abreviatura": "TMA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AS502AAN",
+            "id": "oe-c16",
+            "nombre": "Antropología Política II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c10"],
+            "abreviatura": "AP II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AS503AAN",
+            "id": "oe-c17",
+            "nombre": "Parentesco",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "PAR",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AS504AAN",
+            "id": "oe-c18",
+            "nombre": "Introducción a la Antropología Física y Forense",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c03"],
+            "abreviatura": "AF F",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AS505AAN",
+            "id": "oe-c19",
+            "nombre": "Antropología y Religión",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "A Y R",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AS506AAN",
+            "id": "oe-c20",
+            "nombre": "Género y Desarrollo",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "G Y D",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AS601AAN",
+            "id": "oe-c21",
+            "nombre": "Teorías Contemporáneas de la Antropología",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c15"],
+            "abreviatura": "TCA CONT",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS602AAN",
+            "id": "oe-c22",
+            "nombre": "Antropología Económica I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "AE I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS603AAN",
+            "id": "oe-c23",
+            "nombre": "Metodología de Investigación I: Proyecto de Investigación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "MI I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS604AAN",
+            "id": "oe-c24",
+            "nombre": "Introducción a la Antropología del Turismo",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ANT TUR",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS605AAN",
+            "id": "oe-c25",
+            "nombre": "Antropología Jurídica",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "AJ",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS606AAN",
+            "id": "oe-c26",
+            "nombre": "Planificación Social",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "PLAN S",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS701AAN",
+            "id": "oe-c27",
+            "nombre": "Antropología del Desarrollo I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c21"],
+            "abreviatura": "AD I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AS702AAN",
+            "id": "oe-c28",
+            "nombre": "Antropología Económica II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c22"],
+            "abreviatura": "AE II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AS703AAN",
+            "id": "oe-c29",
+            "nombre": "Metodología de Investigación II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c23"],
+            "abreviatura": "MI II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AS704AAN",
+            "id": "oe-c30",
+            "nombre": "Patrimonio Cultural",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "PAT C",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AS705AAN",
+            "id": "oe-c31",
+            "nombre": "Antropología Urbana",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "AU",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AS706AAN",
+            "id": "oe-c32",
+            "nombre": "Simbología y Ritual",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "S Y R",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AS801AAN",
+            "id": "oe-c33",
+            "nombre": "Antropología del Desarrollo II: Diseño y Formulación de Proyectos",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c27"],
+            "abreviatura": "AD II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AS802AAN",
+            "id": "oe-c34",
+            "nombre": "Comunidad Campesina y Campesinos",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "CCC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AS803AAN",
+            "id": "oe-c35",
+            "nombre": "Metodología de Investigación III",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c29"],
+            "abreviatura": "MI III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AS804AAN",
+            "id": "oe-c36",
+            "nombre": "Gestión del Patrimonio Cultural",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c30"],
+            "abreviatura": "GPC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AS805AAN",
+            "id": "oe-c37",
+            "nombre": "Antropología de la Salud",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "AS",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ES01",
+            "id": "es-c02",
+            "nombre": "Electivo 1",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EL I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AS901AAN",
+            "id": "oe-c38",
+            "nombre": "Antropología del Desarrollo III: Ejecución de Proyectos",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c33"],
+            "abreviatura": "AD III",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AS902AAN",
+            "id": "oe-c39",
+            "nombre": "Promoción Comunitaria",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "P COM",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AS903AAN",
+            "id": "oe-c40",
+            "nombre": "Metodología de Investigación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c35"],
+            "abreviatura": "MI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AS904AAN",
+            "id": "oe-c41",
+            "nombre": "Antropología Audiovisual",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "AAV",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ES02",
+            "id": "es-c03",
+            "nombre": "Taller de Proyectos Electivo 3",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TP E3",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ES03",
+            "id": "es-c04",
+            "nombre": "Electivo 2",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EL II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AS1001AAN",
+            "id": "oe-c42",
+            "nombre": "Antropología de las Comunidades",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c38"],
+            "abreviatura": "A COM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AS1002AAN",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre Profesionales",
+            "creditos": 10,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        }
+    ]
+}

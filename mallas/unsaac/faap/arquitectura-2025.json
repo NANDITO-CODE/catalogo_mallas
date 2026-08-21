@@ -1,0 +1,675 @@
+{
+    "facultad": "Arquitectura y Artes Plásticas",
+    "id": "arquitectura_unsaac_2025",
+    "nombre": "Arquitectura",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 6,
+            "minCreditos": 21,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#3498DB",
+            "minCursos": 35,
+            "minCreditos": 107,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 21,
+            "minCreditos": 73,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#F39C12",
+            "minCursos": 3,
+            "minCreditos": 4,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E74C3C",
+            "minCursos": 2,
+            "minCreditos": 9,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "AR101",
+            "id": "eg-c01",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AR102",
+            "id": "eg-c02",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "SOC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AR103",
+            "id": "eg-c03",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AR104",
+            "id": "eg-c04",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AR105",
+            "id": "eg-c05",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AR106",
+            "id": "eg-c06",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RED T",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AR201",
+            "id": "ee-c01",
+            "nombre": "Introducción al Proyecto Arquitectónico",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "INT PA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AR202",
+            "id": "ee-c02",
+            "nombre": "Principios Fundamentales de la Arquitectura",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PFA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AR203",
+            "id": "ee-c03",
+            "nombre": "Física",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FIS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AR204",
+            "id": "ee-c04",
+            "nombre": "Cálculo",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CAL",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AR205",
+            "id": "ee-c05",
+            "nombre": "Liderazgo y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AR206",
+            "id": "ee-c06",
+            "nombre": "Tecnología de la Información y Comunicación",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AR207",
+            "id": "ee-c07",
+            "nombre": "Proyecto Arquitectónico I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PA I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AR208",
+            "id": "ee-c08",
+            "nombre": "Arquitectura Andina Prehispánica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "AAP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AR209",
+            "id": "ee-c09",
+            "nombre": "Geometría Descriptiva",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GEO D",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AR210",
+            "id": "ee-c10",
+            "nombre": "Tecnología de los Materiales",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TEC M",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AR211",
+            "id": "ee-c11",
+            "nombre": "Representación Técnica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "REP T",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AR212",
+            "id": "ee-c12",
+            "nombre": "Expresión Artística I",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "EXP A I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AR213",
+            "id": "ee-c13",
+            "nombre": "Metodología de la Investigación",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "MET INV",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AR214",
+            "id": "ee-c14",
+            "nombre": "Proyecto Arquitectónico II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "PA II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AR215",
+            "id": "ee-c15",
+            "nombre": "Historia de la Arquitectura I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "HA I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AR216",
+            "id": "ee-c16",
+            "nombre": "Arquitectura Ambiental I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "AA I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AR217",
+            "id": "ee-c17",
+            "nombre": "Edificaciones I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EDI I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AR218",
+            "id": "ee-c18",
+            "nombre": "Topografía",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TOP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AR219",
+            "id": "ee-c19",
+            "nombre": "Representación Digital I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "REP D I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AR220",
+            "id": "ee-c20",
+            "nombre": "Expresión Artística II",
+            "creditos": 1,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c12"],
+            "abreviatura": "EXP A II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AR301",
+            "id": "es-c01",
+            "nombre": "Territorio, Ciudad y Arquitectura",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "TCA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AR302",
+            "id": "es-c02",
+            "nombre": "Proyecto Arquitectónico III",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c14"],
+            "abreviatura": "PA III",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AR221",
+            "id": "ee-c21",
+            "nombre": "Historia de la Arquitectura II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c15"],
+            "abreviatura": "HA II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AR222",
+            "id": "ee-c22",
+            "nombre": "Arquitectura Ambiental II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c16"],
+            "abreviatura": "AA II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AR223",
+            "id": "ee-c23",
+            "nombre": "Edificaciones II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c17"],
+            "abreviatura": "EDI II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AR224",
+            "id": "ee-c24",
+            "nombre": "Estructuras I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EST I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AR303",
+            "id": "es-c03",
+            "nombre": "Urbanismo I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "URB I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AR304",
+            "id": "es-c04",
+            "nombre": "Representación Digital II",
+            "creditos": 2,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c19"],
+            "abreviatura": "REP D II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AR305",
+            "id": "es-c05",
+            "nombre": "Proyecto Arquitectónico IV",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["es-c02"],
+            "abreviatura": "PA IV",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AR225",
+            "id": "ee-c25",
+            "nombre": "Arq. Peruana Virreinal y República en el Contexto Latinoamericano",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "APVR",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AR226",
+            "id": "ee-c26",
+            "nombre": "Arquitectura Ambiental III",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c22"],
+            "abreviatura": "AA III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AR227",
+            "id": "ee-c27",
+            "nombre": "Edificaciones III",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c23"],
+            "abreviatura": "EDI III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AR228",
+            "id": "ee-c28",
+            "nombre": "Estructuras II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c24"],
+            "abreviatura": "EST II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AR306",
+            "id": "es-c06",
+            "nombre": "Urbanismo II",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c03"],
+            "abreviatura": "URB II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AR229",
+            "id": "ee-c29",
+            "nombre": "SIG. Sistema de Información Geográfica",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "SIG",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AR307",
+            "id": "es-c07",
+            "nombre": "Proyecto Arquitectónico V",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["es-c05"],
+            "abreviatura": "PA V",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AR308",
+            "id": "es-c08",
+            "nombre": "Patrimonio y Teoría de la Conservación",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PTC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AR230",
+            "id": "ee-c30",
+            "nombre": "Instalaciones en Arquitectura",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "INST A",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AR231",
+            "id": "ee-c31",
+            "nombre": "Seminario de Investigación por Ejes Temáticos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "SEM INV",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AR232",
+            "id": "ee-c32",
+            "nombre": "Planeamiento Urbano",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PL URB",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AR309",
+            "id": "es-c09",
+            "nombre": "Electivo I",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "EL I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AR401",
+            "id": "aex-c01",
+            "nombre": "Actividad Extracurricular I",
+            "creditos": 1,
+            "grupoId": "aex",
+            "abreviatura": "AEX I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AR310",
+            "id": "es-c10",
+            "nombre": "Proyecto Arquitectónico VI",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["es-c07"],
+            "abreviatura": "PA VI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AR311",
+            "id": "es-c11",
+            "nombre": "Centros, Sitios Históricos y Paisajes Culturales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CSHPC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AR233",
+            "id": "ee-c33",
+            "nombre": "Costos y Presupuestos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "C y P",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AR234",
+            "id": "ee-c34",
+            "nombre": "Proyecto de Investigación I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c13"],
+            "abreviatura": "PROY INV I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AR312",
+            "id": "es-c12",
+            "nombre": "Ordenamiento Urbano Territorial",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "OUT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AR313",
+            "id": "es-c13",
+            "nombre": "Electivo II",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "EL II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AR501",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre-Profesionales I",
+            "creditos": 2,
+            "grupoId": "ppp",
+            "abreviatura": "PPP I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AR402",
+            "id": "aex-c02",
+            "nombre": "Actividad Extracurricular II",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "AEX II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AR314",
+            "id": "es-c14",
+            "nombre": "Proyecto Integral I",
+            "creditos": 6,
+            "grupoId": "es",
+            "prerequisitos": ["es-c10"],
+            "abreviatura": "PI I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AR315",
+            "id": "es-c15",
+            "nombre": "Ciencia y Tecnología Aplicada a la Conservación",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CTAC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AR235",
+            "id": "ee-c35",
+            "nombre": "Gestión del Proyecto y la Obra",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "GPO",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AR316",
+            "id": "es-c16",
+            "nombre": "Investigación I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c34"],
+            "abreviatura": "INV I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AR317",
+            "id": "es-c17",
+            "nombre": "Electivo III",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "EL III",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AR502",
+            "id": "ppp-c02",
+            "nombre": "Prácticas Pre-Profesionales II",
+            "creditos": 7,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PPP II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AR318",
+            "id": "es-c18",
+            "nombre": "Proyecto Integral II",
+            "creditos": 6,
+            "grupoId": "es",
+            "prerequisitos": ["es-c14"],
+            "abreviatura": "PI II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AR319",
+            "id": "es-c19",
+            "nombre": "Gestión Urbana",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "G URB",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AR320",
+            "id": "es-c20",
+            "nombre": "Investigación II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c16"],
+            "abreviatura": "INV II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AR321",
+            "id": "es-c21",
+            "nombre": "Electivo IV",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "EL IV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AR403",
+            "id": "aex-c03",
+            "nombre": "Actividad Extracurricular III",
+            "creditos": 1,
+            "grupoId": "aex",
+            "abreviatura": "AEX III",
+            "ciclo": 10
+        }
+    ]
+}

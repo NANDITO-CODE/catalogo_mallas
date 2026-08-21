@@ -1,0 +1,590 @@
+{
+    "facultad": "Educación",
+    "id": "educacion_primaria_canas_unsaac_2025",
+    "nombre": "Educación Primaria (Filial Canas)",
+    "universidad": "UNSAAC",
+    "filial": "Canas",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#E67E22",
+            "minCursos": 11,
+            "minCreditos": 35,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 18,
+            "minCreditos": 60,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "oe",
+            "nombre": "Estudios de Especialidad",
+            "color": "#F1C40F",
+            "minCursos": 23,
+            "minCreditos": 79,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E74C3C",
+            "minCursos": 3,
+            "minCreditos": 14,
+            "abreviatura": "PPP"
+        },
+        {
+            "id": "ec",
+            "nombre": "Estudios Complementarios",
+            "color": "#27AE60",
+            "minCursos": 3,
+            "minCreditos": 9,
+            "abreviatura": "EC"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "DEG01",
+            "id": "eg-c01",
+            "nombre": "Constitución Política y DD.HH",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDDHH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EDG01",
+            "id": "eg-c02",
+            "nombre": "Estrategia de Aprendizaje Autónomo",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG05",
+            "id": "eg-c03",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01",
+            "id": "eg-c04",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ASG02",
+            "id": "eg-c05",
+            "nombre": "Realidad Nacional y Globalización",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "RNG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EDG02",
+            "id": "eg-c06",
+            "nombre": "Desarrollo Personal y Social",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "DPS",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FPG01",
+            "id": "eg-c07",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FE",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IFG01",
+            "id": "eg-c08",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CBG02",
+            "id": "eg-c09",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEEG03",
+            "id": "eg-c10",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01",
+            "id": "eg-c11",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED201",
+            "id": "ee-c01",
+            "nombre": "Historia de la Educación Peruana",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "HEP",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED202",
+            "id": "ee-c02",
+            "nombre": "Introducción a las Ciencias de la Educación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ICE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED301",
+            "id": "ee-c03",
+            "nombre": "Sociología de la Educación",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "SE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED302",
+            "id": "ee-c04",
+            "nombre": "Educación y Salud",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EYS",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED303",
+            "id": "ee-c05",
+            "nombre": "Psicología Educativa",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED304",
+            "id": "ee-c06",
+            "nombre": "Gestión Curricular",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED305",
+            "id": "oe-c01",
+            "nombre": "Recursos TIC para la Enseñanza y Aprendizaje",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "RTIC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED306",
+            "id": "oe-c02",
+            "nombre": "Desarrollo de la Comunicación en Educación Primaria I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DCEP I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED401",
+            "id": "ee-c07",
+            "nombre": "Investigación Educativa",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "IE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED402",
+            "id": "ee-c08",
+            "nombre": "Neurociencia Aplicada a la Educación",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "NAE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED403",
+            "id": "ee-c09",
+            "nombre": "Evaluación de los Aprendizajes",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EVA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED404",
+            "id": "ee-c10",
+            "nombre": "Gestión de la Educación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED415",
+            "id": "oe-c03",
+            "nombre": "Lengua Quechua",
+            "creditos": 2,
+            "grupoId": "oe",
+            "abreviatura": "LQ",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED416",
+            "id": "oe-c04",
+            "nombre": "Desarrollo de la Matemática en Educación Primaria I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["eg-c03"],
+            "abreviatura": "DMEP I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED501",
+            "id": "ee-c11",
+            "nombre": "Enfoques y Diseños en la Investigación Educativa",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "EDIE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED502",
+            "id": "ee-c12",
+            "nombre": "Tutoría y Mentoría Educativa",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TME",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED503",
+            "id": "ee-c13",
+            "nombre": "Filosofía Educativa",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED504",
+            "id": "ee-c14",
+            "nombre": "Legislación y Políticas Educativas",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "LPE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED515",
+            "id": "oe-c05",
+            "nombre": "Desarrollo de la Matemática en Educación Primaria II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "DMEP II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED516",
+            "id": "oe-c06",
+            "nombre": "Programación y Evaluación Curricular en Educación Primaria",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ee-c06"],
+            "abreviatura": "PECEP",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED601",
+            "id": "ee-c15",
+            "nombre": "Plataformas y Programas Educativos para la Investigación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PPEI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED602",
+            "id": "ee-c16",
+            "nombre": "Educación Inclusiva e Intercultural",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EII",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED603",
+            "id": "ee-c17",
+            "nombre": "Clima de Aula y Competencias Socioemocionales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "CACSE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED604",
+            "id": "ee-c18",
+            "nombre": "Gestión de Proyectos Educativos y Emprendimiento",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GPEE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED605",
+            "id": "oe-c07",
+            "nombre": "Didáctica de la Comunicación I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c02"],
+            "abreviatura": "DC I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED606",
+            "id": "oe-c08",
+            "nombre": "Didáctica de la Comunicación II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c07"],
+            "abreviatura": "DC II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED701",
+            "id": "oe-c09",
+            "nombre": "Problemas de Aprendizaje Educativo",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "PAE",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED712",
+            "id": "oe-c10",
+            "nombre": "Didáctica de la Ciencia y Tecnología I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DCT I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED713",
+            "id": "oe-c11",
+            "nombre": "Didáctica de la Matemática I",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "DM I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED714",
+            "id": "oe-c12",
+            "nombre": "Didáctica para la Enseñanza de Personal Social en Educación Primaria I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DEPSEP I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED715",
+            "id": "oe-c13",
+            "nombre": "Didáctica de la Educación Psicomotriz",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DEP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED801",
+            "id": "ee-c19",
+            "nombre": "Seminario de Investigación I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c15"],
+            "abreviatura": "SI I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED812",
+            "id": "oe-c14",
+            "nombre": "Didáctica de la Ciencia y Tecnología II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c10"],
+            "abreviatura": "DCT II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED813",
+            "id": "oe-c15",
+            "nombre": "Didáctica de la Matemática II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c11"],
+            "abreviatura": "DM II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED814",
+            "id": "oe-c16",
+            "nombre": "Didáctica para la Enseñanza de Personal Social en Educación Primaria II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c12"],
+            "abreviatura": "DEPSEP II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED815",
+            "id": "oe-c17",
+            "nombre": "Educación Intercultural Bilingüe",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EIB",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED816",
+            "id": "ppp-c01",
+            "nombre": "Práctica Pre Profesional II",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "abreviatura": "PPP II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED911",
+            "id": "oe-c18",
+            "nombre": "Adaptabilidad y Estrategias para el Aprendizaje Diferenciado",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "AEAD",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED912",
+            "id": "oe-c19",
+            "nombre": "Didáctica para el Desarrollo del Canto, Música y Danza",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DDCMD",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED913",
+            "id": "oe-c20",
+            "nombre": "Didáctica de la Educación Intercultural Bilingüe",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DEIB",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED914",
+            "id": "oe-c21",
+            "nombre": "Seminario de Investigación II",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["ee-c19"],
+            "abreviatura": "SI II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED915",
+            "id": "ppp-c02",
+            "nombre": "Práctica Pre Profesional III",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PPP III",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED1083",
+            "id": "ec-c01",
+            "nombre": "Estudio Complementario 1",
+            "creditos": 3,
+            "grupoId": "ec",
+            "abreviatura": "EC 1",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED1011",
+            "id": "oe-c22",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 6,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c21"],
+            "abreviatura": "TI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ED1012",
+            "id": "ppp-c03",
+            "nombre": "Práctica Pre Profesional IV",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c02"],
+            "abreviatura": "PPP IV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EC1086",
+            "id": "ec-c02",
+            "nombre": "Estudio Complementario 2",
+            "creditos": 3,
+            "grupoId": "ec",
+            "abreviatura": "EC 2",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EC1087",
+            "id": "ec-c03",
+            "nombre": "Estudio Complementario 3",
+            "creditos": 3,
+            "grupoId": "ec",
+            "abreviatura": "EC 3",
+            "ciclo": 10
+        }
+    ]
+}

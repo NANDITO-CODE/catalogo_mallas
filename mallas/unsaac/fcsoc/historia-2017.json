@@ -1,0 +1,607 @@
+{
+    "facultad": "Ciencias Sociales",
+    "id": "historia_unsaac_2017",
+    "nombre": "Historia",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "fcg",
+            "nombre": "Área de Formación de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 13,
+            "minCreditos": 39,
+            "abreviatura": "FCG"
+        },
+        {
+            "id": "fpb",
+            "nombre": "Área de Formación Profesional Básica",
+            "color": "#5DADE2",
+            "minCursos": 22,
+            "minCreditos": 78,
+            "abreviatura": "FPB"
+        },
+        {
+            "id": "fpe",
+            "nombre": "Área de Formación Especializada",
+            "color": "#27AE60",
+            "minCursos": 21,
+            "minCreditos": 75,
+            "abreviatura": "FPE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Área de Prácticas Preprofesionales",
+            "color": "#BDC3C7",
+            "minCursos": 3,
+            "minCreditos": 12,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "HI101",
+            "id": "fcg-c01",
+            "nombre": "Introducción a la Historia",
+            "creditos": 5,
+            "grupoId": "fcg",
+            "abreviatura": "INT HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS602",
+            "id": "fcg-c02",
+            "nombre": "Antropología General",
+            "creditos": 4,
+            "grupoId": "fcg",
+            "abreviatura": "ANT G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME101",
+            "id": "fcg-c03",
+            "nombre": "Matemática Básica",
+            "creditos": 4,
+            "grupoId": "fcg",
+            "abreviatura": "MAT B",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE101",
+            "id": "fcg-c04",
+            "nombre": "Constitución Política del Perú y Derechos Humanos",
+            "creditos": 2,
+            "grupoId": "fcg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC105",
+            "id": "fcg-c05",
+            "nombre": "Redacción y Composición Castellana",
+            "creditos": 2,
+            "grupoId": "fcg",
+            "abreviatura": "RED C",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP152",
+            "id": "fcg-c06",
+            "nombre": "Materialismo Dialéctico",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "MD",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP164",
+            "id": "fcg-c07",
+            "nombre": "Epistemología",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "EPIST",
+            "ciclo": 2
+        },
+        {
+            "codigo": "HI103",
+            "id": "fpe-c01",
+            "nombre": "Historia de la Ciencia",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "H CI",
+            "ciclo": 2
+        },
+        {
+            "codigo": "HI102",
+            "id": "fpe-c02",
+            "nombre": "Teoría de la Historia",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "T HIST",
+            "ciclo": 2
+        },
+        {
+            "codigo": "HI201",
+            "id": "fpb-c01",
+            "nombre": "Historia de la Época Primitiva",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "HEP",
+            "ciclo": 2
+        },
+        {
+            "codigo": "HI501",
+            "id": "fpb-c02",
+            "nombre": "Historia e Identidad Nacional",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "HIN",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED102",
+            "id": "fcg-c08",
+            "nombre": "Meta (Métodos y Técnicas de Aprendizaje)",
+            "creditos": 2,
+            "grupoId": "fcg",
+            "abreviatura": "META",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AS356",
+            "id": "fcg-c09",
+            "nombre": "Arqueología Peruana y Cusqueña",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "APC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "GE106",
+            "id": "fcg-c10",
+            "nombre": "Geografía del Perú y América",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "GEO PA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI509",
+            "id": "fpe-c03",
+            "nombre": "Historia del Perú I",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "HP I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI505",
+            "id": "fpe-c04",
+            "nombre": "Historia de América I",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "HA I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI502",
+            "id": "fpe-c05",
+            "nombre": "Historia Universal I",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "HU I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "HI403",
+            "id": "fpb-c03",
+            "nombre": "Demografía Histórica",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "DH",
+            "ciclo": 4
+        },
+        {
+            "codigo": "GE263",
+            "id": "fpb-c04",
+            "nombre": "Geografía Histórica del Perú",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "GEO HP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AS116",
+            "id": "fcg-c11",
+            "nombre": "Folklore Peruano",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "FOLK",
+            "ciclo": 4
+        },
+        {
+            "codigo": "HI507",
+            "id": "fpb-c05",
+            "nombre": "Fuentes de la Historia del Perú",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "FHP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "HI510",
+            "id": "fpb-c06",
+            "nombre": "Historia del Perú II",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "prerequisitos": ["fpe-c03"],
+            "abreviatura": "HP II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "HI503",
+            "id": "fpb-c07",
+            "nombre": "Historia de América II",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "prerequisitos": ["fpe-c04"],
+            "abreviatura": "HA II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FPX031",
+            "id": "fcg-c12",
+            "nombre": "Filosofía de la Historia",
+            "creditos": 4,
+            "grupoId": "fcg",
+            "abreviatura": "FH",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI513",
+            "id": "fpb-c08",
+            "nombre": "Historia del Cusco I",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "abreviatura": "HC I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI506",
+            "id": "fpb-c09",
+            "nombre": "Historia Universal II",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "prerequisitos": ["fpe-c05"],
+            "abreviatura": "HU II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI514",
+            "id": "fpe-c06",
+            "nombre": "Metodología de la Investigación Histórica I",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "MIH I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI033",
+            "id": "fpe-c07",
+            "nombre": "Historia del Cusco II",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpb-c08"],
+            "abreviatura": "HC II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI511",
+            "id": "fpe-c08",
+            "nombre": "Historia del Perú III",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpb-c06"],
+            "abreviatura": "HP III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI504",
+            "id": "fpe-c09",
+            "nombre": "Historia Universal III",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpb-c09"],
+            "abreviatura": "HU III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI512",
+            "id": "fpe-c10",
+            "nombre": "Historia del Perú IV",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c08"],
+            "abreviatura": "HP IV",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI105",
+            "id": "fpe-c11",
+            "nombre": "Etnohistoria del Mundo Andino",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "EH MA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI034",
+            "id": "fpe-c12",
+            "nombre": "Paleografía I",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "PAL I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI506",
+            "id": "fpe-c13",
+            "nombre": "Historia de América III",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpb-c07"],
+            "abreviatura": "HA III",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI515",
+            "id": "fpe-c14",
+            "nombre": "Metodología de la Investigación Histórica II",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c06"],
+            "abreviatura": "MIH II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI513",
+            "id": "fpe-c15",
+            "nombre": "Historia del Perú V",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c10"],
+            "abreviatura": "HP V",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI301",
+            "id": "fpe-c16",
+            "nombre": "Historia General del Arte",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "HGA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI504",
+            "id": "fpe-c17",
+            "nombre": "Historia del Arte",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "HA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI031",
+            "id": "fpe-c18",
+            "nombre": "Lectura y Debate de Textos en Historia",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "LDTH",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI402",
+            "id": "fpb-c10",
+            "nombre": "Crónicas y Sociedades Andinas",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "CSA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI035",
+            "id": "fpe-c19",
+            "nombre": "Paleografía II",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "prerequisitos": ["fpe-c12"],
+            "abreviatura": "PAL II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI303",
+            "id": "fpe-c20",
+            "nombre": "Historia del Arte Cusqueño",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "HAC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI207",
+            "id": "fpb-c11",
+            "nombre": "Etnohistoria del Perú",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "EH P",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI401",
+            "id": "fpe-c21",
+            "nombre": "Economía y Sociedades Rurales",
+            "creditos": 4,
+            "grupoId": "fpe",
+            "abreviatura": "ESR",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI038",
+            "id": "fpe-c22",
+            "nombre": "Bibliotecología",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "BIBL",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI302",
+            "id": "fpb-c12",
+            "nombre": "Historia del Cusco III",
+            "creditos": 4,
+            "grupoId": "fpb",
+            "prerequisitos": ["fpe-c07"],
+            "abreviatura": "HC III",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI036",
+            "id": "fpb-c13",
+            "nombre": "Archivología",
+            "creditos": 2,
+            "grupoId": "fpb",
+            "abreviatura": "ARCH",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI002",
+            "id": "fpb-c14",
+            "nombre": "Trabajo Social de Campo",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "TSC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI104",
+            "id": "fpb-c15",
+            "nombre": "Historia Oral",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "HO",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI304",
+            "id": "fpe-c23",
+            "nombre": "Heráldica",
+            "creditos": 3,
+            "grupoId": "fpe",
+            "abreviatura": "HER",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI037",
+            "id": "fpe-c24",
+            "nombre": "Museología y Museografía",
+            "creditos": 2,
+            "grupoId": "fpe",
+            "abreviatura": "MUS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI205",
+            "id": "fpb-c16",
+            "nombre": "Historia de la Iglesia en América y el Perú",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "HIAP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI206",
+            "id": "fpb-c17",
+            "nombre": "Historia del Perú Siglo XX",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "HP SXX",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI202",
+            "id": "fpb-c18",
+            "nombre": "Realidad Nacional del Perú",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "RNP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI203",
+            "id": "fpb-c19",
+            "nombre": "Política y Gestión Cultural del Patrimonio",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "PGCP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI305",
+            "id": "fpb-c20",
+            "nombre": "Ideología Andina",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "IA",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI207",
+            "id": "fpb-c21",
+            "nombre": "Historia y Género",
+            "creditos": 3,
+            "grupoId": "fpb",
+            "abreviatura": "H G",
+            "ciclo": 10
+        },
+        {
+            "codigo": "QU602",
+            "id": "fcg-c13",
+            "nombre": "Conservación y Restauración de Documentos",
+            "creditos": 3,
+            "grupoId": "fcg",
+            "abreviatura": "CRD",
+            "ciclo": 10
+        },
+        {
+            "codigo": "HI069",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Preprofesionales I",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "abreviatura": "PPP I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI070",
+            "id": "ppp-c02",
+            "nombre": "Prácticas Preprofesionales II",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PPP II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "HI071",
+            "id": "ppp-c03",
+            "nombre": "Prácticas Preprofesionales III",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c02"],
+            "abreviatura": "PPP III",
+            "ciclo": 10
+        }
+    ]
+}

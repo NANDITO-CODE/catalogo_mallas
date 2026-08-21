@@ -1,0 +1,609 @@
+{
+    "facultad": "Ciencias de la Salud",
+    "id": "psicologia_unsaac_2025",
+    "nombre": "Psicología",
+    "universidad": "UNSAAC",
+    "ciclos": 12,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#E67E22",
+            "minCursos": 11,
+            "minCreditos": 38,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#1A237E",
+            "minCursos": 16,
+            "minCreditos": 56,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 25,
+            "minCreditos": 96,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#5DADE2",
+            "minCursos": 8,
+            "minCreditos": 25,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E74C3C",
+            "minCursos": 2,
+            "minCreditos": 10,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MEG05",
+            "id": "eg-c01",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01",
+            "id": "eg-c02",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DEG01",
+            "id": "eg-c03",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ASG02",
+            "id": "eg-c04",
+            "nombre": "Realidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "RN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FPG02",
+            "id": "eg-c05",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "EDG01",
+            "id": "eg-c06",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FPG03",
+            "id": "eg-c07",
+            "nombre": "Desarrollo Personal y Social",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "DPS",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FPG01",
+            "id": "ee-c01",
+            "nombre": "Psicología General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PS G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03",
+            "id": "eg-c08",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CBG02",
+            "id": "eg-c09",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01",
+            "id": "eg-c10",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01",
+            "id": "eg-c11",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FPG04",
+            "id": "ee-c02",
+            "nombre": "Psicología del Desarrollo I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PS D I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP301",
+            "id": "ee-c03",
+            "nombre": "Entrevista y Observación Psicológica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EOP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP302",
+            "id": "ee-c04",
+            "nombre": "Historia y Sistemas Psicológicos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "HSP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP305",
+            "id": "ee-c05",
+            "nombre": "Psicología de la Personalidad",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PS P",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP304",
+            "id": "es-c01",
+            "nombre": "Neurociencia",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "NEURO",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP306",
+            "id": "ee-c06",
+            "nombre": "Psicología del Aprendizaje",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PS A",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP303",
+            "id": "ee-c07",
+            "nombre": "Psicología del Desarrollo II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c02"],
+            "abreviatura": "PS D II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP401",
+            "id": "ee-c08",
+            "nombre": "Psicología de la Motivación y la Comunicación",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PS MC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP402",
+            "id": "ee-c09",
+            "nombre": "Psicología Social",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PS S",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MH403",
+            "id": "ee-c10",
+            "nombre": "Neurofisiología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "NEOF",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP404",
+            "id": "ee-c11",
+            "nombre": "Psicología de los Procesos Cognitivos y Afectivos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PS PCA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP406",
+            "id": "aex-c01",
+            "nombre": "Psicología de la Innovación y el Emprendimiento",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "PS IE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP407",
+            "id": "aex-c02",
+            "nombre": "Psicología de la Actividad Física y del Deporte",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "PS AFD",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP501",
+            "id": "ee-c12",
+            "nombre": "Psicología de la Familia",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PS FAM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP506",
+            "id": "ee-c13",
+            "nombre": "Psicología del Trabajo y las Organizaciones",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PS TO",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP502",
+            "id": "es-c02",
+            "nombre": "Psicología de la Sexualidad",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PS SX",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP503",
+            "id": "ee-c14",
+            "nombre": "Pruebas Psicométricas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PR PS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP504",
+            "id": "es-c03",
+            "nombre": "Psicología Experimental",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PS EXP",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP505",
+            "id": "aex-c03",
+            "nombre": "Psicopatología I",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "PS PAT I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP601",
+            "id": "ee-c15",
+            "nombre": "Neuropsicología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["es-c01"],
+            "abreviatura": "NEUROP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP602",
+            "id": "ee-c16",
+            "nombre": "Pruebas Proyectivas",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PR PROY",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP604",
+            "id": "es-c04",
+            "nombre": "Construcción de Instrumentos Psicológicos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CIP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP606",
+            "id": "aex-c04",
+            "nombre": "Psicología Ambiental",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "PS AMB",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP607",
+            "id": "aex-c05",
+            "nombre": "Psicología de los Grupos y Animación Socio Cultural",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "PS GASC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FP701",
+            "id": "es-c05",
+            "nombre": "Metodología de la Investigación Cualitativa",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MIC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP702",
+            "id": "es-c06",
+            "nombre": "Evaluación, Diagnóstico e Informe Psicológico",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EDIP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP703",
+            "id": "es-c07",
+            "nombre": "Detección e Identificación de Necesidades",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DIN",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP704",
+            "id": "es-c08",
+            "nombre": "Abordaje e Intervención Psicoeducativa",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "AIP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP706",
+            "id": "aex-c06",
+            "nombre": "Orientación y Consejería Psicológica",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "OCP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP707",
+            "id": "aex-c07",
+            "nombre": "Evaluación e Intervención Temprana",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "EIT",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP801",
+            "id": "es-c09",
+            "nombre": "Metodología de la Investigación Cuantitativa",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MIC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP802",
+            "id": "es-c10",
+            "nombre": "Psicología de la Violencia",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PS V",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP806",
+            "id": "es-c11",
+            "nombre": "Psicología Clínica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PS C",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP805",
+            "id": "es-c12",
+            "nombre": "Psicopatología II",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["aex-c03"],
+            "abreviatura": "PS PAT II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP804",
+            "id": "es-c13",
+            "nombre": "Psicoterapia I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["aex-c03"],
+            "abreviatura": "PSICO I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP901",
+            "id": "es-c14",
+            "nombre": "Seminario de Tesis I",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c09"],
+            "abreviatura": "SEM TES I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP902",
+            "id": "es-c15",
+            "nombre": "Psicología Jurídica y Forense",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PS JF",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP903",
+            "id": "es-c16",
+            "nombre": "Psicología de la Salud",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PS S",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP904",
+            "id": "es-c17",
+            "nombre": "Psicoterapia II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c13"],
+            "abreviatura": "PSICO II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP905",
+            "id": "es-c18",
+            "nombre": "Deontología Profesional del Psicólogo",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DEON",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP906",
+            "id": "es-c19",
+            "nombre": "Evaluación de la Calidad",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EV CAL",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP1001",
+            "id": "es-c20",
+            "nombre": "Seminario de Tesis II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c14"],
+            "abreviatura": "SEM TES II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FP1002",
+            "id": "es-c21",
+            "nombre": "Intervención en el Comportamiento Delictivo",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ICD",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FP1003",
+            "id": "es-c22",
+            "nombre": "Psicología del Consumidor y del Marketing",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PS CM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FP1004",
+            "id": "es-c23",
+            "nombre": "Psicofarmacología",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PSF",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FP1005",
+            "id": "es-c24",
+            "nombre": "Gestión y Sistemas de Atención en Salud Mental",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GSASM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FP1006",
+            "id": "es-c25",
+            "nombre": "Taller de Gestión Organizacional",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TGO",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FP1101",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Pre Profesionales I",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "abreviatura": "PPP I",
+            "ciclo": 11
+        },
+        {
+            "codigo": "FP1201",
+            "id": "ppp-c02",
+            "nombre": "Prácticas Pre Profesionales II",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PPP II",
+            "ciclo": 12
+        }
+    ]
+}

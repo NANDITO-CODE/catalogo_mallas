@@ -1,0 +1,680 @@
+{
+    "facultad": "Ciencias de la Salud",
+    "id": "obstetricia_andahuaylas_unsaac_2025",
+    "nombre": "Obstetricia (Andahuaylas)",
+    "universidad": "UNSAAC",
+    "ciclos": 11,
+    "planAnio": 2025,
+    "filial": "Andahuaylas",
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F39C12",
+            "minCursos": 12,
+            "minCreditos": 44,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 12,
+            "minCreditos": 44,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 32,
+            "minCreditos": 110,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E91E63",
+            "minCursos": 3,
+            "minCreditos": 10,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E74C3C",
+            "minCursos": 3,
+            "minCreditos": 40,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "CBG02AOS",
+            "id": "eg-c01",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AOS",
+            "id": "eg-c02",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LCG01AOS",
+            "id": "eg-c03",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG05AOS",
+            "id": "eg-c04",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG01AOS",
+            "id": "eg-c05",
+            "nombre": "Biología Celular y Molecular",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BCM",
+            "ciclo": 1
+        },
+        {
+            "codigo": "OSG01AOS",
+            "id": "eg-c06",
+            "nombre": "Introducción a la Obstetricia",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "INT OBS",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG06AOS",
+            "id": "eg-c07",
+            "nombre": "Bioestadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BIOEST",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FIG02AOS",
+            "id": "eg-c08",
+            "nombre": "Biofísica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BIF",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FPG01AOS",
+            "id": "eg-c09",
+            "nombre": "Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01AOS",
+            "id": "eg-c10",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QUG02AOS",
+            "id": "eg-c11",
+            "nombre": "Química I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QUI I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "OSG02AOS",
+            "id": "eg-c12",
+            "nombre": "Anatomía Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "ANAT",
+            "ciclo": 2
+        },
+        {
+            "codigo": "OS208AOS",
+            "id": "ee-c01",
+            "nombre": "Anatomía Especializada",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c12"],
+            "abreviatura": "ANAT ESP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OS203AOS",
+            "id": "ee-c02",
+            "nombre": "Bioquímica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "BQ",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EN207AOS",
+            "id": "ee-c03",
+            "nombre": "Enfermería I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ENF I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OS206AOS",
+            "id": "ee-c04",
+            "nombre": "Fisiología Humana",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c12"],
+            "abreviatura": "FIS H",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OS200AOS",
+            "id": "ee-c05",
+            "nombre": "Salud Ambiental y Ocupacional",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "SAO",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OS312AOS",
+            "id": "ee-c06",
+            "nombre": "Educación para la Salud",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EPS",
+            "ciclo": 3
+        },
+        {
+            "codigo": "OSEP02BOS",
+            "id": "ee-c07",
+            "nombre": "Propedéutica Especializada",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "PROP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OSEP06BOS",
+            "id": "ee-c08",
+            "nombre": "Nutrición y Dietética en Salud Reproductiva",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "NUT",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EN311AOS",
+            "id": "ee-c09",
+            "nombre": "Enfermería II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c03"],
+            "abreviatura": "ENF II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OS314AOS",
+            "id": "ee-c10",
+            "nombre": "Fisiopatología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "FP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OS311AOS",
+            "id": "ee-c11",
+            "nombre": "Microbiología y Parasitología Médica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MIC PAR",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OS310BOS",
+            "id": "ee-c12",
+            "nombre": "Semiología General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "SEM G",
+            "ciclo": 4
+        },
+        {
+            "codigo": "OSEP04BOS",
+            "id": "es-c01",
+            "nombre": "Ética y Deontología Obstétrica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ET OBS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OSEP10BOS",
+            "id": "es-c02",
+            "nombre": "Embriología y Genética",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "EMB GEN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OSEXC01BOS",
+            "id": "aex-c01",
+            "nombre": "Oratoria y Liderazgo",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "OR L",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OSEP11BOS",
+            "id": "es-c03",
+            "nombre": "Farmacología General",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "FARM G",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OSEP12BOS",
+            "id": "es-c04",
+            "nombre": "Metodología de Investigación",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MET INV",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OSEP05BOS",
+            "id": "es-c05",
+            "nombre": "Semiología Obstétrica",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c12"],
+            "abreviatura": "SEM OBS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "OSEP13BOS",
+            "id": "es-c06",
+            "nombre": "Salud Pública en Obstetricia",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SP OBS",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OSEP14BOS",
+            "id": "es-c07",
+            "nombre": "Epidemiología General y Aplicada",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EPID",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OS506BOS",
+            "id": "aex-c02",
+            "nombre": "Medicina Interna",
+            "creditos": 4,
+            "grupoId": "aex",
+            "abreviatura": "MED INT",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OSEXC02BOS",
+            "id": "aex-c03",
+            "nombre": "Computación",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "COMP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OSEP07BOS",
+            "id": "es-c08",
+            "nombre": "Farmacología Aplicada",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c03"],
+            "abreviatura": "FARM A",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OSEP08BOS",
+            "id": "es-c09",
+            "nombre": "Obstetricia I",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["es-c05"],
+            "abreviatura": "OBS I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "OSEP15BOS",
+            "id": "es-c10",
+            "nombre": "Seminario de Tesis I",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c04"],
+            "abreviatura": "SEM TES I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OSEP09BOS",
+            "id": "es-c11",
+            "nombre": "Cirugía Menor y Anestesiología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CMA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OSE510BOS",
+            "id": "es-c12",
+            "nombre": "Obstetricia II",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["es-c09"],
+            "abreviatura": "OBS II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OSE511BOS",
+            "id": "es-c13",
+            "nombre": "Psicoprofilaxis Obst. y Estimulación Prenatal",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c09"],
+            "abreviatura": "PSICOP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OSEP12BOS",
+            "id": "es-c14",
+            "nombre": "Salud Familiar y Obstetricia Comunitaria I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SFO I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OSE516BOS",
+            "id": "es-c15",
+            "nombre": "Urgencias y Emergencias en Salud",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "UES",
+            "ciclo": 7
+        },
+        {
+            "codigo": "OS517BOS",
+            "id": "es-c16",
+            "nombre": "Gerencia en Salud",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GER SAL",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OS513BOS",
+            "id": "es-c17",
+            "nombre": "Salud Mental y Psiquiátrica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SMP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OSE513BOS",
+            "id": "es-c18",
+            "nombre": "Obstetricia Patología",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["es-c12"],
+            "abreviatura": "OBS PAT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OSE515BOS",
+            "id": "es-c19",
+            "nombre": "Medicina Intercultural",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MED INT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OSE516BOS",
+            "id": "es-c20",
+            "nombre": "Salud Familiar y Obstetricia Comunitaria II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c14"],
+            "abreviatura": "SFO II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OSE518BOS",
+            "id": "es-c21",
+            "nombre": "Seminario de Tesis II",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c10"],
+            "abreviatura": "SEM TES II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "OSES17BOS",
+            "id": "es-c22",
+            "nombre": "Monitoreo Electrónico Fetal",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c18"],
+            "abreviatura": "MEF",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OSES18BOS",
+            "id": "es-c23",
+            "nombre": "Diagnóstico por Imagen en Obstetricia",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DIO",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OSE519BOS",
+            "id": "es-c24",
+            "nombre": "Obstetricia Forense",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "OBS FOR",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OSE525BOS",
+            "id": "es-c25",
+            "nombre": "Medicina Legal y Climaterio",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MLC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OSES20BOS",
+            "id": "es-c26",
+            "nombre": "Salud Sexual y Sexualidad Humana",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SSSH",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OSE521BOS",
+            "id": "es-c27",
+            "nombre": "Salud Materno Infantil",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SMI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OSE519BOS",
+            "id": "es-c28",
+            "nombre": "Marketing y Proyectos en Salud",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "MPS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OSE519BOS",
+            "id": "es-c29",
+            "nombre": "Salud Reproductiva y Planificación Familiar",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SRPF",
+            "ciclo": 9
+        },
+        {
+            "codigo": "OSES20BOS",
+            "id": "es-c30",
+            "nombre": "Cuidados Especiales Obstétricos",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c18"],
+            "abreviatura": "CEO",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OSES24BOS",
+            "id": "es-c31",
+            "nombre": "Emergencias Obstétricas",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c18"],
+            "abreviatura": "EMER OBS",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OSES25BOS",
+            "id": "es-c32",
+            "nombre": "Cuidados del Recién Nacido",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CRN",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OSES26BOS",
+            "id": "es-c33",
+            "nombre": "Ginecología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GIN",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OSES27BOS",
+            "id": "es-c34",
+            "nombre": "Obstetricia Clínica",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c18"],
+            "abreviatura": "OBS CLIN",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OSES28BOS",
+            "id": "es-c35",
+            "nombre": "Salud del Escolar y Adolescente",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SEA",
+            "ciclo": 10
+        },
+        {
+            "codigo": "OSES20BOS",
+            "id": "es-c36",
+            "nombre": "Investigación Científica I",
+            "creditos": 2,
+            "grupoId": "es",
+            "prerequisitos": ["es-c21"],
+            "abreviatura": "IC I",
+            "ciclo": 11
+        },
+        {
+            "codigo": "OSES21BOS",
+            "id": "es-c37",
+            "nombre": "Investigación Científica II",
+            "creditos": 2,
+            "grupoId": "es",
+            "prerequisitos": ["es-c36"],
+            "abreviatura": "IC II",
+            "ciclo": 12
+        },
+        {
+            "codigo": "OSPPP01BOS",
+            "id": "ppp-c01",
+            "nombre": "Internado Hospitalario I",
+            "creditos": 20,
+            "grupoId": "ppp",
+            "abreviatura": "IH I",
+            "ciclo": 11
+        },
+        {
+            "codigo": "OSPPP02BOS",
+            "id": "ppp-c02",
+            "nombre": "Internado Hospitalario II",
+            "creditos": 10,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "IH II",
+            "ciclo": 12
+        },
+        {
+            "codigo": "OSPPP03BOS",
+            "id": "ppp-c03",
+            "nombre": "Internado Extrahospitalario",
+            "creditos": 10,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c02"],
+            "abreviatura": "IEH",
+            "ciclo": 12
+        }
+    ]
+}

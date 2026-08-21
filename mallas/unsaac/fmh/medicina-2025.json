@@ -1,0 +1,693 @@
+{
+    "facultad": "Medicina Humana",
+    "id": "medicina_unsaac_2025",
+    "nombre": "Medicina Humana",
+    "universidad": "UNSAAC",
+    "ciclos": 14,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "cg",
+            "nombre": "Cursos Generales",
+            "color": "#5DADE2",
+            "minCursos": 12,
+            "minCreditos": 40,
+            "abreviatura": "CG"
+        },
+        {
+            "id": "ce",
+            "nombre": "Cursos Específicos",
+            "color": "#F1C40F",
+            "minCursos": 22,
+            "minCreditos": 95,
+            "abreviatura": "CE"
+        },
+        {
+            "id": "es",
+            "nombre": "Cursos de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 38,
+            "minCreditos": 165,
+            "abreviatura": "ES"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MH101",
+            "id": "cg-c01",
+            "nombre": "Matemática",
+            "creditos": 3,
+            "grupoId": "cg",
+            "abreviatura": "MAT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MH102",
+            "id": "cg-c02",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 3,
+            "grupoId": "cg",
+            "abreviatura": "LCH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MH103",
+            "id": "cg-c03",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "cg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MH104",
+            "id": "cg-c04",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "cg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MH105",
+            "id": "cg-c05",
+            "nombre": "Biología Celular y Molecular",
+            "creditos": 4,
+            "grupoId": "cg",
+            "abreviatura": "BCM",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MH106",
+            "id": "cg-c06",
+            "nombre": "Análisis de la Situación de la Salud",
+            "creditos": 4,
+            "grupoId": "cg",
+            "abreviatura": "ASS",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MH201",
+            "id": "cg-c07",
+            "nombre": "Bioestadística General",
+            "creditos": 3,
+            "grupoId": "cg",
+            "abreviatura": "BG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MH202",
+            "id": "cg-c08",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "cg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MH203",
+            "id": "cg-c09",
+            "nombre": "Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "cg",
+            "abreviatura": "HS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MH204",
+            "id": "cg-c10",
+            "nombre": "Sociología Médica",
+            "creditos": 3,
+            "grupoId": "cg",
+            "abreviatura": "SM",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MH205",
+            "id": "cg-c11",
+            "nombre": "Química",
+            "creditos": 4,
+            "grupoId": "cg",
+            "abreviatura": "QUI",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MH206",
+            "id": "cg-c12",
+            "nombre": "Biofísica",
+            "creditos": 4,
+            "grupoId": "cg",
+            "abreviatura": "BF",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MH301",
+            "id": "ce-c01",
+            "nombre": "Anatomía Humana",
+            "creditos": 5,
+            "grupoId": "ce",
+            "abreviatura": "AH",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MH302",
+            "id": "ce-c02",
+            "nombre": "Histología Humana",
+            "creditos": 4,
+            "grupoId": "ce",
+            "abreviatura": "HH",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MH303",
+            "id": "ce-c03",
+            "nombre": "Embriología",
+            "creditos": 3,
+            "grupoId": "ce",
+            "abreviatura": "EMB",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MH304",
+            "id": "ce-c04",
+            "nombre": "Instrucción Básica Médica",
+            "creditos": 3,
+            "grupoId": "ce",
+            "abreviatura": "IBM",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MH305",
+            "id": "ce-c05",
+            "nombre": "Idioma Extranjero",
+            "creditos": 2,
+            "grupoId": "ce",
+            "abreviatura": "IE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MH401",
+            "id": "ce-c06",
+            "nombre": "Fisiología Humana",
+            "creditos": 5,
+            "grupoId": "ce",
+            "abreviatura": "FH",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MH402",
+            "id": "ce-c07",
+            "nombre": "Bioquímica",
+            "creditos": 4,
+            "grupoId": "ce",
+            "abreviatura": "BQ",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MH403",
+            "id": "ce-c08",
+            "nombre": "Microbiología",
+            "creditos": 4,
+            "grupoId": "ce",
+            "abreviatura": "MIC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MH404",
+            "id": "ce-c09",
+            "nombre": "Parasitología",
+            "creditos": 4,
+            "grupoId": "ce",
+            "abreviatura": "PAR",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MH405",
+            "id": "ce-c10",
+            "nombre": "Epidemiología",
+            "creditos": 4,
+            "grupoId": "ce",
+            "abreviatura": "EPI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MH501",
+            "id": "es-c01",
+            "nombre": "Semiología, Fisiopatología y Clínica Neurológica",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "SFCN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MH502",
+            "id": "es-c02",
+            "nombre": "Semiología, Fisiopatología y Clínica Endocrino",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "SFCE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MH503",
+            "id": "es-c03",
+            "nombre": "Semiología, Fisiopatología y Clínica Locomotor",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "SFCL",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MH504",
+            "id": "ce-c11",
+            "nombre": "Psicología Médica",
+            "creditos": 3,
+            "grupoId": "ce",
+            "abreviatura": "PM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MH505",
+            "id": "ce-c12",
+            "nombre": "Farmacología",
+            "creditos": 4,
+            "grupoId": "ce",
+            "abreviatura": "FAR",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MH601",
+            "id": "es-c04",
+            "nombre": "Semiología, Fisiopatología y Clínica Digestiva",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "SFCD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MH602",
+            "id": "es-c05",
+            "nombre": "Semiología, Fisiopatología y Clínica Cardiología",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "SFCC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MH603",
+            "id": "es-c06",
+            "nombre": "Semiología, Fisiopatología y Clínica Hematología e Inmunología",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "SFCHI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MH604",
+            "id": "es-c07",
+            "nombre": "Salud e Interculturalidad",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MH605",
+            "id": "ce-c13",
+            "nombre": "Metodología de la Investigación",
+            "creditos": 3,
+            "grupoId": "ce",
+            "abreviatura": "MI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MH701",
+            "id": "es-c08",
+            "nombre": "Semiología, Fisiopatología y Clínica Renal",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "SFCR",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MH702",
+            "id": "es-c09",
+            "nombre": "Semiología, Fisiopatología y Clínica Respiratoria",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "SFCRE",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MH703",
+            "id": "es-c10",
+            "nombre": "Diagnóstico por Imágenes",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MH704",
+            "id": "es-c11",
+            "nombre": "Laboratorio Clínico",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "LC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MH705",
+            "id": "ce-c14",
+            "nombre": "Farmacología (Básica)",
+            "creditos": 3,
+            "grupoId": "ce",
+            "abreviatura": "FB",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MH801",
+            "id": "es-c12",
+            "nombre": "Semiología, Fisiopatología y Clínica Dermatológica",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "SFCD",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MH802",
+            "id": "es-c13",
+            "nombre": "Psicopatología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PSI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MH803",
+            "id": "es-c14",
+            "nombre": "APS 2: Rotación Clínica II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "APS2",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MH804",
+            "id": "es-c15",
+            "nombre": "Medicina Física y Rehabilitación",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MFR",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MH805",
+            "id": "es-c16",
+            "nombre": "Fundamentos de Atención Primaria de la Salud",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "FAPS",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MH901",
+            "id": "es-c17",
+            "nombre": "Ginecología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GIN",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MH902",
+            "id": "es-c18",
+            "nombre": "Obstetricia",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "OBS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MH903",
+            "id": "es-c19",
+            "nombre": "Geriatría",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GER",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MH904",
+            "id": "es-c20",
+            "nombre": "Ética Médica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EM",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MH905",
+            "id": "es-c21",
+            "nombre": "Salud e Interculturalidad",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MH906",
+            "id": "es-c22",
+            "nombre": "APS 1: Rotación Clínica I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "APS1",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MH1001",
+            "id": "es-c23",
+            "nombre": "Pediatría",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "PED",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MH1002",
+            "id": "es-c24",
+            "nombre": "Cultura y Deporte",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "CD",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MH1003",
+            "id": "es-c25",
+            "nombre": "Gestión de los Servicios de Salud",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GSS",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MH1004",
+            "id": "es-c26",
+            "nombre": "APS 2: Rotación Clínica Sanitaria",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "APS2S",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MH1005",
+            "id": "es-c27",
+            "nombre": "Ética y Legislación",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EL",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MH1006",
+            "id": "es-c28",
+            "nombre": "Técnicas Operatorias",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TO",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MH1101",
+            "id": "es-c29",
+            "nombre": "Cirugía de Abdomen",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CA",
+            "ciclo": 11
+        },
+        {
+            "codigo": "MH1102",
+            "id": "es-c30",
+            "nombre": "Cirugía de Especialidades",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CE",
+            "ciclo": 11
+        },
+        {
+            "codigo": "MH1103",
+            "id": "es-c31",
+            "nombre": "Diseño de Tesis I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DT I",
+            "ciclo": 11
+        },
+        {
+            "codigo": "MH1104",
+            "id": "es-c32",
+            "nombre": "Medicina Quirúrgicas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MQ",
+            "ciclo": 11
+        },
+        {
+            "codigo": "MH1105",
+            "id": "es-c33",
+            "nombre": "Emergencias Médicas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EM",
+            "ciclo": 11
+        },
+        {
+            "codigo": "MH1106",
+            "id": "es-c34",
+            "nombre": "Fundamentos de Atención Primaria de la Salud",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "FAPS",
+            "ciclo": 11
+        },
+        {
+            "codigo": "MH1201",
+            "id": "es-c35",
+            "nombre": "Internado Rural",
+            "creditos": 12,
+            "grupoId": "es",
+            "abreviatura": "IR",
+            "ciclo": 12
+        },
+        {
+            "codigo": "MH1202",
+            "id": "es-c36",
+            "nombre": "Psiquiatría",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PSI",
+            "ciclo": 12
+        },
+        {
+            "codigo": "MH1203",
+            "id": "es-c37",
+            "nombre": "Patología General",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PG",
+            "ciclo": 12
+        },
+        {
+            "codigo": "MH1204",
+            "id": "es-c38",
+            "nombre": "Medicina Tradicional",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MT",
+            "ciclo": 12
+        },
+        {
+            "codigo": "MH1205",
+            "id": "es-c39",
+            "nombre": "Nutrición Médica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "NM",
+            "ciclo": 12
+        },
+        {
+            "codigo": "MH1301",
+            "id": "es-c40",
+            "nombre": "Internado de Cirugía",
+            "creditos": 14,
+            "grupoId": "es",
+            "abreviatura": "IC",
+            "ciclo": 13
+        },
+        {
+            "codigo": "MH1302",
+            "id": "es-c41",
+            "nombre": "Medicina Legal",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ML",
+            "ciclo": 13
+        },
+        {
+            "codigo": "MH1303",
+            "id": "es-c42",
+            "nombre": "Anestesia",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ANE",
+            "ciclo": 13
+        },
+        {
+            "codigo": "MH1304",
+            "id": "es-c43",
+            "nombre": "Medicina Materno Infantil",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MMI",
+            "ciclo": 13
+        },
+        {
+            "codigo": "MH1401",
+            "id": "es-c44",
+            "nombre": "Internado de Pediatría",
+            "creditos": 14,
+            "grupoId": "es",
+            "abreviatura": "IP",
+            "ciclo": 14
+        },
+        {
+            "codigo": "MH1402",
+            "id": "es-c45",
+            "nombre": "Internado de Gineco Obstetricia",
+            "creditos": 14,
+            "grupoId": "es",
+            "abreviatura": "IGO",
+            "ciclo": 14
+        },
+        {
+            "codigo": "MH1403",
+            "id": "es-c46",
+            "nombre": "Salud Ambiental y Desastres",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SAD",
+            "ciclo": 14
+        },
+        {
+            "codigo": "MH1404",
+            "id": "es-c47",
+            "nombre": "Informática y Medicina Basada en Evidencias",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IMBE",
+            "ciclo": 14
+        }
+    ]
+}

@@ -1,0 +1,553 @@
+{
+    "facultad": "Ingeniería de Procesos",
+    "id": "ing_agroindustrial_unsaac_2025",
+    "nombre": "Ingeniería Agroindustrial",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 6,
+            "minCreditos": 22,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 9,
+            "minCreditos": 35,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 26,
+            "minCreditos": 98,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "ac",
+            "nombre": "Actividades Extra Curriculares",
+            "color": "#E67E22",
+            "minCursos": 2,
+            "minCreditos": 6,
+            "abreviatura": "AC"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#C0392B",
+            "minCursos": 1,
+            "minCreditos": 5,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "FIG01AIAA",
+            "id": "eg-c01",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FI601AIAA",
+            "id": "eg-c02",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEGO1AIAA",
+            "id": "eg-c03",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CAL I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEGO2AIAA",
+            "id": "eg-c04",
+            "nombre": "Álgebra y Geometría Analítica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "AGA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG01AIAA",
+            "id": "eg-c05",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AIAA",
+            "id": "eg-c06",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IFG01AIAA",
+            "id": "ee-c01",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI60S",
+            "id": "eg-c07",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEGO3AIAA",
+            "id": "eg-c08",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "prerequisitos": ["eg-c03"],
+            "abreviatura": "CAL II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03AIAAb",
+            "id": "eg-c09",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IAG02AIAA",
+            "id": "eg-c10",
+            "nombre": "Dibujo de Ingeniería Agroindustrial",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "DIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01AIAA",
+            "id": "eg-c11",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IA21IAA",
+            "id": "ee-c02",
+            "nombre": "Investigación Operativa",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "IO",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IA21IAAb",
+            "id": "ee-c03",
+            "nombre": "Electrotecnia Agroindustrial",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MEGO4AIAA",
+            "id": "ee-c04",
+            "nombre": "Cálculo III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c08"],
+            "abreviatura": "CAL III",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CEX02AIAA",
+            "id": "ee-c05",
+            "nombre": "Microbiología Agroindustrial",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MAI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IAG0AAIAA",
+            "id": "ee-c06",
+            "nombre": "Química Orgánica Agroindustrial",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "QOA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IAGOBOAIAA",
+            "id": "ac-c01",
+            "nombre": "Introducción a la Ingeniería Agroindustrial",
+            "creditos": 3,
+            "grupoId": "ac",
+            "abreviatura": "IIA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IA23IAA",
+            "id": "ee-c07",
+            "nombre": "Control y Automatización de Procesos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "CAP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IA22IAA",
+            "id": "ee-c08",
+            "nombre": "Ingeniería de la Post Cosecha",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "IPC",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IAIABAA",
+            "id": "es-c01",
+            "nombre": "Tratamiento de Agua para Consumo Humano",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TACH",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IA2OAAIAA",
+            "id": "es-c02",
+            "nombre": "Termodinámica Agroindustrial",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TAI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "QU203AIAA",
+            "id": "ee-c09",
+            "nombre": "Fisicoquímica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FQ",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IA22IAAb",
+            "id": "es-c03",
+            "nombre": "Toxicología Agroindustrial",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IA24AIAA",
+            "id": "es-c04",
+            "nombre": "Seguridad e Higiene Industrial",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SHI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IAIABAAb",
+            "id": "es-c05",
+            "nombre": "Alimentación y Nutrición Humana",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ANH",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IA20IAA",
+            "id": "es-c06",
+            "nombre": "Balance de Materia y Energía",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "BME",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IA2IAA",
+            "id": "es-c07",
+            "nombre": "Máquinas y Equipos Agroindustriales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MEA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IAGOOAIAAb",
+            "id": "ac-c02",
+            "nombre": "Actividades Extracurriculares II",
+            "creditos": 3,
+            "grupoId": "ac",
+            "abreviatura": "AE II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IA2IAAb",
+            "id": "es-c08",
+            "nombre": "Métodos de Análisis Agroindustrial",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MAA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "IA2OAAIAAb",
+            "id": "es-c09",
+            "nombre": "Ingeniería de Costos y Presupuestos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ICP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IA2SAA",
+            "id": "es-c10",
+            "nombre": "Control de Calidad de Productos Agroindustriales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CCPA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IA2SAAb",
+            "id": "es-c11",
+            "nombre": "Análisis y Diseño de Procesos Agroindustriales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ADPA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IA2SAAc",
+            "id": "es-c12",
+            "nombre": "Ingeniería de Procesos Agroindustriales I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IPA I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IA2SAAAd",
+            "id": "es-c13",
+            "nombre": "Administración de Recursos Humanos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ARH",
+            "ciclo": 6
+        },
+        {
+            "codigo": "EL601",
+            "id": "es-c14",
+            "nombre": "Electivo II",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EL II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "IA2SAAe",
+            "id": "es-c15",
+            "nombre": "Ingeniería Farmacéutica Agroindustrial",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IFA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IA2IAAc",
+            "id": "es-c16",
+            "nombre": "Empaque y Conservación de Productos Agroindustriales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ECPA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IA2SAAf",
+            "id": "es-c17",
+            "nombre": "Ingeniería de Procesos Agroindustriales II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c12"],
+            "abreviatura": "IPA II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IA2IAA",
+            "id": "es-c18",
+            "nombre": "Seguridad Alimentaria y de Calidad I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SAC I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "EL701",
+            "id": "es-c19",
+            "nombre": "Electivo II",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EL II-2",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IA2IAAb",
+            "id": "es-c20",
+            "nombre": "Sistema de Gestión de la Calidad I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SGC I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IA2SAAg",
+            "id": "es-c21",
+            "nombre": "Ingeniería de Procesos Agroindustriales III",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["es-c17"],
+            "abreviatura": "IPA III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IA2SAAh",
+            "id": "es-c22",
+            "nombre": "Emprendimiento e Innovación Agroindustrial",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EIA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IA2IAAad",
+            "id": "es-c23",
+            "nombre": "Ingeniería de Procesos Agroindustriales IV",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c21"],
+            "abreviatura": "IPA IV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "EL801",
+            "id": "es-c24",
+            "nombre": "Electivo III",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EL III",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IA2IAAe",
+            "id": "es-c25",
+            "nombre": "Sistema de Gestión de la Calidad II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c20"],
+            "abreviatura": "SGC II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IA2IAAf",
+            "id": "es-c26",
+            "nombre": "Diseño y Análisis de Experimentos Agroindustrial",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DAEA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IA2IAAg",
+            "id": "es-c27",
+            "nombre": "Diseño de Plantas Agroindustriales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DPA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IA2IAAh",
+            "id": "es-c28",
+            "nombre": "Formulación y Evaluación de Proyectos Agroindustriales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FEPA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IA2IAAi",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Preprofesionales II",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "abreviatura": "PPP II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EL901",
+            "id": "es-c29",
+            "nombre": "Electivo IV",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EL IV",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IA2IAAj",
+            "id": "es-c30",
+            "nombre": "Metodología de la Investigación II",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MI II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IA2IAAk",
+            "id": "es-c31",
+            "nombre": "Trabajo de Investigación II",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TI II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IA2IAA",
+            "id": "ppp-c02",
+            "nombre": "Prácticas Preprofesionales III",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "abreviatura": "PPP III",
+            "ciclo": 10
+        }
+    ]
+}

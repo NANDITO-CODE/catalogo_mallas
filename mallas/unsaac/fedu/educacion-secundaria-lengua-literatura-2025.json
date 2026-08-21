@@ -1,0 +1,618 @@
+{
+    "facultad": "Educación",
+    "id": "educacion_secundaria_lengua_literatura_unsaac_2025",
+    "nombre": "Educación Secundaria Especialidad Lengua y Literatura",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "ocg",
+            "nombre": "Obligatorias de Cultura General",
+            "color": "#F1C40F",
+            "minCursos": 10,
+            "minCreditos": 29,
+            "abreviatura": "OCG"
+        },
+        {
+            "id": "acc",
+            "nombre": "Actividades Co-curriculares",
+            "color": "#F39C12",
+            "minCursos": 5,
+            "minCreditos": 10,
+            "abreviatura": "ACC"
+        },
+        {
+            "id": "oe",
+            "nombre": "Obligatorias de Especialidad",
+            "color": "#5DADE2",
+            "minCursos": 41,
+            "minCreditos": 140,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#27AE60",
+            "minCursos": 5,
+            "minCreditos": 21,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "CB102",
+            "id": "ocg-c01",
+            "nombre": "Biología General",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "BG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP501",
+            "id": "ocg-c02",
+            "nombre": "Psicología General",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "PG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC102",
+            "id": "ocg-c03",
+            "nombre": "Lengua Castellana",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "LC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME101",
+            "id": "ocg-c04",
+            "nombre": "Matemática Básica I",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "MB I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE101",
+            "id": "ocg-c05",
+            "nombre": "Constitución Política y DD.HH.",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "CP DDHH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IF501",
+            "id": "ocg-c06",
+            "nombre": "Computación Básica",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "CB",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED103",
+            "id": "ocg-c07",
+            "nombre": "Metodología del Trabajo Académico",
+            "creditos": 4,
+            "grupoId": "ocg",
+            "abreviatura": "MTA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC112",
+            "id": "ocg-c08",
+            "nombre": "Taller de Comunicación",
+            "creditos": 3,
+            "grupoId": "ocg",
+            "abreviatura": "TALL COM",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP504",
+            "id": "oe-c01",
+            "nombre": "Psicología Evolutiva",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "PE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED210",
+            "id": "oe-c02",
+            "nombre": "Educación y Salud",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EYS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED203",
+            "id": "oe-c03",
+            "nombre": "Corrientes Pedagógicas Contemporáneas",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "CPC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LC158",
+            "id": "oe-c04",
+            "nombre": "Lingüística General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "LING G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LC261",
+            "id": "oe-c05",
+            "nombre": "Teoría y Análisis de Texto Literario",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "TATL",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED101",
+            "id": "ocg-c09",
+            "nombre": "Seminario de Filosofía",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "SF",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED206",
+            "id": "oe-c06",
+            "nombre": "Currículo",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "CURR",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED202",
+            "id": "oe-c07",
+            "nombre": "Psicología del Aprendizaje",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED214",
+            "id": "oe-c08",
+            "nombre": "Educación Intercultural",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EDIN",
+            "ciclo": 3
+        },
+        {
+            "codigo": "LC404",
+            "id": "oe-c09",
+            "nombre": "Lingüística del Quechua",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "LIN QCH",
+            "ciclo": 3
+        },
+        {
+            "codigo": "LC194",
+            "id": "oe-c10",
+            "nombre": "Fonética y Fonología",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "FF",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED204",
+            "id": "oe-c11",
+            "nombre": "Gerencia Educativa I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GE I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED207",
+            "id": "oe-c12",
+            "nombre": "Estrategias Instruccionales",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ESTINS",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED212",
+            "id": "oe-c13",
+            "nombre": "Filosofía Educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED619",
+            "id": "acc-c01",
+            "nombre": "Educación Artística",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "EA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "LC402",
+            "id": "oe-c14",
+            "nombre": "Morfo-Sintaxis I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "MS I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "LC408",
+            "id": "oe-c15",
+            "nombre": "Literatura Latinoamericana I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "LITLA I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "LC406",
+            "id": "oe-c16",
+            "nombre": "Literatura Peruana I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "LITPE I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED211",
+            "id": "oe-c17",
+            "nombre": "Sociología de la Educación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "SE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED205",
+            "id": "oe-c18",
+            "nombre": "Gerencia Educativa II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c11"],
+            "abreviatura": "GE II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED208",
+            "id": "oe-c19",
+            "nombre": "Evaluación Educativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EVAL EDU",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED209",
+            "id": "oe-c20",
+            "nombre": "Educación Ambiental",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EAMB",
+            "ciclo": 5
+        },
+        {
+            "codigo": "LC403",
+            "id": "oe-c21",
+            "nombre": "Morfo-Sintaxis II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c14"],
+            "abreviatura": "MS II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "LC409",
+            "id": "oe-c22",
+            "nombre": "Literatura Latinoamericana II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c15"],
+            "abreviatura": "LITLA II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "LC407",
+            "id": "oe-c23",
+            "nombre": "Literatura Peruana II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c16"],
+            "abreviatura": "LITPE II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED215",
+            "id": "oe-c24",
+            "nombre": "Taller de Tutoría Educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TTE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED216",
+            "id": "oe-c25",
+            "nombre": "Tecnología de la Información y Comunicación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TIC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED530",
+            "id": "ppp-c01",
+            "nombre": "Recursos Didácticos (Lengua y Literatura)",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "RD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AS151",
+            "id": "acc-c02",
+            "nombre": "Folklore y Arte Popular",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "FAP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "LC159",
+            "id": "oe-c26",
+            "nombre": "Lingüística Textual Pragmática",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "LTP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "LC195",
+            "id": "oe-c27",
+            "nombre": "Semántica y Lexicología",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "SL",
+            "ciclo": 6
+        },
+        {
+            "codigo": "LC570",
+            "id": "oe-c28",
+            "nombre": "Etimologías Griegas y Latinas",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EGL",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED531",
+            "id": "ppp-c02",
+            "nombre": "Práctica Pedagógica I (Lengua y Literatura)",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PP I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME652",
+            "id": "oe-c29",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EST GEN",
+            "ciclo": 7
+        },
+        {
+            "codigo": "LC410",
+            "id": "oe-c30",
+            "nombre": "Literatura Universal I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "LITU I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "LC412",
+            "id": "oe-c31",
+            "nombre": "Literatura Española",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "LIT ESP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED371",
+            "id": "oe-c32",
+            "nombre": "Psico-Sociolingüística",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c04"],
+            "abreviatura": "PSL",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED217",
+            "id": "oe-c33",
+            "nombre": "Historia de la Educación Peruana",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "HEP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED104",
+            "id": "oe-c34",
+            "nombre": "Investigación Educativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "IE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED532",
+            "id": "ppp-c03",
+            "nombre": "Práctica Pedagógica II (Lengua y Literatura)",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c02"],
+            "abreviatura": "PP II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED465",
+            "id": "oe-c35",
+            "nombre": "Didáctica de la Lengua Española",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c10", "oe-c21"],
+            "abreviatura": "DLE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED463",
+            "id": "oe-c36",
+            "nombre": "Didáctica de la Literatura",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c15", "oe-c22"],
+            "abreviatura": "DLIT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED466",
+            "id": "oe-c37",
+            "nombre": "Didáctica de la Enseñanza",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c06"],
+            "abreviatura": "DDT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED618",
+            "id": "acc-c03",
+            "nombre": "Educación Física y Deportes",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "EFD",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED533",
+            "id": "ppp-c04",
+            "nombre": "Práctica Docente I (Lengua y Literatura)",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c03"],
+            "abreviatura": "PD I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FP165",
+            "id": "acc-c04",
+            "nombre": "Desarrollo Personal",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "DP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "LC411",
+            "id": "oe-c38",
+            "nombre": "Literatura Universal II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c30"],
+            "abreviatura": "LITU II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED464",
+            "id": "oe-c39",
+            "nombre": "Taller de Recursos Didácticos de Comunicación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "TRDC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED470",
+            "id": "oe-c40",
+            "nombre": "Taller de Producción de Textos",
+            "creditos": 3,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c05"],
+            "abreviatura": "TPT",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED105",
+            "id": "ocg-c10",
+            "nombre": "Seminario de Investigación Educativa",
+            "creditos": 2,
+            "grupoId": "ocg",
+            "abreviatura": "SIE",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED468",
+            "id": "oe-c41",
+            "nombre": "Seminario de Investigación en Lengua y Literatura",
+            "creditos": 4,
+            "grupoId": "oe",
+            "prerequisitos": ["oe-c34", "ocg-c10"],
+            "abreviatura": "SILL",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ED534",
+            "id": "ppp-c05",
+            "nombre": "Práctica Docente II (Lengua y Literatura)",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c04"],
+            "abreviatura": "PD II",
+            "ciclo": 10
+        },
+        {
+            "codigo": "TU501",
+            "id": "acc-c05",
+            "nombre": "Educación y Turismo",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "ET",
+            "ciclo": 10
+        }
+    ]
+}

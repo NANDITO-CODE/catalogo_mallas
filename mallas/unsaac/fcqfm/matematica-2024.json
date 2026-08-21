@@ -1,0 +1,608 @@
+{
+    "facultad": "Ciencias Químicas, Físicas y Matemáticas",
+    "id": "matematica_unsaac_2024",
+    "nombre": "Matemática",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2024,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 9,
+            "minCreditos": 31,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#F39C12",
+            "minCursos": 27,
+            "minCreditos": 103,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad (Ciencia de la Computación)",
+            "color": "#27AE60",
+            "minCursos": 12,
+            "minCreditos": 47,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "eee",
+            "nombre": "Electivos de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 3,
+            "minCreditos": 5,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#5DADE2",
+            "minCursos": 3,
+            "minCreditos": 7,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#BDC3C7",
+            "minCursos": 1,
+            "minCreditos": 4,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "MEG01",
+            "id": "eg-c01",
+            "nombre": "Álgebra y Geometría Analítica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "AGA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01",
+            "id": "eg-c02",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HIST",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG01",
+            "id": "eg-c03",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "ECO MA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG01",
+            "id": "eg-c04",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QUI G",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FIG01",
+            "id": "eg-c05",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FIS I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG02",
+            "id": "eg-c06",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CAL I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG06",
+            "id": "ee-c01",
+            "nombre": "Álgebra I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ALG I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01",
+            "id": "eg-c07",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LYC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01",
+            "id": "eg-c08",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03",
+            "id": "ee-c02",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EST G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG05",
+            "id": "ee-c03",
+            "nombre": "Lógica Matemática",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "LOG MAT",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG04",
+            "id": "ee-c04",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c06"],
+            "abreviatura": "CAL II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME501",
+            "id": "ee-c05",
+            "nombre": "Introducción a la Topología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "INT TOP",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME701",
+            "id": "aex-c01",
+            "nombre": "Promoción de la Cultura y el Deporte",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "PCD",
+            "ciclo": 3
+        },
+        {
+            "codigo": "IF501",
+            "id": "ee-c06",
+            "nombre": "Programación I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PROG I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME502",
+            "id": "ee-c07",
+            "nombre": "Estadística Inferencial",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c02"],
+            "abreviatura": "EST INF",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FI501",
+            "id": "ee-c08",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["eg-c05"],
+            "abreviatura": "FIS II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME503",
+            "id": "ee-c09",
+            "nombre": "Cálculo III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "CAL III",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME505",
+            "id": "ee-c10",
+            "nombre": "Álgebra II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c01"],
+            "abreviatura": "ALG II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME506",
+            "id": "ee-c11",
+            "nombre": "Matemática Discreta",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MAT DIS",
+            "ciclo": 4
+        },
+        {
+            "codigo": "IF502",
+            "id": "ee-c12",
+            "nombre": "Programación II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c06"],
+            "abreviatura": "PROG II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME504",
+            "id": "ee-c13",
+            "nombre": "Análisis en la Recta Real",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c09"],
+            "abreviatura": "AN RR",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME507",
+            "id": "ee-c14",
+            "nombre": "Análisis Numérico",
+            "creditos": 3,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "AN NUM",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME508",
+            "id": "ee-c15",
+            "nombre": "Cálculo IV",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c09"],
+            "abreviatura": "CAL IV",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ME509",
+            "id": "ee-c16",
+            "nombre": "Álgebra III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c10"],
+            "abreviatura": "ALG III",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ME510",
+            "id": "es-c01",
+            "nombre": "Innovación en la Didáctica Superior",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IDS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ME511",
+            "id": "ee-c17",
+            "nombre": "Investigación Operativa I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "IO I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ME512",
+            "id": "ee-c18",
+            "nombre": "Análisis en Rn",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c13"],
+            "abreviatura": "AN RN",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ME513",
+            "id": "ee-c19",
+            "nombre": "Ecuaciones Diferenciales Ordinarias",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c04"],
+            "abreviatura": "EDO",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP501",
+            "id": "aex-c02",
+            "nombre": "Ética, Ciencia y Tecnología en la Gestión del Conocimiento",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "ECTGC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ME601",
+            "id": "es-c02",
+            "nombre": "Álgebra Lineal I",
+            "creditos": 3,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c10"],
+            "abreviatura": "AL LIN I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME516",
+            "id": "ee-c20",
+            "nombre": "Análisis en Rn Complejo",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c18"],
+            "abreviatura": "AN RNC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME515",
+            "id": "ee-c21",
+            "nombre": "Topología I",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c05"],
+            "abreviatura": "TOP I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME517",
+            "id": "ee-c22",
+            "nombre": "Ecuaciones Diferenciales Parciales",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c19"],
+            "abreviatura": "EDP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME702",
+            "id": "aex-c03",
+            "nombre": "Responsabilidad Social en el Sector Educativo",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "RSSE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME604",
+            "id": "es-c03",
+            "nombre": "Investigación Operativa II",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c17"],
+            "abreviatura": "IO II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ME514",
+            "id": "ee-c23",
+            "nombre": "Álgebra Lineal II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["es-c02"],
+            "abreviatura": "AL LIN II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME601",
+            "id": "es-c04",
+            "nombre": "Innovación en la Didáctica Superior (Ciencia de la Computación)",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IDS CC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME516",
+            "id": "ee-c24",
+            "nombre": "Teoría de la Medida",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c20"],
+            "abreviatura": "TM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME521",
+            "id": "ee-c25",
+            "nombre": "Análisis Complejo",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c20"],
+            "abreviatura": "AN COM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME520",
+            "id": "ee-c26",
+            "nombre": "Topología II",
+            "creditos": 5,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c21"],
+            "abreviatura": "TOP II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME603",
+            "id": "es-c05",
+            "nombre": "Docencia Superior",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DOC SUP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ME518",
+            "id": "ee-c27",
+            "nombre": "Matemática Aplicada",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MAT APL",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ME519",
+            "id": "ee-c28",
+            "nombre": "Geometría Diferencial",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c25"],
+            "abreviatura": "GEO DIF",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ME523",
+            "id": "ee-c29",
+            "nombre": "Metodología de la Investigación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ME525",
+            "id": "ee-c30",
+            "nombre": "Historia de la Matemática",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "HIST MAT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ME606",
+            "id": "es-c06",
+            "nombre": "Sistemas Dinámicos",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c22"],
+            "abreviatura": "SIS DIN",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP703",
+            "id": "aex-c04",
+            "nombre": "Liderazgo y Oratoria",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "L O",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ME522",
+            "id": "es-c07",
+            "nombre": "Inglés Técnico",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ING TEC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ME602",
+            "id": "es-c08",
+            "nombre": "Topología Diferencial",
+            "creditos": 5,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c26"],
+            "abreviatura": "TOP DIF",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ME524",
+            "id": "es-c09",
+            "nombre": "Seminario de Tesis",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["ee-c29"],
+            "abreviatura": "SEM TES",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ME608",
+            "id": "es-c10",
+            "nombre": "Teoría de Control Óptimo",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TCO",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE01",
+            "id": "eee-c01",
+            "nombre": "Electivo de Especialidad I",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EEE02",
+            "id": "eee-c02",
+            "nombre": "Electivo de Especialidad II",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ME607",
+            "id": "es-c11",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 4,
+            "grupoId": "es",
+            "prerequisitos": ["es-c09"],
+            "abreviatura": "TI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ME801",
+            "id": "ppp-c01",
+            "nombre": "Práctica Pre Profesional",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "abreviatura": "PPP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ME526",
+            "id": "ee-c31",
+            "nombre": "Proyecto Innovador",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PROY INN",
+            "ciclo": 10
+        },
+        {
+            "codigo": "EEE03",
+            "id": "eee-c03",
+            "nombre": "Electivo de Especialidad III",
+            "creditos": 1,
+            "grupoId": "eee",
+            "abreviatura": "EE III",
+            "ciclo": 10
+        }
+    ]
+}

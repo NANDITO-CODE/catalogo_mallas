@@ -1,0 +1,641 @@
+{
+    "facultad": "Administración y Turismo",
+    "id": "administracion_unsaac_2017",
+    "nombre": "Ciencias Administrativas",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 12,
+            "minCreditos": 44,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "oees",
+            "nombre": "Obligatorios de Estudios Específicos",
+            "color": "#3498DB",
+            "minCursos": 33,
+            "minCreditos": 119,
+            "abreviatura": "OEES"
+        },
+        {
+            "id": "eeep",
+            "nombre": "Electivos de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 12,
+            "minCreditos": 36,
+            "abreviatura": "EEEP"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#F5B041",
+            "minCursos": 2,
+            "minCreditos": 4,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "oppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "color": "#E74C3C",
+            "minCursos": 3,
+            "minCreditos": 14,
+            "abreviatura": "OPPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "LC901",
+            "id": "eg-c01",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RED T",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE901",
+            "id": "eg-c02",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME901",
+            "id": "eg-c03",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED901",
+            "id": "eg-c04",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS901",
+            "id": "eg-c05",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SOC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP901",
+            "id": "eg-c06",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FIL",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AD110",
+            "id": "oees-c01",
+            "nombre": "Administración I",
+            "creditos": 4,
+            "grupoId": "oees",
+            "abreviatura": "ADM I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "EC902",
+            "id": "eg-c07",
+            "nombre": "Introducción a la Economía",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "INT ECO",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME174",
+            "id": "eg-c08",
+            "nombre": "Matemática II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "prerequisitos": ["eg-c03"],
+            "abreviatura": "MAT II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF902",
+            "id": "eg-c09",
+            "nombre": "Tecnología de la Información y la Comunicación",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "CO902",
+            "id": "eg-c10",
+            "nombre": "Contabilidad General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CONT G",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP902",
+            "id": "eg-c11",
+            "nombre": "Liderazgo y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AD111",
+            "id": "oees-c02",
+            "nombre": "Administración II",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c01"],
+            "abreviatura": "ADM II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AD113",
+            "id": "oees-c03",
+            "nombre": "Gestión del Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "GMA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME903",
+            "id": "oees-c04",
+            "nombre": "Análisis Matemático",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["eg-c08"],
+            "abreviatura": "AN MAT",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AD201",
+            "id": "oees-c05",
+            "nombre": "Estadística Para los Negocios I",
+            "creditos": 3,
+            "grupoId": "oees",
+            "prerequisitos": ["eg-c08"],
+            "abreviatura": "EST NEG I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CO903",
+            "id": "eg-c12",
+            "nombre": "Contabilidad de Gerencia",
+            "creditos": 3,
+            "grupoId": "eg",
+            "prerequisitos": ["eg-c10"],
+            "abreviatura": "CONT GER",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AD411",
+            "id": "oees-c06",
+            "nombre": "Cálculo Bancario y Financiero",
+            "creditos": 3,
+            "grupoId": "oees",
+            "prerequisitos": ["eg-c10"],
+            "abreviatura": "CAL BF",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AD601",
+            "id": "aex-c01",
+            "nombre": "Actividades de Cultura y Recreación",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "ACR",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AD112",
+            "id": "oees-c07",
+            "nombre": "Diseño Organizacional",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c02"],
+            "abreviatura": "DIS ORG",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AD520",
+            "id": "oees-c08",
+            "nombre": "Administración de Personal I",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c02"],
+            "abreviatura": "ADM P I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "EC903",
+            "id": "oees-c09",
+            "nombre": "Microeconomía",
+            "creditos": 3,
+            "grupoId": "oees",
+            "prerequisitos": ["eg-c07"],
+            "abreviatura": "MICRO",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AD221",
+            "id": "oees-c10",
+            "nombre": "Estadística Para los Negocios II",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c05"],
+            "abreviatura": "EST NEG II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AD205",
+            "id": "oees-c11",
+            "nombre": "Administración de Operaciones I",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "ADM OP I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AD420",
+            "id": "oees-c12",
+            "nombre": "Administración de Costos y Presupuestos",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["eg-c10"],
+            "abreviatura": "ADM CP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AD120",
+            "id": "eeep-c01",
+            "nombre": "Administración del Conocimiento",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "abreviatura": "ADM CON",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AD521",
+            "id": "oees-c13",
+            "nombre": "Administración de Personal II",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c08"],
+            "abreviatura": "ADM P II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AD522",
+            "id": "oees-c14",
+            "nombre": "Comportamiento Organizacional",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c08"],
+            "abreviatura": "COM ORG",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AD311",
+            "id": "oees-c15",
+            "nombre": "Fundamentos de Marketing",
+            "creditos": 4,
+            "grupoId": "oees",
+            "abreviatura": "FUND MKT",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AD114",
+            "id": "oees-c16",
+            "nombre": "Emprendimiento Empresarial",
+            "creditos": 3,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c02"],
+            "abreviatura": "EMPREND",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AD115",
+            "id": "eeep-c02",
+            "nombre": "Administración de Servicios Turísticos",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "abreviatura": "ADM ST",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AD421",
+            "id": "oees-c17",
+            "nombre": "Administración Financiera I",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c12", "oees-c06"],
+            "abreviatura": "ADM FIN I",
+            "ciclo": 5
+        },
+        {
+            "codigo": "AD121",
+            "id": "eeep-c03",
+            "nombre": "Ética y Responsabilidad Social",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "abreviatura": "ERS",
+            "ciclo": 5
+        },
+        {
+            "codigo": "DE902",
+            "id": "oees-c18",
+            "nombre": "Derecho Empresarial",
+            "creditos": 4,
+            "grupoId": "oees",
+            "abreviatura": "DER EMP",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AD523",
+            "id": "oees-c19",
+            "nombre": "Taller de Liderazgo",
+            "creditos": 2,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c14"],
+            "abreviatura": "TALL L",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AD312",
+            "id": "oees-c20",
+            "nombre": "Investigación de Mercados",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c15", "oees-c10"],
+            "abreviatura": "INV MER",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AD222",
+            "id": "oees-c21",
+            "nombre": "Métodos Cuantitativos Para la Toma de Decisiones",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c10"],
+            "abreviatura": "MCTD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AD117",
+            "id": "oees-c22",
+            "nombre": "Administración Pública y Gobernabilidad",
+            "creditos": 4,
+            "grupoId": "oees",
+            "abreviatura": "ADM PG",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AD422",
+            "id": "oees-c23",
+            "nombre": "Administración Financiera II",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c17"],
+            "abreviatura": "ADM FIN II",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AD206",
+            "id": "oees-c24",
+            "nombre": "Logística",
+            "creditos": 4,
+            "grupoId": "oees",
+            "abreviatura": "LOG",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AD607",
+            "id": "aex-c02",
+            "nombre": "Actividades de Extensión y Proyección Social",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "AEPS",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AD131",
+            "id": "eeep-c04",
+            "nombre": "Planes de Negocio",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "prerequisitos": ["oees-c16"],
+            "abreviatura": "PLAN NEG",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AD116",
+            "id": "oees-c25",
+            "nombre": "Sistemas de Información Gerencial",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["eg-c09"],
+            "abreviatura": "SIG",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AD313",
+            "id": "oees-c26",
+            "nombre": "Marketing Estratégico",
+            "creditos": 3,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c20"],
+            "abreviatura": "MKT EST",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AD207",
+            "id": "oees-c27",
+            "nombre": "Administración de Operaciones II",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c11"],
+            "abreviatura": "ADM OP II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AD118",
+            "id": "eeep-c05",
+            "nombre": "Administración de Gobiernos Locales y Regionales",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "prerequisitos": ["oees-c22"],
+            "abreviatura": "ADM GLR",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AD424",
+            "id": "eeep-c06",
+            "nombre": "Banca y Bolsa",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "prerequisitos": ["oees-c23"],
+            "abreviatura": "BAN BOL",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AD423",
+            "id": "oees-c28",
+            "nombre": "Gerencia de Proyectos",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "GER PROY",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AD425",
+            "id": "eeep-c07",
+            "nombre": "Taller de Microfinanzas",
+            "creditos": 2,
+            "grupoId": "eeep",
+            "abreviatura": "TALL MF",
+            "ciclo": 7
+        },
+        {
+            "codigo": "AD123",
+            "id": "eeep-c08",
+            "nombre": "Agro y Bio Negocios",
+            "creditos": 4,
+            "grupoId": "eeep",
+            "abreviatura": "AGRO BN",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AD801",
+            "id": "oppp-c01",
+            "nombre": "Práctica Pre Profesional I",
+            "creditos": 4,
+            "grupoId": "oppp",
+            "abreviatura": "PPP I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AD304",
+            "id": "eeep-c09",
+            "nombre": "Taller de Ventas",
+            "creditos": 2,
+            "grupoId": "eeep",
+            "abreviatura": "TALL V",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AD208",
+            "id": "eeep-c10",
+            "nombre": "Administración de la Calidad",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "prerequisitos": ["oees-c27"],
+            "abreviatura": "ADM CAL",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AD124",
+            "id": "eeep-c11",
+            "nombre": "Auditoría Administrativa",
+            "creditos": 5,
+            "grupoId": "eeep",
+            "abreviatura": "AUD ADM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AD701",
+            "id": "oees-c29",
+            "nombre": "Metodología de Investigación",
+            "creditos": 4,
+            "grupoId": "oees",
+            "abreviatura": "MET INV",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AD802",
+            "id": "oppp-c02",
+            "nombre": "Práctica Pre Profesional II (Sector Público)",
+            "creditos": 5,
+            "grupoId": "oppp",
+            "prerequisitos": ["oppp-c01"],
+            "abreviatura": "PPP II SP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AD305",
+            "id": "eeep-c12",
+            "nombre": "Marketing Digital",
+            "creditos": 3,
+            "grupoId": "eeep",
+            "abreviatura": "MKT DIG",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AD125",
+            "id": "oees-c30",
+            "nombre": "Administración Estratégica",
+            "creditos": 4,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c13"],
+            "abreviatura": "ADM EST",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AD702",
+            "id": "oees-c31",
+            "nombre": "Seminario de Investigación I",
+            "creditos": 3,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c29"],
+            "abreviatura": "SEM INV I",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AD803",
+            "id": "oppp-c03",
+            "nombre": "Práctica Pre Profesional III (Sector Privado)",
+            "creditos": 5,
+            "grupoId": "oppp",
+            "prerequisitos": ["oppp-c02"],
+            "abreviatura": "PPP III",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AD306",
+            "id": "oees-c32",
+            "nombre": "Negocios Internacionales",
+            "creditos": 3,
+            "grupoId": "oees",
+            "abreviatura": "NEG INT",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AD703",
+            "id": "oees-c33",
+            "nombre": "Seminario de Investigación II",
+            "creditos": 3,
+            "grupoId": "oees",
+            "prerequisitos": ["oees-c31"],
+            "abreviatura": "SEM INV II",
+            "ciclo": 10
+        }
+    ]
+}
