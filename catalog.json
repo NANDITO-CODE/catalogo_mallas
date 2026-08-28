@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-07-31",
+  "updatedAt": "2026-08-27",
   "universidades": [
     {
       "id": "unsaac",
@@ -528,6 +528,11 @@
                   "id": "educacion-secundaria-ciencias-sociales-unsaac-2025",
                   "planAnio": 2025,
                   "filename": "unsaac/fedu/educacion-secundaria-ciencias-sociales-2025.json"
+                },
+                {
+                  "id": "educacion-secundaria-ciencias-sociales-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fedu/educacion-secundaria-ciencias-sociales-2017.json"
                 }
               ]
             },

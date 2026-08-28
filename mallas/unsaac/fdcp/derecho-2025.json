@@ -213,7 +213,7 @@
             "ciclo": 4
         },
         {
-            "codigo": "DE150ADR",
+            "codigo": "DE251ADR",
             "id": "ee-c08",
             "nombre": "Derecho Penal I",
             "creditos": 4,
@@ -228,6 +228,24 @@
             "creditos": 3,
             "grupoId": "ee",
             "abreviatura": "DDHH",
+            "ciclo": 4
+        },
+        {
+            "codigo": "DE452ADR",
+            "id": "ee-c48",
+            "nombre": "Derecho Constitucional I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DC I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "DE259ADR",
+            "id": "ee-c12",
+            "nombre": "Criminología",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "CRIM",
             "ciclo": 4
         },
         {
@@ -250,12 +268,31 @@
             "ciclo": 5
         },
         {
-            "codigo": "DE259ADR",
-            "id": "ee-c12",
-            "nombre": "Criminología",
-            "creditos": 3,
+            "codigo": "DE351ADR",
+            "id": "ee-c16",
+            "nombre": "Derecho Procesal Administrativo",
+            "creditos": 4,
             "grupoId": "ee",
-            "abreviatura": "CRIM",
+            "abreviatura": "DPA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "DE153ADR",
+            "id": "ee-c49",
+            "nombre": "Derecho Civil II (Acto Jurídico)",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c07"],
+            "abreviatura": "DC II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "DE353ADR",
+            "id": "ee-c50",
+            "nombre": "Derecho Procesal Civil I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "DPC I",
             "ciclo": 5
         },
         {
@@ -264,35 +301,18 @@
             "nombre": "Derecho Procesal Civil II",
             "creditos": 4,
             "grupoId": "ee",
+            "prerequisitos": ["ee-c50"],
             "abreviatura": "DPC II",
-            "ciclo": 5
-        },
-        {
-            "codigo": "DE551ADR",
-            "id": "ee-c14",
-            "nombre": "Derecho de Sociedades Mercantiles",
-            "creditos": 3,
-            "grupoId": "ee",
-            "abreviatura": "DSM",
             "ciclo": 6
         },
         {
-            "codigo": "DE153ADR",
+            "codigo": "DE154ADR",
             "id": "ee-c15",
             "nombre": "Derecho Civil III",
             "creditos": 4,
             "grupoId": "ee",
-            "prerequisitos": ["ee-c07"],
+            "prerequisitos": ["ee-c49"],
             "abreviatura": "DC III",
-            "ciclo": 6
-        },
-        {
-            "codigo": "DE351ADR",
-            "id": "ee-c16",
-            "nombre": "Derecho Procesal Administrativo",
-            "creditos": 4,
-            "grupoId": "ee",
-            "abreviatura": "DPA",
             "ciclo": 6
         },
         {
@@ -302,7 +322,7 @@
             "creditos": 4,
             "grupoId": "ee",
             "abreviatura": "DIP",
-            "ciclo": 7
+            "ciclo": 6
         },
         {
             "codigo": "DE553ADR",
@@ -320,6 +340,53 @@
             "creditos": 4,
             "grupoId": "ee",
             "abreviatura": "DPP I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "DE551ADR",
+            "id": "ee-c14",
+            "nombre": "Derecho de Sociedades Mercantiles",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DSM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "DE155ADR",
+            "id": "ee-c54",
+            "nombre": "Derecho Civil IV (Obligaciones)",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c15"],
+            "abreviatura": "DC IV",
+            "ciclo": 7
+        },
+        {
+            "codigo": "DE552ADR",
+            "id": "ee-c55",
+            "nombre": "Derecho de Títulos y Valores",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DTV",
+            "ciclo": 7
+        },
+        {
+            "codigo": "DE352ADR",
+            "id": "ee-c28",
+            "nombre": "Derecho Procesal Penal II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c19"],
+            "abreviatura": "DPP II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "DE751ADR",
+            "id": "ee-c29",
+            "nombre": "Derecho Laboral I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "DL I",
             "ciclo": 7
         },
         {
@@ -398,34 +465,6 @@
             "ciclo": 9
         },
         {
-            "codigo": "DE155ADR",
-            "id": "ee-c27",
-            "nombre": "Derecho Procesal Constitucional",
-            "creditos": 4,
-            "grupoId": "ee",
-            "abreviatura": "DPC",
-            "ciclo": 9
-        },
-        {
-            "codigo": "DE361ADR",
-            "id": "ee-c28",
-            "nombre": "Derecho Procesal Penal II",
-            "creditos": 4,
-            "grupoId": "ee",
-            "prerequisitos": ["ee-c19"],
-            "abreviatura": "DPP II",
-            "ciclo": 9
-        },
-        {
-            "codigo": "DE751ADR",
-            "id": "ee-c29",
-            "nombre": "Derecho Laboral I",
-            "creditos": 4,
-            "grupoId": "ee",
-            "abreviatura": "DL I",
-            "ciclo": 9
-        },
-        {
             "codigo": "DE952ADR",
             "id": "ee-c30",
             "nombre": "Deontología Jurídica",
@@ -433,6 +472,34 @@
             "grupoId": "ee",
             "abreviatura": "DEON",
             "ciclo": 9
+        },
+        {
+            "codigo": "DE671ADR",
+            "id": "ee-c51",
+            "nombre": "Derecho del Agua y del Ambiente",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DAA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "DE355ADR",
+            "id": "ee-c52",
+            "nombre": "Derecho Procesal Civil III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "prerequisitos": ["ee-c13"],
+            "abreviatura": "DPC III",
+            "ciclo": 9
+        },
+        {
+            "codigo": "DE453ADR",
+            "id": "ee-c53",
+            "nombre": "Derecho Procesal Constitucional",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DPC",
+            "ciclo": 6
         },
         {
             "codigo": "DE158ADR",
@@ -527,13 +594,13 @@
             "ciclo": 11
         },
         {
-            "codigo": "DE360ADR",
+            "codigo": "DE560ADR",
             "id": "ee-c41",
             "nombre": "Derecho Tributario I",
-            "creditos": 3,
+            "creditos": 4,
             "grupoId": "ee",
             "abreviatura": "DT I",
-            "ciclo": 11
+            "ciclo": 9
         },
         {
             "codigo": "DE858ADR",
@@ -571,7 +638,7 @@
             "grupoId": "ee",
             "prerequisitos": ["ee-c32"],
             "abreviatura": "DPT II",
-            "ciclo": 12
+            "ciclo": 11
         },
         {
             "codigo": "DE356ADR",

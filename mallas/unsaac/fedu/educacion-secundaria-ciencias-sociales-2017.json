@@ -1,0 +1,615 @@
+{
+    "facultad": "Educación",
+    "id": "educacion_secundaria_ciencias_sociales_unsaac_2017",
+    "nombre": "Educación Secundaria Especialidad Ciencias Sociales",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 10,
+            "minCreditos": 35,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "oe",
+            "nombre": "Obligatorias de Especialidad",
+            "color": "#5DADE2",
+            "minCursos": 35,
+            "minCreditos": 125,
+            "abreviatura": "OE"
+        },
+        {
+            "id": "acc",
+            "nombre": "Actividades Co-Curriculares",
+            "color": "#E74C3C",
+            "minCursos": 4,
+            "minCreditos": 8,
+            "abreviatura": "ACC"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Pre Profesionales",
+            "creditos": 0,
+            "color": "#F39C12",
+            "minCursos": 4,
+            "minCreditos": 16,
+            "abreviatura": "PPP"
+        },
+        {
+            "id": "ec",
+            "nombre": "Estudios Complementarios",
+            "color": "#27AE60",
+            "minCursos": 4,
+            "minCreditos": 14,
+            "abreviatura": "EC"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "ED901",
+            "id": "eg-c01",
+            "nombre": "Estrategias de aprendizaje autónomo",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME901",
+            "id": "eg-c02",
+            "nombre": "Matemática",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MAT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC901",
+            "id": "eg-c03",
+            "nombre": "Redacción de Texto",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP901",
+            "id": "eg-c04",
+            "nombre": "Filosofía y ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FE",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS901",
+            "id": "eg-c05",
+            "nombre": "Sociedad y cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "DE901",
+            "id": "eg-c06",
+            "nombre": "Constitución política y DD.HH",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CP DDHH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP203",
+            "id": "eg-c07",
+            "nombre": "Liderazgo y habilidades sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IF902",
+            "id": "eg-c08",
+            "nombre": "Tecnología de la información y comunicación",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP903",
+            "id": "eg-c09",
+            "nombre": "Psicología general",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "PG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP904",
+            "id": "eg-c10",
+            "nombre": "Introducción a la epistemología",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "IE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED118",
+            "id": "oe-c01",
+            "nombre": "Introducción a las ciencias de la educación",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "ICE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED119",
+            "id": "oe-c02",
+            "nombre": "Educación y gestión ambiental",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EGA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED120",
+            "id": "oe-c03",
+            "nombre": "Gestión del currículo",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "GC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED122",
+            "id": "oe-c04",
+            "nombre": "Educación intercultural",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED123",
+            "id": "oe-c05",
+            "nombre": "Tutoría y orientación educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TOE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FP270",
+            "id": "oe-c06",
+            "nombre": "Filosofía actual y sus antecedentes",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FAA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "GE169",
+            "id": "oe-c07",
+            "nombre": "Geografía general y del mundo",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "GGM",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED593",
+            "id": "oe-c08",
+            "nombre": "Ciencias sociales y educación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "CSE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED126",
+            "id": "oe-c09",
+            "nombre": "Estrategias de enseñanza aprendizaje",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EEA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED177",
+            "id": "oe-c10",
+            "nombre": "Gestión de la educación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP124",
+            "id": "oe-c11",
+            "nombre": "Psicología educativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP271",
+            "id": "oe-c13",
+            "nombre": "Filosofía de la Historia",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FH",
+            "ciclo": 4
+        },
+        {
+            "codigo": "GE170",
+            "id": "oe-c14",
+            "nombre": "Geografía del Perú",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED684",
+            "id": "oe-c15",
+            "nombre": "Educación y ciudadanía",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ECI",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED127",
+            "id": "oe-c16",
+            "nombre": "Evaluación de los aprendizajes",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED134",
+            "id": "oe-c17",
+            "nombre": "Filosofía educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "FE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED125",
+            "id": "oe-c12",
+            "nombre": "Diversidad e inclusión educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "DIE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "GE171",
+            "id": "oe-c19",
+            "nombre": "Cartografía y climatología",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "CC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI465",
+            "id": "oe-c20",
+            "nombre": "Historia de la cultura",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "HC",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED555",
+            "id": "oe-c22",
+            "nombre": "Educación y geopolítica",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "EG",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FP272",
+            "id": "ec-c02",
+            "nombre": "Axiología y ética",
+            "creditos": 3,
+            "grupoId": "ec",
+            "abreviatura": "AE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ED132",
+            "id": "oe-c23",
+            "nombre": "Educación y salud",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ES",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED133",
+            "id": "oe-c50",
+            "nombre": "Sociología de la educación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "SDE",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED137",
+            "id": "oe-c25",
+            "nombre": "Taller de redacción científica",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "TRC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED686",
+            "id": "oe-c26",
+            "nombre": "Didáctica de las ciencias sociales",
+            "creditos": 5,
+            "grupoId": "oe",
+            "abreviatura": "DCS",
+            "ciclo": 6
+        },
+        {
+            "codigo": "HI466",
+            "id": "oe-c27",
+            "nombre": "Historia del Perú prehispánico y colonial",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "HPPC",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED687",
+            "id": "oe-c21",
+            "nombre": "Movimientos sociales y democracia",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "MSD",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED668",
+            "id": "oe-c32",
+            "nombre": "Epistemología de las ciencias sociales",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "ECS",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ED129",
+            "id": "oe-c29",
+            "nombre": "Investigación educativa",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "IE",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED128",
+            "id": "oe-c24",
+            "nombre": "Gestión de proyectos de innovación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GPI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED792",
+            "id": "ppp-c01",
+            "nombre": "Práctica pre profesional I",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "prerequisitos": [],
+            "abreviatura": "PPP I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED792A",
+            "id": "acc-c01",
+            "nombre": "Actividades extracurriculares I",
+            "creditos": 2,
+            "grupoId": "acc",
+            "abreviatura": "AE I",
+            "ciclo": 7
+        },
+        {
+            "codigo": "HI467",
+            "id": "ec-c01",
+            "nombre": "Historia del Perú contemporáneo",
+            "creditos": 3,
+            "grupoId": "ec",
+            "abreviatura": "HPC",
+            "ciclo": 7
+        },
+        {
+            "codigo": "GE172",
+            "id": "oe-c28",
+            "nombre": "Geografía económica del Perú",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "GEP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FP274",
+            "id": "ec-c07",
+            "nombre": "Psicología de la personalidad",
+            "creditos": 4,
+            "grupoId": "ec",
+            "abreviatura": "PP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED491",
+            "id": "oe-c31",
+            "nombre": "Seminario de investigación I",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "SI I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED135",
+            "id": "oe-c30",
+            "nombre": "Estadística educativa",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "EE",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED793",
+            "id": "ppp-c02",
+            "nombre": "Práctica pre profesional II",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c01"],
+            "abreviatura": "PPP II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED793A",
+            "id": "acc-c02",
+            "nombre": "Actividades extracurriculares II",
+            "creditos": 1,
+            "grupoId": "acc",
+            "abreviatura": "AE II",
+            "ciclo": 8
+        },
+        {
+            "codigo": "HI468",
+            "id": "ec-c03",
+            "nombre": "Historia de las ideas en el Perú",
+            "creditos": 3,
+            "grupoId": "ec",
+            "abreviatura": "HIP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED489",
+            "id": "ec-c04",
+            "nombre": "Antropología educativa",
+            "creditos": 3,
+            "grupoId": "ec",
+            "abreviatura": "AN",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FP273",
+            "id": "ec-c06",
+            "nombre": "Lógica formal y dialéctica",
+            "creditos": 3,
+            "grupoId": "ec",
+            "abreviatura": "LFD",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED491B",
+            "id": "oe-c33",
+            "nombre": "Seminario de investigación II",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "SI II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED136",
+            "id": "oe-c36",
+            "nombre": "Neurociencia aplicada a la educación",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "NAE",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED795",
+            "id": "ppp-c03",
+            "nombre": "Práctica profesional III",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c02"],
+            "abreviatura": "PP III",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED794A",
+            "id": "acc-c03",
+            "nombre": "Actividades extracurriculares III",
+            "creditos": 4,
+            "grupoId": "acc",
+            "abreviatura": "AE III",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED794",
+            "id": "oe-c34",
+            "nombre": "Recursos didácticos",
+            "creditos": 3,
+            "grupoId": "oe",
+            "abreviatura": "RD",
+            "ciclo": 9
+        },
+        {
+            "codigo": "EC112",
+            "id": "ec-c05",
+            "nombre": "Modelo de desarrollo económico",
+            "creditos": 4,
+            "grupoId": "ec",
+            "abreviatura": "MDE",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ED492",
+            "id": "oe-c35",
+            "nombre": "Seminario de investigación III",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "SI III",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ED796",
+            "id": "ppp-c04",
+            "nombre": "Práctica profesional IV",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "prerequisitos": ["ppp-c03"],
+            "abreviatura": "PP IV",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ED490",
+            "id": "oe-c37",
+            "nombre": "Pensamiento crítico y cognitivo",
+            "creditos": 4,
+            "grupoId": "oe",
+            "abreviatura": "PCC",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ED794B",
+            "id": "acc-c04",
+            "nombre": "Actividades extracurriculares IV",
+            "creditos": 3,
+            "grupoId": "acc",
+            "abreviatura": "AE IV",
+            "ciclo": 10
+        }
+    ]
+}
