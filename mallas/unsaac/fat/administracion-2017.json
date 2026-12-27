@@ -40,7 +40,7 @@
         },
         {
             "id": "oppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 3,
             "minCreditos": 14,
@@ -189,7 +189,7 @@
         {
             "codigo": "AD201",
             "id": "oees-c05",
-            "nombre": "Estadística Para los Negocios I",
+            "nombre": "Estadística para los Negocios I",
             "creditos": 3,
             "grupoId": "oees",
             "prerequisitos": ["eg-c08"],
@@ -258,7 +258,7 @@
         {
             "codigo": "AD221",
             "id": "oees-c10",
-            "nombre": "Estadística Para los Negocios II",
+            "nombre": "Estadística para los Negocios II",
             "creditos": 4,
             "grupoId": "oees",
             "prerequisitos": ["oees-c05"],
@@ -392,7 +392,7 @@
         {
             "codigo": "AD222",
             "id": "oees-c21",
-            "nombre": "Métodos Cuantitativos Para la Toma de Decisiones",
+            "nombre": "Métodos Cuantitativos para la Toma de Decisiones",
             "creditos": 4,
             "grupoId": "oees",
             "prerequisitos": ["oees-c10"],
@@ -517,7 +517,7 @@
         {
             "codigo": "AD123",
             "id": "eeep-c08",
-            "nombre": "Agro y Bio Negocios",
+            "nombre": "Agro y Bionegocios",
             "creditos": 4,
             "grupoId": "eeep",
             "abreviatura": "AGRO BN",
@@ -526,7 +526,7 @@
         {
             "codigo": "AD801",
             "id": "oppp-c01",
-            "nombre": "Práctica Pre Profesional I",
+            "nombre": "Práctica Preprofesional I",
             "creditos": 4,
             "grupoId": "oppp",
             "abreviatura": "PPP I",
@@ -572,7 +572,7 @@
         {
             "codigo": "AD802",
             "id": "oppp-c02",
-            "nombre": "Práctica Pre Profesional II (Sector Público)",
+            "nombre": "Práctica Preprofesional II (Sector Público)",
             "creditos": 5,
             "grupoId": "oppp",
             "prerequisitos": ["oppp-c01"],
@@ -611,7 +611,7 @@
         {
             "codigo": "AD803",
             "id": "oppp-c03",
-            "nombre": "Práctica Pre Profesional III (Sector Privado)",
+            "nombre": "Práctica Preprofesional III (Sector Privado)",
             "creditos": 5,
             "grupoId": "oppp",
             "prerequisitos": ["oppp-c02"],

@@ -1,0 +1,757 @@
+{
+    "facultad": "Educación",
+    "id": "educacion_secundaria_ciencias_naturales_unsaac_2017",
+    "nombre": "Educación Secundaria Especialidad Ciencias Naturales",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 10,
+            "minCreditos": 35,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 20,
+            "minCreditos": 68,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 25,
+            "minCreditos": 84,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Preprofesionales",
+            "color": "#E74C3C",
+            "minCursos": 4,
+            "minCreditos": 17,
+            "abreviatura": "PPP"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E67E22",
+            "minCursos": 3,
+            "minCreditos": 6,
+            "abreviatura": "AEX"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "DE901",
+            "id": "eg-c01",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED901",
+            "id": "eg-c02",
+            "nombre": "Estrategias de Aprendizaje Autónomo",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EAA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FP901",
+            "id": "eg-c03",
+            "nombre": "Filosofía y Ética",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "FÉ",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC901",
+            "id": "eg-c04",
+            "nombre": "Redacción de Textos",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "RT",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ME901",
+            "id": "eg-c05",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MATE I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AS901",
+            "id": "eg-c06",
+            "nombre": "Sociedad y Cultura",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "SC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IF902",
+            "id": "eg-c07",
+            "nombre": "Tecnologías de la Información y la Comunicación",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "TIC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP902",
+            "id": "eg-c08",
+            "nombre": "Liderazgo y Habilidades Sociales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "LHS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP903",
+            "id": "eg-c09",
+            "nombre": "Psicología General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "PG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP904",
+            "id": "eg-c10",
+            "nombre": "Introducción a la Epistemología",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "IE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED118",
+            "id": "ee-c01",
+            "nombre": "Introducción a las Ciencias de la Educación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ICE",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED119",
+            "id": "ee-c02",
+            "nombre": "Educación y Gestión Ambiental",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EGA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ED121",
+            "id": "ee-c03",
+            "nombre": "Gestión del Currículo",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GC",
+            "ciclo": 3,
+            "prerequisitos": [
+                "ee-c01"
+            ]
+        },
+        {
+            "codigo": "ED122",
+            "id": "ee-c04",
+            "nombre": "Educación Comunitaria Intercultural",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ECI",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED123",
+            "id": "ee-c05",
+            "nombre": "Tutoría y Orientación Educativa",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TOE",
+            "ciclo": 3
+        },
+        {
+            "codigo": "CB102",
+            "id": "es-c01",
+            "nombre": "Biología General",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "BG",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME618",
+            "id": "es-c02",
+            "nombre": "Matemática II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MATE II",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c05"
+            ]
+        },
+        {
+            "codigo": "QU460",
+            "id": "es-c03",
+            "nombre": "Química I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "QUÍM I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ED120",
+            "id": "ee-c06",
+            "nombre": "Gestión de la Educación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GE",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ED124",
+            "id": "ee-c07",
+            "nombre": "Psicología Educativa (Evolutiva)",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PE",
+            "ciclo": 4,
+            "prerequisitos": [
+                "eg-c09"
+            ]
+        },
+        {
+            "codigo": "ED126",
+            "id": "ee-c08",
+            "nombre": "Estrategias de Enseñanza y Aprendizaje",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EEA",
+            "ciclo": 4,
+            "prerequisitos": [
+                "eg-c02"
+            ]
+        },
+        {
+            "codigo": "CB103",
+            "id": "es-c04",
+            "nombre": "Botánica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "BOTÁ",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CB107",
+            "id": "es-c05",
+            "nombre": "Tecnología en Biología",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TB",
+            "ciclo": 4,
+            "prerequisitos": [
+                "es-c01"
+            ]
+        },
+        {
+            "codigo": "QU461",
+            "id": "es-c06",
+            "nombre": "Química II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "QUÍM II",
+            "ciclo": 4,
+            "prerequisitos": [
+                "es-c03"
+            ]
+        },
+        {
+            "codigo": "ED125",
+            "id": "ee-c09",
+            "nombre": "Diversidad e Inclusión Educativa",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DIE",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c07"
+            ]
+        },
+        {
+            "codigo": "ED127",
+            "id": "ee-c10",
+            "nombre": "Evaluación de los Aprendizajes",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EA",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c08"
+            ]
+        },
+        {
+            "codigo": "ED134",
+            "id": "ee-c11",
+            "nombre": "Filosofía Educativa",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FE",
+            "ciclo": 5,
+            "prerequisitos": [
+                "eg-c03"
+            ]
+        },
+        {
+            "codigo": "FI205",
+            "id": "es-c07",
+            "nombre": "Física General I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FG I",
+            "ciclo": 5,
+            "prerequisitos": [
+                "eg-c05"
+            ]
+        },
+        {
+            "codigo": "GE173",
+            "id": "es-c08",
+            "nombre": "Geografía Física",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GF",
+            "ciclo": 5,
+            "prerequisitos": [
+                "es-c01"
+            ]
+        },
+        {
+            "codigo": "QU462",
+            "id": "es-c09",
+            "nombre": "Química Orgánica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "QO",
+            "ciclo": 5,
+            "prerequisitos": [
+                "es-c06"
+            ]
+        },
+        {
+            "codigo": "ED132",
+            "id": "ee-c12",
+            "nombre": "Educación y Salud",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ES",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c02"
+            ]
+        },
+        {
+            "codigo": "ED133",
+            "id": "ee-c13",
+            "nombre": "Sociología de la Educación",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "SE",
+            "ciclo": 6,
+            "prerequisitos": [
+                "eg-c06"
+            ]
+        },
+        {
+            "codigo": "ED137",
+            "id": "ee-c14",
+            "nombre": "Taller de Redacción Científica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TRC",
+            "ciclo": 6,
+            "prerequisitos": [
+                "eg-c04"
+            ]
+        },
+        {
+            "codigo": "QU463",
+            "id": "es-c10",
+            "nombre": "Bioquímica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "BIOQ",
+            "ciclo": 6,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "FI206",
+            "id": "es-c11",
+            "nombre": "Física General II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FG II",
+            "ciclo": 6,
+            "prerequisitos": [
+                "es-c07"
+            ]
+        },
+        {
+            "codigo": "QU464",
+            "id": "es-c12",
+            "nombre": "Tecnología en Química",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TQ",
+            "ciclo": 6,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "ED128",
+            "id": "ee-c15",
+            "nombre": "Gestión de Proyectos de Innovación y Desarrollo Educativo",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GPIDE",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED129",
+            "id": "ee-c16",
+            "nombre": "Investigación Educativa",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "IE",
+            "ciclo": 7,
+            "prerequisitos": [
+                "eg-c02"
+            ]
+        },
+        {
+            "codigo": "ED138",
+            "id": "aex-c01",
+            "nombre": "Actividades de Responsabilidad Social",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "ARS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ED750",
+            "id": "es-c13",
+            "nombre": "Módulos de Laboratorio de Biología",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MLB",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c05"
+            ]
+        },
+        {
+            "codigo": "ED748",
+            "id": "es-c14",
+            "nombre": "Módulos de Laboratorio de Química",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MLQ",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c10"
+            ]
+        },
+        {
+            "codigo": "FI208",
+            "id": "es-c15",
+            "nombre": "Tecnología en Física",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TF",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c11"
+            ]
+        },
+        {
+            "codigo": "MH199",
+            "id": "es-c16",
+            "nombre": "Anatomía y Fisiología Humana",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "AFH",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c01"
+            ]
+        },
+        {
+            "codigo": "ED788",
+            "id": "ppp-c01",
+            "nombre": "Práctica Preprofesional I",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PP I",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c07"
+            ]
+        },
+        {
+            "codigo": "ME135",
+            "id": "ee-c17",
+            "nombre": "Estadística Educativa",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EE",
+            "ciclo": 8,
+            "prerequisitos": [
+                "eg-c05"
+            ]
+        },
+        {
+            "codigo": "ED130",
+            "id": "ee-c18",
+            "nombre": "Seminario de Investigación I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "SI I",
+            "ciclo": 8,
+            "prerequisitos": [
+                "ee-c16"
+            ]
+        },
+        {
+            "codigo": "EN163",
+            "id": "aex-c02",
+            "nombre": "Primeros Auxilios",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "PA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED139",
+            "id": "aex-c03",
+            "nombre": "Actividades Deportivas y Recreativas",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "ADR",
+            "ciclo": 8
+        },
+        {
+            "codigo": "CC141",
+            "id": "aex-c04",
+            "nombre": "Taller de Oratoria",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "TO",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ED751",
+            "id": "es-c17",
+            "nombre": "Didáctica de la Química",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DQ",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "CB106",
+            "id": "es-c18",
+            "nombre": "Ecología General",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EG",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c01"
+            ]
+        },
+        {
+            "codigo": "ED753",
+            "id": "es-c19",
+            "nombre": "Didáctica de la Biología y Ecología",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DBE",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c13"
+            ]
+        },
+        {
+            "codigo": "ED789",
+            "id": "ppp-c02",
+            "nombre": "Práctica Preprofesional II",
+            "creditos": 4,
+            "grupoId": "ppp",
+            "abreviatura": "PP II",
+            "ciclo": 8,
+            "prerequisitos": [
+                "ppp-c01"
+            ]
+        },
+        {
+            "codigo": "ED131",
+            "id": "ee-c19",
+            "nombre": "Seminario de Investigación II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "SI II",
+            "ciclo": 9,
+            "prerequisitos": [
+                "ee-c18"
+            ]
+        },
+        {
+            "codigo": "ED136",
+            "id": "ee-c20",
+            "nombre": "Neurociencia Aplicada a la Educación",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "NAE",
+            "ciclo": 9,
+            "prerequisitos": [
+                "ee-c07"
+            ]
+        },
+        {
+            "codigo": "ED140",
+            "id": "aex-c05",
+            "nombre": "Actividades Artísticas (Danza, Teatro, Música)",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "AA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "CB104",
+            "id": "es-c20",
+            "nombre": "Genética General",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GG",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c10"
+            ]
+        },
+        {
+            "codigo": "ED749",
+            "id": "es-c21",
+            "nombre": "Módulos de Laboratorio de Física",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MLF",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c11"
+            ]
+        },
+        {
+            "codigo": "ED752",
+            "id": "es-c22",
+            "nombre": "Didáctica de la Física",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DF",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c15"
+            ]
+        },
+        {
+            "codigo": "ED790",
+            "id": "ppp-c03",
+            "nombre": "Práctica Preprofesional III",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "abreviatura": "PP III",
+            "ciclo": 9,
+            "prerequisitos": [
+                "ppp-c02"
+            ]
+        },
+        {
+            "codigo": "LC271",
+            "id": "aex-c06",
+            "nombre": "Quechua",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "QUEC",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ED754",
+            "id": "es-c23",
+            "nombre": "Proyectos Integrados en Ciencias",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PIC",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c15"
+            ]
+        },
+        {
+            "codigo": "ED756",
+            "id": "es-c24",
+            "nombre": "Recursos Didácticos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "RD",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c14"
+            ]
+        },
+        {
+            "codigo": "ED755",
+            "id": "es-c25",
+            "nombre": "Seminario de Investigación III",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SI III",
+            "ciclo": 10,
+            "prerequisitos": [
+                "ee-c19"
+            ]
+        },
+        {
+            "codigo": "ED791",
+            "id": "ppp-c04",
+            "nombre": "Práctica Preprofesional IV",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "abreviatura": "PP IV",
+            "ciclo": 10,
+            "prerequisitos": [
+                "ppp-c03"
+            ]
+        }
+    ]
+}

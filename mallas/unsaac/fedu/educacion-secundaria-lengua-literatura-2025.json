@@ -16,7 +16,7 @@
         },
         {
             "id": "acc",
-            "nombre": "Actividades Co-curriculares",
+            "nombre": "Actividades Cocurriculares",
             "color": "#F39C12",
             "minCursos": 5,
             "minCreditos": 10,
@@ -32,7 +32,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#27AE60",
             "minCursos": 5,
             "minCreditos": 21,
@@ -79,7 +79,7 @@
         {
             "codigo": "DE101",
             "id": "ocg-c05",
-            "nombre": "Constitución Política y DD.HH.",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 2,
             "grupoId": "ocg",
             "abreviatura": "CP DDHH",
@@ -252,7 +252,7 @@
         {
             "codigo": "LC402",
             "id": "oe-c14",
-            "nombre": "Morfo-Sintaxis I",
+            "nombre": "Morfosintaxis I",
             "creditos": 3,
             "grupoId": "oe",
             "prerequisitos": ["oe-c04"],
@@ -319,7 +319,7 @@
         {
             "codigo": "LC403",
             "id": "oe-c21",
-            "nombre": "Morfo-Sintaxis II",
+            "nombre": "Morfosintaxis II",
             "creditos": 3,
             "grupoId": "oe",
             "prerequisitos": ["oe-c14"],
@@ -453,7 +453,7 @@
         {
             "codigo": "ED371",
             "id": "oe-c32",
-            "nombre": "Psico-Sociolingüística",
+            "nombre": "Psicosociolingüística",
             "creditos": 4,
             "grupoId": "oe",
             "prerequisitos": ["oe-c04"],

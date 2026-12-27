@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 2,
             "minCreditos": 10,
@@ -368,7 +368,7 @@
         {
             "codigo": "FP607",
             "id": "aex-c05",
-            "nombre": "Psicología de los Grupos y Animación Socio Cultural",
+            "nombre": "Psicología de los Grupos y Animación Sociocultural",
             "creditos": 3,
             "grupoId": "aex",
             "abreviatura": "PS GASC",
@@ -589,7 +589,7 @@
         {
             "codigo": "FP1101",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre Profesionales I",
+            "nombre": "Prácticas Preprofesionales I",
             "creditos": 5,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -598,7 +598,7 @@
         {
             "codigo": "FP1201",
             "id": "ppp-c02",
-            "nombre": "Prácticas Pre Profesionales II",
+            "nombre": "Prácticas Preprofesionales II",
             "creditos": 5,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c01"],

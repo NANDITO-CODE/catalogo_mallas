@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-26",
   "universidades": [
     {
       "id": "unsaac",
@@ -20,6 +20,11 @@
               "nombre": "Escuela Profesional de Agronomía",
               "abreviatura": "AGR",
               "mallas": [
+                {
+                  "id": "agronomia-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/faz/agronomia-2025.json"
+                },
                 {
                   "id": "agronomia-unsaac",
                   "planAnio": 2017,
@@ -51,9 +56,9 @@
               "filial": "Puerto Maldonado",
               "mallas": [
                 {
-                  "id": "ing-forestal-unsaac-pm",
-                  "planAnio": 2024,
-                  "filename": "unsaac/faz/ing-forestal-2024.json"
+                  "id": "ing-forestal-unsaac-pm-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/faz/ing-forestal-puerto-maldonado-2025.json"
                 }
               ]
             },
@@ -111,6 +116,11 @@
                   "id": "med-veterinaria-unsaac-esp",
                   "planAnio": 2025,
                   "filename": "unsaac/faz/med-veterinaria-espinar-2025.json"
+                },
+                {
+                  "id": "med-veterinaria-unsaac-esp-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/faz/med-veterinaria-espinar-2017.json"
                 }
               ]
             }
@@ -171,11 +181,6 @@
                   "id": "arquitectura-unsaac-2025",
                   "planAnio": 2025,
                   "filename": "unsaac/faap/arquitectura-2025.json"
-                },
-                {
-                  "id": "arquitectura-unsaac-2024",
-                  "planAnio": 2024,
-                  "filename": "unsaac/faap/arquitectura-2024.json"
                 }
               ]
             }
@@ -200,11 +205,6 @@
                   "id": "biologia-unsaac-2017",
                   "planAnio": 2017,
                   "filename": "unsaac/fcb/biologia-2017.json"
-                },
-                {
-                  "id": "biologia-unsaac-2024",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fcb/biologia-2024.json"
                 }
               ]
             }
@@ -311,6 +311,11 @@
               "abreviatura": "FIS",
               "mallas": [
                 {
+                  "id": "fisica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fcqfm/fisica-2025.json"
+                },
+                {
                   "id": "fisica-unsaac-2017",
                   "planAnio": 2017,
                   "filename": "unsaac/fcqfm/fisica-2017.json"
@@ -397,15 +402,15 @@
                   "planAnio": 2025,
                   "filename": "unsaac/fcsoc/filosofia-2025.json"
                 },
-                 {
-                   "id": "filosofia-unsaac-2017",
-                   "planAnio": 2017,
-                   "filename": "unsaac/fcsoc/filosofia-2017.json"
-                 }
-                ]
-              }
-            ]
-          },
+                {
+                  "id": "filosofia-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fcsoc/filosofia-2017.json"
+                }
+              ]
+            }
+          ]
+        },
         {
           "id": "fcsi",
           "nombre": "Facultad de Comunicación Social e Idiomas",
@@ -492,6 +497,16 @@
                   "id": "educacion-secundaria-matematica-fisica-unsaac-2025",
                   "planAnio": 2025,
                   "filename": "unsaac/fedu/educacion-secundaria-matematica-fisica-2025.json"
+                },
+                {
+                  "id": "educacion-secundaria-matematica-fisica-unsaac-2024",
+                  "planAnio": 2024,
+                  "filename": "unsaac/fedu/educacion-secundaria-matematica-fisica-2024.json"
+                },
+                {
+                  "id": "educacion-secundaria-matematica-fisica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fedu/educacion-secundaria-matematica-fisica-2017.json"
                 }
               ]
             },
@@ -504,6 +519,16 @@
                   "id": "educacion-secundaria-ciencias-naturales-unsaac-2025",
                   "planAnio": 2025,
                   "filename": "unsaac/fedu/educacion-secundaria-ciencias-naturales-2025.json"
+                },
+                {
+                  "id": "educacion-secundaria-ciencias-naturales-unsaac-2024",
+                  "planAnio": 2024,
+                  "filename": "unsaac/fedu/educacion-secundaria-ciencias-naturales-2024.json"
+                },
+                {
+                  "id": "educacion-secundaria-ciencias-naturales-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fedu/educacion-secundaria-ciencias-naturales-2017.json"
                 }
               ]
             },
@@ -516,6 +541,16 @@
                   "id": "educacion-secundaria-lengua-literatura-unsaac-2025",
                   "planAnio": 2025,
                   "filename": "unsaac/fedu/educacion-secundaria-lengua-literatura-2025.json"
+                },
+                {
+                  "id": "educacion-secundaria-lengua-literatura-unsaac-2024",
+                  "planAnio": 2024,
+                  "filename": "unsaac/fedu/educacion-secundaria-lengua-literatura-2024.json"
+                },
+                {
+                  "id": "educacion-secundaria-lengua-literatura-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fedu/educacion-secundaria-lengua-literatura-2017.json"
                 }
               ]
             },
@@ -528,6 +563,11 @@
                   "id": "educacion-secundaria-ciencias-sociales-unsaac-2025",
                   "planAnio": 2025,
                   "filename": "unsaac/fedu/educacion-secundaria-ciencias-sociales-2025.json"
+                },
+                {
+                  "id": "educacion-secundaria-ciencias-sociales-unsaac-2024",
+                  "planAnio": 2024,
+                  "filename": "unsaac/fedu/educacion-secundaria-ciencias-sociales-2024.json"
                 },
                 {
                   "id": "educacion-secundaria-ciencias-sociales-unsaac-2017",
@@ -545,6 +585,16 @@
                   "id": "educacion-secundaria-educacion-fisica-unsaac-2025",
                   "planAnio": 2025,
                   "filename": "unsaac/fedu/educacion-secundaria-educacion-fisica-2025.json"
+                },
+                {
+                  "id": "educacion-secundaria-educacion-fisica-unsaac-2024",
+                  "planAnio": 2024,
+                  "filename": "unsaac/fedu/educacion-secundaria-educacion-fisica-2024.json"
+                },
+                {
+                  "id": "educacion-secundaria-educacion-fisica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/fedu/educacion-secundaria-educacion-fisica-2017.json"
                 }
               ]
             },
@@ -761,9 +811,14 @@
               "abreviatura": "GEO",
               "mallas": [
                 {
-                  "id": "ing-geologica-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/figmm/ing-geologica-2024.json"
+                  "id": "ing-geologica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/figmm/ing-geologica-2025.json"
+                },
+                {
+                  "id": "ing-geologica-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/figmm/ing-geologica-2017.json"
                 }
               ]
             },
@@ -773,9 +828,14 @@
               "abreviatura": "MIN",
               "mallas": [
                 {
-                  "id": "ing-minas-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/figmm/ing-minas-2024.json"
+                  "id": "ing-minas-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/figmm/ing-minas-2025.json"
+                },
+                {
+                  "id": "ing-minas-unsaac-2017",
+                  "planAnio": 2017,
+                  "filename": "unsaac/figmm/ing-minas-2017.json"
                 }
               ]
             },
@@ -785,9 +845,9 @@
               "abreviatura": "MET",
               "mallas": [
                 {
-                  "id": "ing-metalurgica-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/figmm/ing-metalurgica-2024.json"
+                  "id": "ing-metalurgica-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/figmm/ing-metalurgica-2025.json"
                 }
               ]
             }
@@ -845,9 +905,9 @@
               "abreviatura": "IAM",
               "mallas": [
                 {
-                  "id": "ing-ambiental-unsaac",
-                  "planAnio": 2024,
-                  "filename": "unsaac/fip/ing-ambiental-2024.json"
+                  "id": "ing-ambiental-unsaac-2025",
+                  "planAnio": 2025,
+                  "filename": "unsaac/fip/ing-ambiental-2025.json"
                 }
               ]
             }

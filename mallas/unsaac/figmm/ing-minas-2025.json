@@ -1,0 +1,775 @@
+{
+    "facultad": "Ingeniería Geológica, Minas y Metalúrgica",
+    "id": "ing_minas_unsaac_2025",
+    "nombre": "Ingeniería de Minas",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 10,
+            "minCreditos": 37,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 16,
+            "minCreditos": 57,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad Obligatorios",
+            "color": "#27AE60",
+            "minCursos": 30,
+            "minCreditos": 103,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "eee",
+            "nombre": "Estudios Electivos de Especialidad",
+            "color": "#9B59B6",
+            "minCursos": 6,
+            "minCreditos": 18,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E67E22",
+            "minCursos": 2,
+            "minCreditos": 4,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Preprofesionales",
+            "color": "#E74C3C",
+            "minCursos": 1,
+            "minCreditos": 1,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "FIG01AMI",
+            "id": "eg-c01",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FÍSI I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG02AMI",
+            "id": "eg-c02",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CÁLC I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG01AMI",
+            "id": "eg-c03",
+            "nombre": "Álgebra y Geometría Analítica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "ÁGA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG01AMI",
+            "id": "eg-c04",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AMI",
+            "id": "eg-c05",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "IMG01AMI",
+            "id": "eg-c06",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LCG01AMI",
+            "id": "eg-c07",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01AMI",
+            "id": "eg-c08",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03AMI",
+            "id": "eg-c09",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG04AMI",
+            "id": "eg-c10",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CÁLC II",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c02"
+            ]
+        },
+        {
+            "codigo": "GOG01AMI",
+            "id": "ee-c01",
+            "nombre": "Geología General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GG",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c04"
+            ]
+        },
+        {
+            "codigo": "IMG02AMI",
+            "id": "ee-c02",
+            "nombre": "Dibujo Minero Asistido por Computador",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DMAC",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IM251",
+            "id": "ee-c03",
+            "nombre": "Minería y Minerales Económicos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MME",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c04"
+            ]
+        },
+        {
+            "codigo": "ME251",
+            "id": "ee-c04",
+            "nombre": "Cálculo III",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CÁLC III",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c10"
+            ]
+        },
+        {
+            "codigo": "FI251",
+            "id": "ee-c05",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FÍSI II",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c01"
+            ]
+        },
+        {
+            "codigo": "IM261",
+            "id": "es-c01",
+            "nombre": "Introducción a la Ingeniería de Minas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IIM",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c06"
+            ]
+        },
+        {
+            "codigo": "GO251",
+            "id": "ee-c06",
+            "nombre": "Geología Estructural",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GE",
+            "ciclo": 3,
+            "prerequisitos": [
+                "ee-c01"
+            ]
+        },
+        {
+            "codigo": "IF251",
+            "id": "ee-c07",
+            "nombre": "Base de Datos y Programación Digital",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "BDPD",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c08"
+            ]
+        },
+        {
+            "codigo": "IM252",
+            "id": "ee-c08",
+            "nombre": "Estática en Ingeniería de Minas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EIM",
+            "ciclo": 4,
+            "prerequisitos": [
+                "eg-c01"
+            ]
+        },
+        {
+            "codigo": "QU252",
+            "id": "ee-c09",
+            "nombre": "Mineralogía Sistemática",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MS",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c03"
+            ]
+        },
+        {
+            "codigo": "IM262",
+            "id": "es-c02",
+            "nombre": "Minería General",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MG",
+            "ciclo": 4,
+            "prerequisitos": [
+                "es-c01"
+            ]
+        },
+        {
+            "codigo": "IM253",
+            "id": "ee-c10",
+            "nombre": "Minería y Rocas Económicas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MRE",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c03"
+            ]
+        },
+        {
+            "codigo": "IM254",
+            "id": "ee-c11",
+            "nombre": "Topografía Minera I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TM I",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c02"
+            ]
+        },
+        {
+            "codigo": "GO252",
+            "id": "ee-c12",
+            "nombre": "Geología de Yacimientos de Minerales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GYM",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c06"
+            ]
+        },
+        {
+            "codigo": "IM351",
+            "id": "ee-c13",
+            "nombre": "Estadística Aplicada a Problemas Mineros",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EAPM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c04"
+            ]
+        },
+        {
+            "codigo": "IM352",
+            "id": "ee-c14",
+            "nombre": "Metodología de la Investigación Minera",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MIM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "es-c02"
+            ]
+        },
+        {
+            "codigo": "IM361",
+            "id": "es-c03",
+            "nombre": "Topografía Minera II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TM II",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c11"
+            ]
+        },
+        {
+            "codigo": "IM362",
+            "id": "es-c04",
+            "nombre": "Servicios Auxiliares en Minería",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SAM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "es-c02"
+            ]
+        },
+        {
+            "codigo": "FI351",
+            "id": "ee-c15",
+            "nombre": "Termodinámica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TERM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c05"
+            ]
+        },
+        {
+            "codigo": "IM363",
+            "id": "ee-c16",
+            "nombre": "Mecánica de Rocas I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MR I",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c08"
+            ]
+        },
+        {
+            "codigo": "IM364",
+            "id": "es-c05",
+            "nombre": "Métodos de Explotación Subterránea",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MES",
+            "ciclo": 6,
+            "prerequisitos": [
+                "es-c04"
+            ]
+        },
+        {
+            "codigo": "IM365",
+            "id": "es-c06",
+            "nombre": "Comportamiento Organizacional en Minería",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "COM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "es-c04"
+            ]
+        },
+        {
+            "codigo": "IM366",
+            "id": "es-c07",
+            "nombre": "Análisis de Sistemas Mineros",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ASM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c13"
+            ]
+        },
+        {
+            "codigo": "IM367",
+            "id": "es-c08",
+            "nombre": "Maquinaria y Equipo Minero",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MEM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c15"
+            ]
+        },
+        {
+            "codigo": "IM368",
+            "id": "es-c09",
+            "nombre": "Mecánica de Rocas II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MR II",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c16"
+            ]
+        },
+        {
+            "codigo": "IM369",
+            "id": "es-c10",
+            "nombre": "Geoestadística Aplicada a la Minería",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GAM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c13"
+            ]
+        },
+        {
+            "codigo": "IM460",
+            "id": "es-c11",
+            "nombre": "Métodos de Explotación Superficial",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MES",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c05"
+            ]
+        },
+        {
+            "codigo": "IM461",
+            "id": "es-c12",
+            "nombre": "Control de Operaciones Mineras",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "COM",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c07"
+            ]
+        },
+        {
+            "codigo": "IM462",
+            "id": "es-c13",
+            "nombre": "Transporte y Extracción en Minería",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TEM",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c08"
+            ]
+        },
+        {
+            "codigo": "IM463",
+            "id": "es-c14",
+            "nombre": "Ventilación de Minas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "VM",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c05"
+            ]
+        },
+        {
+            "codigo": "IM464",
+            "id": "es-c15",
+            "nombre": "Modelamiento y Optimización de Procesos Mineros",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MOPM",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c07"
+            ]
+        },
+        {
+            "codigo": "IM465",
+            "id": "es-c16",
+            "nombre": "Drenaje de Minas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DM",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c05"
+            ]
+        },
+        {
+            "codigo": "ED480",
+            "id": "aex-c01",
+            "nombre": "Manifestaciones Artísticas y Deportivas",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "MAD",
+            "ciclo": 7
+        },
+        {
+            "codigo": "IM466",
+            "id": "es-c17",
+            "nombre": "Economía Minera y Valoración de Minas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EMVM",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c13"
+            ]
+        },
+        {
+            "codigo": "IM467",
+            "id": "es-c18",
+            "nombre": "Ingeniería de Túneles",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IT",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c14"
+            ]
+        },
+        {
+            "codigo": "IM468",
+            "id": "es-c19",
+            "nombre": "Ingeniería en Perforación y Voladura de Rocas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IPVR",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c09",
+                "es-c11"
+            ]
+        },
+        {
+            "codigo": "IM469",
+            "id": "es-c20",
+            "nombre": "Seguridad y Salud Ocupacional en Minería",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SSOM",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c14"
+            ]
+        },
+        {
+            "codigo": "IM470",
+            "id": "es-c21",
+            "nombre": "Inglés Técnico (Examen de Suficiencia)",
+            "creditos": 0,
+            "grupoId": "es",
+            "abreviatura": "IT",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IM471",
+            "id": "eee-c01",
+            "nombre": "Electivo de Especialidad 1",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 1",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IM472",
+            "id": "eee-c02",
+            "nombre": "Electivo de Especialidad 2",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 2",
+            "ciclo": 8
+        },
+        {
+            "codigo": "IM550",
+            "id": "es-c22",
+            "nombre": "Tecnología e Innovación en Minería",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TIM",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c19"
+            ]
+        },
+        {
+            "codigo": "IM551",
+            "id": "es-c23",
+            "nombre": "Formulación y Evaluación de Proyectos Mineros",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FEPM",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c17"
+            ]
+        },
+        {
+            "codigo": "IM552",
+            "id": "es-c24",
+            "nombre": "Ingeniería Ambiental y Desarrollo Sostenible en Minería",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IADSM",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c20"
+            ]
+        },
+        {
+            "codigo": "IM553",
+            "id": "es-c25",
+            "nombre": "Diseño y Planeamiento de Minas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DPM",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c19"
+            ]
+        },
+        {
+            "codigo": "IM580",
+            "id": "aex-c02",
+            "nombre": "Actividades de Proyección Social",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "APS",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IM571",
+            "id": "eee-c03",
+            "nombre": "Electivo de Especialidad 3",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 3",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IM572",
+            "id": "eee-c04",
+            "nombre": "Electivo de Especialidad 4",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 4",
+            "ciclo": 9
+        },
+        {
+            "codigo": "IM554",
+            "id": "es-c26",
+            "nombre": "Diseño de Construcciones Mineras",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DCM",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c18"
+            ]
+        },
+        {
+            "codigo": "IM555",
+            "id": "es-c27",
+            "nombre": "Plan de Cierre y Rehabilitación de Minas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PCRM",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c24"
+            ]
+        },
+        {
+            "codigo": "IM556",
+            "id": "es-c28",
+            "nombre": "Gestión Estratégica de Empresas Mineras",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GEEM",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c15"
+            ]
+        },
+        {
+            "codigo": "IM557",
+            "id": "es-c29",
+            "nombre": "Experiencia de Diseño en Ingeniería de Minas",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "EDIM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IM558",
+            "id": "es-c30",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "TI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IM590",
+            "id": "ppp-c01",
+            "nombre": "Práctica Supervisada Preprofesional",
+            "creditos": 1,
+            "grupoId": "ppp",
+            "abreviatura": "PSP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IM573",
+            "id": "eee-c05",
+            "nombre": "Electivo de Especialidad 5",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 5",
+            "ciclo": 10
+        },
+        {
+            "codigo": "IM574",
+            "id": "eee-c06",
+            "nombre": "Electivo de Especialidad 6",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 6",
+            "ciclo": 10
+        }
+    ]
+}

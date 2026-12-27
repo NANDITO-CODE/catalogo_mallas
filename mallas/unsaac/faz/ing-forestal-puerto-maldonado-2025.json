@@ -1,0 +1,749 @@
+{
+    "facultad": "Agronomía y Zootecnia",
+    "id": "ing_forestal_puerto_maldonado_unsaac_2025",
+    "nombre": "Ingeniería Forestal (Puerto Maldonado)",
+    "universidad": "UNSAAC",
+    "filial": "Puerto Maldonado",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 10,
+            "minCreditos": 37,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Formación Profesional Básica",
+            "color": "#5DADE2",
+            "minCursos": 37,
+            "minCreditos": 126,
+            "abreviatura": "FPB"
+        },
+        {
+            "id": "es",
+            "nombre": "Obligatorios de Formación Especializada",
+            "color": "#27AE60",
+            "minCursos": 8,
+            "minCreditos": 25,
+            "abreviatura": "OFE"
+        },
+        {
+            "id": "eee",
+            "nombre": "Electivos de Especialidad",
+            "color": "#9B59B6",
+            "minCursos": 7,
+            "minCreditos": 20,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E67E22",
+            "minCursos": 2,
+            "minCreditos": 2,
+            "abreviatura": "AEX"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "FOG01AFO",
+            "id": "eg-c01",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AFO",
+            "id": "eg-c02",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LCG01AFO",
+            "id": "eg-c03",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG05AFO",
+            "id": "eg-c04",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MATE I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG03AFO",
+            "id": "eg-c05",
+            "nombre": "Química General e Inorgánica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QGI",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FOG02AFO",
+            "id": "ee-c01",
+            "nombre": "Biología General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "BG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG03AFO",
+            "id": "eg-c06",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FIG03AFO",
+            "id": "eg-c07",
+            "nombre": "Física General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG07AFO",
+            "id": "eg-c08",
+            "nombre": "Matemática II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MATE II",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c04"
+            ]
+        },
+        {
+            "codigo": "IFG01AFO",
+            "id": "eg-c09",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QUG04AFO",
+            "id": "eg-c10",
+            "nombre": "Química Orgánica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QO",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c05"
+            ]
+        },
+        {
+            "codigo": "GOG03AFO",
+            "id": "ee-c02",
+            "nombre": "Introducción a las Ciencias Forestales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ICF",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG08AFO",
+            "id": "ee-c03",
+            "nombre": "Cálculo",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CÁLC",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c08"
+            ]
+        },
+        {
+            "codigo": "FO211AFO",
+            "id": "ee-c04",
+            "nombre": "Morfología y Sistemática Forestal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MSF",
+            "ciclo": 3,
+            "prerequisitos": [
+                "ee-c01"
+            ]
+        },
+        {
+            "codigo": "FO931AFO",
+            "id": "ee-c05",
+            "nombre": "Química Ambiental",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "QA",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c05"
+            ]
+        },
+        {
+            "codigo": "CB164AFO",
+            "id": "ee-c06",
+            "nombre": "Zoología General",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ZG",
+            "ciclo": 3,
+            "prerequisitos": [
+                "ee-c01"
+            ]
+        },
+        {
+            "codigo": "IC550AFO",
+            "id": "ee-c07",
+            "nombre": "Topografía y Cartografía",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TC",
+            "ciclo": 3
+        },
+        {
+            "codigo": "EC162AFO",
+            "id": "ee-c08",
+            "nombre": "Economía",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ECON",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c04"
+            ]
+        },
+        {
+            "codigo": "TAX14AFO",
+            "id": "aex-c01",
+            "nombre": "Danza y Música",
+            "creditos": 1,
+            "grupoId": "aex",
+            "abreviatura": "DM",
+            "ciclo": 3
+        },
+        {
+            "codigo": "FO212AFO",
+            "id": "ee-c09",
+            "nombre": "Dendrología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "DEND",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c04"
+            ]
+        },
+        {
+            "codigo": "FOX11AFO",
+            "id": "ee-c10",
+            "nombre": "Anatomía de la Madera",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "AM",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c04"
+            ]
+        },
+        {
+            "codigo": "ELECT1",
+            "id": "eee-c01",
+            "nombre": "Electivo 1",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 1",
+            "ciclo": 4
+        },
+        {
+            "codigo": "QU206AFO",
+            "id": "ee-c11",
+            "nombre": "Bioquímica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "BIOQ",
+            "ciclo": 4,
+            "prerequisitos": [
+                "eg-c10"
+            ]
+        },
+        {
+            "codigo": "FO305AFO",
+            "id": "ee-c12",
+            "nombre": "Entomología Forestal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EF",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c06"
+            ]
+        },
+        {
+            "codigo": "FO914AFO",
+            "id": "ee-c13",
+            "nombre": "Manejo de Equipos Forestales y Ambientales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MEFA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FO003AFO",
+            "id": "aex-c02",
+            "nombre": "Recreación Forestal",
+            "creditos": 1,
+            "grupoId": "aex",
+            "abreviatura": "RF",
+            "ciclo": 4
+        },
+        {
+            "codigo": "CBX12AFO",
+            "id": "ee-c14",
+            "nombre": "Fisiología Vegetal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FV",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c11"
+            ]
+        },
+        {
+            "codigo": "ELECT2",
+            "id": "eee-c02",
+            "nombre": "Electivo 2",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 2",
+            "ciclo": 5
+        },
+        {
+            "codigo": "FO916AFO",
+            "id": "ee-c15",
+            "nombre": "Taxonomía Forestal I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TF I",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c09"
+            ]
+        },
+        {
+            "codigo": "FOX41AFO",
+            "id": "ee-c16",
+            "nombre": "Propiedades de la Madera",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c10"
+            ]
+        },
+        {
+            "codigo": "FO327AFO",
+            "id": "ee-c17",
+            "nombre": "Dasometría",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DASO",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c07"
+            ]
+        },
+        {
+            "codigo": "FO310AFO",
+            "id": "ee-c18",
+            "nombre": "Suelos Forestales",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "SF",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c05"
+            ]
+        },
+        {
+            "codigo": "FO335AFO",
+            "id": "ee-c19",
+            "nombre": "Ordenamiento e Inventarios Forestales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "OIF",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c17"
+            ]
+        },
+        {
+            "codigo": "FO918AFO",
+            "id": "ee-c20",
+            "nombre": "Bioestadística Forestal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "BF",
+            "ciclo": 6,
+            "prerequisitos": [
+                "eg-c06"
+            ]
+        },
+        {
+            "codigo": "FO919AFO",
+            "id": "ee-c21",
+            "nombre": "Taxonomía Forestal II",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TF II",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c15"
+            ]
+        },
+        {
+            "codigo": "FO920AFO",
+            "id": "ee-c22",
+            "nombre": "Procesos de Secado y Preservado de la Madera",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PSPM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c16"
+            ]
+        },
+        {
+            "codigo": "FO331AFO",
+            "id": "ee-c23",
+            "nombre": "Patología Forestal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PF",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c12"
+            ]
+        },
+        {
+            "codigo": "FO328AFO",
+            "id": "ee-c24",
+            "nombre": "Ecología Forestal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EF",
+            "ciclo": 6,
+            "prerequisitos": [
+                "eg-c01"
+            ]
+        },
+        {
+            "codigo": "ELECT3",
+            "id": "eee-c03",
+            "nombre": "Electivo 3",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 3",
+            "ciclo": 6
+        },
+        {
+            "codigo": "FO922AFO",
+            "id": "ee-c25",
+            "nombre": "Tecnología de la Industria Forestal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TIF",
+            "ciclo": 7,
+            "prerequisitos": [
+                "ee-c22"
+            ]
+        },
+        {
+            "codigo": "FO932AFO",
+            "id": "ee-c26",
+            "nombre": "Estudio de Impacto Ambiental",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "EIA",
+            "ciclo": 7,
+            "prerequisitos": [
+                "ee-c24"
+            ]
+        },
+        {
+            "codigo": "FO334AFO",
+            "id": "ee-c27",
+            "nombre": "Sistemas de Información Geográfica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "SIG",
+            "ciclo": 7,
+            "prerequisitos": [
+                "ee-c24"
+            ]
+        },
+        {
+            "codigo": "FO933AFO",
+            "id": "ee-c28",
+            "nombre": "Fauna Silvestre",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FO338AFO",
+            "id": "ee-c29",
+            "nombre": "Costos y Valoración Forestal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CVF",
+            "ciclo": 7,
+            "prerequisitos": [
+                "ee-c08"
+            ]
+        },
+        {
+            "codigo": "ELECT4",
+            "id": "eee-c04",
+            "nombre": "Electivo 4",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 4",
+            "ciclo": 7
+        },
+        {
+            "codigo": "FO923AFO",
+            "id": "ee-c30",
+            "nombre": "Derecho y Legislación Ambiental y Forestal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DLAF",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FO333AFO",
+            "id": "ee-c31",
+            "nombre": "Diseños Experimentales Forestales",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "DEF",
+            "ciclo": 8,
+            "prerequisitos": [
+                "ee-c20"
+            ]
+        },
+        {
+            "codigo": "FO101AFO",
+            "id": "ee-c32",
+            "nombre": "Metodología de la Investigación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MI",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FO924AFO",
+            "id": "ee-c33",
+            "nombre": "Sistemas Silviculturales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "SS",
+            "ciclo": 8,
+            "prerequisitos": [
+                "ee-c24"
+            ]
+        },
+        {
+            "codigo": "FO403AFO",
+            "id": "es-c01",
+            "nombre": "Transformación Forestal No Maderable",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TFNM",
+            "ciclo": 8,
+            "prerequisitos": [
+                "ee-c24"
+            ]
+        },
+        {
+            "codigo": "ELECT5",
+            "id": "eee-c05",
+            "nombre": "Electivo 5",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 5",
+            "ciclo": 8
+        },
+        {
+            "codigo": "FO925AFO",
+            "id": "es-c02",
+            "nombre": "Fotogrametría",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "FOTO",
+            "ciclo": 8,
+            "prerequisitos": [
+                "ee-c27"
+            ]
+        },
+        {
+            "codigo": "FO926AFO",
+            "id": "ee-c34",
+            "nombre": "Tesis I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TESI I",
+            "ciclo": 9,
+            "prerequisitos": [
+                "ee-c32"
+            ]
+        },
+        {
+            "codigo": "FO343AFO",
+            "id": "ee-c35",
+            "nombre": "Gestión Empresarial Forestal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GEF",
+            "ciclo": 9,
+            "prerequisitos": [
+                "ee-c29"
+            ]
+        },
+        {
+            "codigo": "FO339AFO",
+            "id": "ee-c36",
+            "nombre": "Formulación y Evaluación de Proyectos Forestales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FEPF",
+            "ciclo": 9,
+            "prerequisitos": [
+                "ee-c29"
+            ]
+        },
+        {
+            "codigo": "ELECT6",
+            "id": "eee-c06",
+            "nombre": "Electivo 6",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 6",
+            "ciclo": 9
+        },
+        {
+            "codigo": "FO909AFO",
+            "id": "es-c03",
+            "nombre": "Auditoría Forestal",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "AF",
+            "ciclo": 9,
+            "prerequisitos": [
+                "ee-c35"
+            ]
+        },
+        {
+            "codigo": "FO405AFO",
+            "id": "es-c04",
+            "nombre": "Manejo de Cuencas Hidrográficas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MCH",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c02"
+            ]
+        },
+        {
+            "codigo": "FO928AFO",
+            "id": "ee-c37",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TI",
+            "ciclo": 10,
+            "prerequisitos": [
+                "ee-c34"
+            ]
+        },
+        {
+            "codigo": "FO409AFO",
+            "id": "es-c05",
+            "nombre": "Certificaciones Forestales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CF",
+            "ciclo": 10,
+            "prerequisitos": [
+                "ee-c35"
+            ]
+        },
+        {
+            "codigo": "FO929AFO",
+            "id": "es-c06",
+            "nombre": "Gestión de Áreas Naturales Protegidas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GÁNP",
+            "ciclo": 10,
+            "prerequisitos": [
+                "ee-c24"
+            ]
+        },
+        {
+            "codigo": "FO407AFO",
+            "id": "es-c07",
+            "nombre": "Diseños y Construcciones Forestales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DCF",
+            "ciclo": 10,
+            "prerequisitos": [
+                "ee-c16"
+            ]
+        },
+        {
+            "codigo": "ELECT7",
+            "id": "eee-c07",
+            "nombre": "Electivo 7",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 7",
+            "ciclo": 10
+        },
+        {
+            "codigo": "FO934AFO",
+            "id": "es-c08",
+            "nombre": "Aprovechamiento Forestal",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "AF",
+            "ciclo": 10,
+            "prerequisitos": [
+                "ee-c35"
+            ]
+        }
+    ]
+}

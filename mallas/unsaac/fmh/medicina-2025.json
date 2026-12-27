@@ -242,7 +242,7 @@
         {
             "codigo": "MH502",
             "id": "es-c02",
-            "nombre": "Semiología, Fisiopatología y Clínica Endocrino",
+            "nombre": "Semiología, Fisiopatología y Clínica Endocrinológica",
             "creditos": 5,
             "grupoId": "es",
             "abreviatura": "SFCE",
@@ -287,7 +287,7 @@
         {
             "codigo": "MH602",
             "id": "es-c05",
-            "nombre": "Semiología, Fisiopatología y Clínica Cardiología",
+            "nombre": "Semiología, Fisiopatología y Clínica Cardiológica",
             "creditos": 5,
             "grupoId": "es",
             "abreviatura": "SFCC",
@@ -548,7 +548,7 @@
         {
             "codigo": "MH1104",
             "id": "es-c32",
-            "nombre": "Medicina Quirúrgicas",
+            "nombre": "Medicina Quirúrgica",
             "creditos": 4,
             "grupoId": "es",
             "abreviatura": "MQ",
@@ -647,7 +647,7 @@
         {
             "codigo": "MH1304",
             "id": "es-c43",
-            "nombre": "Medicina Materno Infantil",
+            "nombre": "Medicina Materno-Infantil",
             "creditos": 4,
             "grupoId": "es",
             "abreviatura": "MMI",
@@ -665,7 +665,7 @@
         {
             "codigo": "MH1402",
             "id": "es-c45",
-            "nombre": "Internado de Gineco Obstetricia",
+            "nombre": "Internado de Ginecobstetricia",
             "creditos": 14,
             "grupoId": "es",
             "abreviatura": "IGO",

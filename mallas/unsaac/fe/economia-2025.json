@@ -106,7 +106,7 @@
         {
             "codigo": "EGNEW10",
             "id": "ee-c02",
-            "nombre": "Introducción a la Micro y Macro Economía",
+            "nombre": "Introducción a la Micro y Macroeconomía",
             "creditos": 4,
             "grupoId": "ee",
             "abreviatura": "IME",
@@ -530,7 +530,7 @@
         {
             "codigo": "T-EC659",
             "id": "es-c10",
-            "nombre": "Práctica Pre Profesional",
+            "nombre": "Práctica Preprofesional",
             "creditos": 5,
             "grupoId": "es",
             "abreviatura": "PPP",

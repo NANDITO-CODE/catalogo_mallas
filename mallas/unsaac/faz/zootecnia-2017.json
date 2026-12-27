@@ -104,7 +104,7 @@
         {
             "codigo": "DR901AZO",
             "id": "eg06",
-            "nombre": "Constitución Política y DDHH",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CONST",
@@ -243,7 +243,7 @@
         {
             "codigo": "GA401AZO",
             "id": "ee09",
-            "nombre": "Fisiología de Pasturas y pastizales",
+            "nombre": "Fisiología de Pasturas y Pastizales",
             "creditos": 3,
             "grupoId": "ee",
             "abreviatura": "FIS PAS",
@@ -382,7 +382,7 @@
         {
             "codigo": "GA604AZO",
             "id": "eeo11",
-            "nombre": "Manejo de Pasturas y pastizales",
+            "nombre": "Manejo de Pasturas y Pastizales",
             "creditos": 3,
             "grupoId": "eeo",
             "prerequisitos": ["ee09"],
@@ -568,7 +568,7 @@
         {
             "codigo": "GA906AZO",
             "id": "eeo27",
-            "nombre": "Planificación y formulación de proyectos Pecuarios",
+            "nombre": "Planificación y formulación de proyectos pecuarios",
             "creditos": 4,
             "grupoId": "eeo",
             "abreviatura": "PLAN PROY",
@@ -640,7 +640,7 @@
         {
             "codigo": "GA01",
             "id": "ppp01",
-            "nombre": "Práctica Pre Profesional I",
+            "nombre": "Práctica Preprofesional I",
             "creditos": 3,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -649,7 +649,7 @@
         {
             "codigo": "GA102",
             "id": "ppp02",
-            "nombre": "Práctica Pre Profesional II",
+            "nombre": "Práctica Preprofesional II",
             "creditos": 3,
             "grupoId": "ppp",
             "prerequisitos": ["ppp01"],

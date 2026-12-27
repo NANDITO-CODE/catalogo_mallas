@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#3498DB",
             "minCursos": 1,
             "minCreditos": 3,

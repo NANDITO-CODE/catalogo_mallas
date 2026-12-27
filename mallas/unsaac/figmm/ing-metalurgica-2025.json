@@ -1,0 +1,744 @@
+{
+    "facultad": "Ingeniería Geológica, Minas y Metalúrgica",
+    "id": "ing_metalurgica_unsaac_2025",
+    "nombre": "Ingeniería Metalúrgica",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 12,
+            "minCreditos": 44,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 17,
+            "minCreditos": 63,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad Obligatorios",
+            "color": "#27AE60",
+            "minCursos": 25,
+            "minCreditos": 93,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "eee",
+            "nombre": "Estudios de Especialidad Electivos",
+            "color": "#9B59B6",
+            "minCursos": 5,
+            "minCreditos": 15,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E67E22",
+            "minCursos": 2,
+            "minCreditos": 2,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Preprofesionales",
+            "color": "#E74C3C",
+            "minCursos": 1,
+            "minCreditos": 3,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "QUG01AMT",
+            "id": "eg-c01",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG01AMT",
+            "id": "eg-c02",
+            "nombre": "Álgebra y Geometría Analítica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "ÁGA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG02AMT",
+            "id": "eg-c03",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CÁLC I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FIG01AMT",
+            "id": "eg-c04",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FÍSI I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MLG01AMT",
+            "id": "eg-c05",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01AMT",
+            "id": "eg-c06",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MLG02AMT",
+            "id": "eg-c07",
+            "nombre": "Metalurgia General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03AMT",
+            "id": "eg-c08",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG04AMT",
+            "id": "eg-c09",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CÁLC II",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c03"
+            ]
+        },
+        {
+            "codigo": "MLG03AMT",
+            "id": "eg-c10",
+            "nombre": "Conformado de Metales",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CM",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01AMT",
+            "id": "eg-c11",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "LCG01AMT",
+            "id": "eg-c12",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "GO951AMT",
+            "id": "ee-c01",
+            "nombre": "Mineralogía General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MG",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c01"
+            ]
+        },
+        {
+            "codigo": "ML102AMT",
+            "id": "ee-c02",
+            "nombre": "Fisicoquímica Metalúrgica I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FM I",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c01"
+            ]
+        },
+        {
+            "codigo": "ML101AMT",
+            "id": "ee-c03",
+            "nombre": "Metalurgia Química",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MQ",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c01"
+            ]
+        },
+        {
+            "codigo": "FIG02AMT",
+            "id": "ee-c04",
+            "nombre": "Fundamentos de Oscilaciones, Ondas y Fluidos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FOOF",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c04"
+            ]
+        },
+        {
+            "codigo": "GO108AMT",
+            "id": "ee-c05",
+            "nombre": "Geología General",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GG",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c01"
+            ]
+        },
+        {
+            "codigo": "ELECT1",
+            "id": "eee-c01",
+            "nombre": "Electivo de Especialidad 1",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 1",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ML201AMT",
+            "id": "es-c01",
+            "nombre": "Preparación Mecánica de Minerales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PMM",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c01"
+            ]
+        },
+        {
+            "codigo": "ML104AMT",
+            "id": "es-c02",
+            "nombre": "Fundamentos de la Ingeniería Metalúrgica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FIM",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c02"
+            ]
+        },
+        {
+            "codigo": "ML103AMT",
+            "id": "ee-c06",
+            "nombre": "Fisicoquímica Metalúrgica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FM II",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c02"
+            ]
+        },
+        {
+            "codigo": "ML105AMT",
+            "id": "ee-c07",
+            "nombre": "Metodología de la Investigación Metalúrgica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MIM",
+            "ciclo": 4,
+            "prerequisitos": [
+                "eg-c08"
+            ]
+        },
+        {
+            "codigo": "FIG03AMT",
+            "id": "ee-c08",
+            "nombre": "Fundamentos de Electromagnetismo",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FE",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c04"
+            ]
+        },
+        {
+            "codigo": "IM291AMT",
+            "id": "ee-c09",
+            "nombre": "Minería General",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "MG",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c05"
+            ]
+        },
+        {
+            "codigo": "ML202AMT",
+            "id": "es-c03",
+            "nombre": "Concentración de Minerales I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CM I",
+            "ciclo": 5,
+            "prerequisitos": [
+                "es-c01"
+            ]
+        },
+        {
+            "codigo": "ML107AMT",
+            "id": "ee-c10",
+            "nombre": "Transporte de Fluidos en Plantas Metalúrgicas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TFPM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "es-c02"
+            ]
+        },
+        {
+            "codigo": "ML108AMT",
+            "id": "ee-c11",
+            "nombre": "Termodinámica Metalúrgica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c06"
+            ]
+        },
+        {
+            "codigo": "ML106AMT",
+            "id": "ee-c12",
+            "nombre": "Análisis Químico e Instrumental",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "AQI",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c03"
+            ]
+        },
+        {
+            "codigo": "ML109AMT",
+            "id": "es-c04",
+            "nombre": "Mecánica de Materiales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c08"
+            ]
+        },
+        {
+            "codigo": "ML501AMT",
+            "id": "ee-c13",
+            "nombre": "Ingeniería Ambiental Metalúrgica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "IAM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c06"
+            ]
+        },
+        {
+            "codigo": "ML203AMT",
+            "id": "es-c05",
+            "nombre": "Concentración de Minerales II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CM II",
+            "ciclo": 6,
+            "prerequisitos": [
+                "es-c03"
+            ]
+        },
+        {
+            "codigo": "ML110AMT",
+            "id": "ee-c14",
+            "nombre": "Transferencia de Calor y Masa en Procesos Metalúrgicos",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TCMPM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c10"
+            ]
+        },
+        {
+            "codigo": "ML112AMT",
+            "id": "es-c06",
+            "nombre": "Dibujo y Diseño Metalúrgico",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "DDM",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ML111AMT",
+            "id": "es-c07",
+            "nombre": "Modelamiento y Simulación en Procesos Metalúrgicos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MSPM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c11"
+            ]
+        },
+        {
+            "codigo": "ML301AMT",
+            "id": "ee-c15",
+            "nombre": "Ciencia de los Materiales",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "CM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "es-c04"
+            ]
+        },
+        {
+            "codigo": "ELECT2",
+            "id": "eee-c02",
+            "nombre": "Electivo de Especialidad 2",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 2",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ML204AMT",
+            "id": "es-c08",
+            "nombre": "Pirometalurgia",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PIRO",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c05"
+            ]
+        },
+        {
+            "codigo": "ML205AMT",
+            "id": "es-c09",
+            "nombre": "Siderurgia",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SIDE",
+            "ciclo": 7,
+            "prerequisitos": [
+                "ee-c14"
+            ]
+        },
+        {
+            "codigo": "ML114AMT",
+            "id": "es-c10",
+            "nombre": "Cinética y Diseño de Reactores Metalúrgicos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CDRM",
+            "ciclo": 7,
+            "prerequisitos": [
+                "ee-c14"
+            ]
+        },
+        {
+            "codigo": "ML113AMT",
+            "id": "ee-c16",
+            "nombre": "Control y Automatización de Procesos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "CAP",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c07"
+            ]
+        },
+        {
+            "codigo": "ML502AMT",
+            "id": "ee-c17",
+            "nombre": "Seguridad y Salud en el Trabajo",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "SST",
+            "ciclo": 7,
+            "prerequisitos": [
+                "ee-c13"
+            ]
+        },
+        {
+            "codigo": "ELECT3",
+            "id": "eee-c03",
+            "nombre": "Electivo de Especialidad 3",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 3",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ML206AMT",
+            "id": "es-c11",
+            "nombre": "Hidrometalurgia",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "HIDR",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c08"
+            ]
+        },
+        {
+            "codigo": "ML115AMT",
+            "id": "es-c12",
+            "nombre": "Metalurgia Física",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "MF",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "ML401AMT",
+            "id": "es-c13",
+            "nombre": "Mecanización de Metales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MM",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "ML503AMT",
+            "id": "es-c14",
+            "nombre": "Gestión de Empresas Metalúrgicas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GEM",
+            "ciclo": 8,
+            "prerequisitos": [
+                "ee-c17"
+            ]
+        },
+        {
+            "codigo": "ML116AMT",
+            "id": "es-c15",
+            "nombre": "Diseño Experimental Metalúrgico",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DEM",
+            "ciclo": 8,
+            "prerequisitos": [
+                "ee-c16"
+            ]
+        },
+        {
+            "codigo": "ELECT4",
+            "id": "eee-c04",
+            "nombre": "Electivo de Especialidad 4",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 4",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ML302AMT",
+            "id": "es-c16",
+            "nombre": "Electrometalurgia",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "ELEC",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c11"
+            ]
+        },
+        {
+            "codigo": "ML402AMT",
+            "id": "es-c17",
+            "nombre": "Fundición y Moldeo",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FM",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "ML403AMT",
+            "id": "es-c18",
+            "nombre": "Tratamientos Térmicos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TT",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c12"
+            ]
+        },
+        {
+            "codigo": "ML207AMT",
+            "id": "es-c19",
+            "nombre": "Metalurgia del Oro y la Plata",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MOP",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c11"
+            ]
+        },
+        {
+            "codigo": "ML117AMT",
+            "id": "es-c20",
+            "nombre": "Formulación y Evaluación de Proyectos Metalúrgicos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FEPM",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c14"
+            ]
+        },
+        {
+            "codigo": "ML601AMT",
+            "id": "aex-c01",
+            "nombre": "Música",
+            "creditos": 1,
+            "grupoId": "aex",
+            "abreviatura": "MÚSI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ML303AMT",
+            "id": "es-c21",
+            "nombre": "Corrosión y Protección de Materiales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CPM",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c16"
+            ]
+        },
+        {
+            "codigo": "ML405AMT",
+            "id": "es-c22",
+            "nombre": "Joyería y Orfebrería",
+            "creditos": 1,
+            "grupoId": "es",
+            "abreviatura": "JO",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c17"
+            ]
+        },
+        {
+            "codigo": "ML404AMT",
+            "id": "es-c23",
+            "nombre": "Metalurgia de la Soldadura",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MS",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c18"
+            ]
+        },
+        {
+            "codigo": "ML119AMT",
+            "id": "es-c24",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TI",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c15"
+            ]
+        },
+        {
+            "codigo": "ML118AMT",
+            "id": "es-c25",
+            "nombre": "Diseño de Plantas Metalúrgicas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DPM",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c20"
+            ]
+        },
+        {
+            "codigo": "ML602AMT",
+            "id": "aex-c02",
+            "nombre": "Educación Física",
+            "creditos": 1,
+            "grupoId": "aex",
+            "abreviatura": "EF",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT5",
+            "id": "eee-c05",
+            "nombre": "Electivo de Especialidad 5",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 5",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ML701",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Preprofesionales",
+            "creditos": 3,
+            "grupoId": "ppp",
+            "abreviatura": "PP",
+            "ciclo": 10
+        }
+    ]
+}

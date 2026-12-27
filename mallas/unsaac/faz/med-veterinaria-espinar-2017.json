@@ -1,0 +1,656 @@
+{
+    "facultad": "Agronomía y Zootecnia",
+    "id": "med_veterinaria_espinar_unsaac_2017",
+    "nombre": "Medicina Veterinaria (Espinar)",
+    "universidad": "UNSAAC",
+    "filial": "Espinar",
+    "ciclos": 10,
+    "planAnio": 2017,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 14,
+            "minCreditos": 42,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 21,
+            "minCreditos": 78,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad",
+            "color": "#27AE60",
+            "minCursos": 29,
+            "minCreditos": 93,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "eee",
+            "nombre": "Estudios de Especialidad Electivos",
+            "color": "#9B59B6",
+            "minCursos": 2,
+            "minCreditos": 4,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Preprofesionales",
+            "color": "#E74C3C",
+            "minCursos": 1,
+            "minCreditos": 5,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "ME012",
+            "id": "eg-c01",
+            "nombre": "Matemática Básica I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MB I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QU014",
+            "id": "eg-c02",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ED015",
+            "id": "eg-c03",
+            "nombre": "Métodos y Técnicas de Aprendizaje",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "MTA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LC016",
+            "id": "eg-c04",
+            "nombre": "Redacción y Comunicación",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "RC",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MV013",
+            "id": "eg-c05",
+            "nombre": "Anatomía I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "ANAT I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CB011",
+            "id": "eg-c06",
+            "nombre": "Biología General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FI021",
+            "id": "ee-c01",
+            "nombre": "Biofísica",
+            "creditos": 5,
+            "grupoId": "ee",
+            "abreviatura": "BIOF",
+            "ciclo": 2
+        },
+        {
+            "codigo": "QU024",
+            "id": "eg-c07",
+            "nombre": "Bioquímica I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BIOQ I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ME022",
+            "id": "eg-c08",
+            "nombre": "Matemática Básica II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MB II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MV023",
+            "id": "ee-c02",
+            "nombre": "Anatomía II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "ANAT II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FP026",
+            "id": "eg-c09",
+            "nombre": "Ética y Valores",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "ÉV",
+            "ciclo": 2
+        },
+        {
+            "codigo": "DE025",
+            "id": "eg-c10",
+            "nombre": "Constitución Política y Derechos Humanos",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "CPDH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MV033",
+            "id": "ee-c03",
+            "nombre": "Histología I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HIST I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV031",
+            "id": "ee-c04",
+            "nombre": "Microbiología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MICR",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV036",
+            "id": "ee-c05",
+            "nombre": "Parasitología I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PARA I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ME032",
+            "id": "eg-c11",
+            "nombre": "Análisis Matemático",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "AM",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV034",
+            "id": "eg-c12",
+            "nombre": "Zootecnia General",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "ZG",
+            "ciclo": 3
+        },
+        {
+            "codigo": "QU035",
+            "id": "ee-c06",
+            "nombre": "Bioquímica II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "BIOQ II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "MV044",
+            "id": "ee-c07",
+            "nombre": "Fisiología Veterinaria I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FV I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV043",
+            "id": "ee-c08",
+            "nombre": "Histología II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "HIST II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV045",
+            "id": "ee-c09",
+            "nombre": "Parasitología II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PARA II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV041",
+            "id": "ee-c10",
+            "nombre": "Patología Veterinaria I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PV I",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV042",
+            "id": "ee-c11",
+            "nombre": "Bioestadística y Probabilidad",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "BP",
+            "ciclo": 4
+        },
+        {
+            "codigo": "FP046",
+            "id": "eg-c13",
+            "nombre": "Sociología Rural",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "SR",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV047",
+            "id": "ee-c12",
+            "nombre": "Conducta Animal",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "CA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "MV054",
+            "id": "ee-c13",
+            "nombre": "Fisiología Veterinaria II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FV II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV055",
+            "id": "ee-c14",
+            "nombre": "Genética Animal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV051",
+            "id": "ee-c15",
+            "nombre": "Patología Veterinaria II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PV II",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV052",
+            "id": "ee-c16",
+            "nombre": "Inmunología y Virología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "IV",
+            "ciclo": 5
+        },
+        {
+            "codigo": "HI056",
+            "id": "eg-c14",
+            "nombre": "Historia del Perú e Identidad",
+            "creditos": 2,
+            "grupoId": "eg",
+            "abreviatura": "HPI",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV053",
+            "id": "ee-c17",
+            "nombre": "Diseños Experimentales",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "DE",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV057",
+            "id": "ee-c18",
+            "nombre": "Economía Agraria",
+            "creditos": 2,
+            "grupoId": "ee",
+            "abreviatura": "EA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "MV061",
+            "id": "ee-c19",
+            "nombre": "Nutrición Animal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "NA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV066",
+            "id": "ee-c20",
+            "nombre": "Farmacología I",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FARM I",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV062",
+            "id": "es-c01",
+            "nombre": "Reproducción Animal",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "RA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV065",
+            "id": "es-c02",
+            "nombre": "Mejoramiento Genético",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MG",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV064",
+            "id": "es-c03",
+            "nombre": "Enfermedades Infecciosas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV063",
+            "id": "es-c04",
+            "nombre": "Semiología Veterinaria",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SV",
+            "ciclo": 6
+        },
+        {
+            "codigo": "MV075",
+            "id": "ee-c21",
+            "nombre": "Epidemiología y Salud Pública",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ESP",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV073",
+            "id": "es-c05",
+            "nombre": "Alimentación Animal",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "AA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV074",
+            "id": "es-c06",
+            "nombre": "Medicina Interna de Animales Menores",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MIAM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV071",
+            "id": "es-c07",
+            "nombre": "Diagnóstico por Imágenes",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV072",
+            "id": "es-c08",
+            "nombre": "Cirugía Veterinaria de Animales Menores",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CVAM",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV076",
+            "id": "es-c09",
+            "nombre": "Farmacología II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FARM II",
+            "ciclo": 7
+        },
+        {
+            "codigo": "MV081",
+            "id": "es-c10",
+            "nombre": "Investigación Científica I",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IC I",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV082",
+            "id": "es-c11",
+            "nombre": "Cirugía Veterinaria de Animales Mayores",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CVAM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV083",
+            "id": "es-c12",
+            "nombre": "Biotecnología de la Reproducción",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "BR",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV086",
+            "id": "es-c13",
+            "nombre": "Medicina Interna de Animales Mayores",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MIAM",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV084",
+            "id": "es-c14",
+            "nombre": "Producción de Vacunos de Leche",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PVL",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV085",
+            "id": "es-c15",
+            "nombre": "Producción de Alpacas y Llamas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PAL",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV087",
+            "id": "es-c16",
+            "nombre": "Producción de Aves",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "MV091",
+            "id": "es-c17",
+            "nombre": "Investigación Científica II",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IC II",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV097",
+            "id": "es-c18",
+            "nombre": "Producción de Vacunos de Carne",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PVC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV095",
+            "id": "es-c19",
+            "nombre": "Producción de Ovinos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PO",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV096",
+            "id": "es-c20",
+            "nombre": "Producción de Porcinos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PP",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV094",
+            "id": "es-c21",
+            "nombre": "Obstetricia y Neonatología",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ON",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV093",
+            "id": "es-c22",
+            "nombre": "Inspección de Alimentos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV092",
+            "id": "es-c23",
+            "nombre": "Emergencia Animal y Cuidados Intensivos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EACI",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV098",
+            "id": "es-c24",
+            "nombre": "Tecnología de Fibras",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "TF",
+            "ciclo": 9
+        },
+        {
+            "codigo": "MV103",
+            "id": "es-c25",
+            "nombre": "Citología Clínica",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "CC",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV104",
+            "id": "es-c26",
+            "nombre": "Hospital Veterinario: Cirugía de Animales Menores",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "HVCAM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV105",
+            "id": "es-c27",
+            "nombre": "Hospital Veterinario: Cirugía de Animales Mayores",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "HVCAM",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV106",
+            "id": "es-c28",
+            "nombre": "Anestesia",
+            "creditos": 2,
+            "grupoId": "es",
+            "abreviatura": "ANES",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT1",
+            "id": "eee-c01",
+            "nombre": "Electivo de Especialidad 1",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE 1",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT2",
+            "id": "eee-c02",
+            "nombre": "Electivo de Especialidad 2",
+            "creditos": 2,
+            "grupoId": "eee",
+            "abreviatura": "EE 2",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV101",
+            "id": "es-c29",
+            "nombre": "Investigación Científica III",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IC III",
+            "ciclo": 10
+        },
+        {
+            "codigo": "MV102",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Preprofesionales",
+            "creditos": 5,
+            "grupoId": "ppp",
+            "abreviatura": "PP",
+            "ciclo": 10
+        }
+    ]
+}

@@ -32,7 +32,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E91E63",
             "minCursos": 3,
             "minCreditos": 11,
@@ -51,7 +51,7 @@
         {
             "codigo": "DEG01",
             "id": "eg-c01",
-            "nombre": "Constitución Política y DDHH",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CPDDHH",
@@ -376,7 +376,7 @@
         {
             "codigo": "ED603",
             "id": "oe-c15",
-            "nombre": "Clima de Aula y Competencia Socio Emocionales",
+            "nombre": "Clima de Aula y Competencias Socioemocionales",
             "creditos": 3,
             "grupoId": "oe",
             "abreviatura": "CACSE",

@@ -33,7 +33,7 @@
         },
         {
             "id": "eee",
-            "nombre": "Estudios de Especialidad Electivo",
+            "nombre": "Estudios de Especialidad Electivos",
             "color": "#BDD7EE",
             "minCursos": 2,
             "minCreditos": 4,
@@ -479,7 +479,7 @@
         {
             "codigo": "MV083",
             "id": "eeo11",
-            "nombre": "Biotecnología reproducción",
+            "nombre": "Biotecnología de la Reproducción",
             "creditos": 3,
             "grupoId": "eeo",
             "abreviatura": "BIOT REP",
@@ -488,7 +488,7 @@
         {
             "codigo": "MV084",
             "id": "eeo12",
-            "nombre": "Producción Vacunos de Leche",
+            "nombre": "Producción de Vacunos de Leche",
             "creditos": 3,
             "grupoId": "eeo",
             "abreviatura": "PROD VAC LEC",
@@ -497,7 +497,7 @@
         {
             "codigo": "MV085",
             "id": "eeo13",
-            "nombre": "Producción alpacas llamas",
+            "nombre": "Producción de Alpacas y Llamas",
             "creditos": 3,
             "grupoId": "eeo",
             "abreviatura": "PROD ALP",
@@ -534,7 +534,7 @@
         {
             "codigo": "MV097",
             "id": "eeo17",
-            "nombre": "Producción Vacunos Carne",
+            "nombre": "Producción de Vacunos de Carne",
             "creditos": 3,
             "grupoId": "eeo",
             "abreviatura": "PROD VAC CAR",
@@ -579,7 +579,7 @@
         {
             "codigo": "MV092",
             "id": "eeo22",
-            "nombre": "Emergencia animal y cuidados Intensivos",
+            "nombre": "Emergencia animal y cuidados intensivos",
             "creditos": 5,
             "grupoId": "eeo",
             "abreviatura": "EMG ANI",
@@ -654,7 +654,7 @@
         {
             "codigo": "MV102",
             "id": "ppp01",
-            "nombre": "Prácticas pre profesionales",
+            "nombre": "Prácticas preprofesionales",
             "creditos": 5,
             "grupoId": "ppp",
             "abreviatura": "PPP",

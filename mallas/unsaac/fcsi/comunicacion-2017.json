@@ -24,7 +24,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#27AE60",
             "minCursos": 2,
             "minCreditos": 13,
@@ -35,7 +35,7 @@
         {
             "codigo": "CC020",
             "id": "ocg-c01",
-            "nombre": "Animación Socio Cultural",
+            "nombre": "Animación Sociocultural",
             "creditos": 2,
             "grupoId": "ocg",
             "abreviatura": "ASC",
@@ -501,7 +501,7 @@
         {
             "codigo": "CC428",
             "id": "oe-c42",
-            "nombre": "Post Producción de Material Educativo Comunicacional",
+            "nombre": "Posproducción de Material Educativo-Comunicacional",
             "creditos": 4,
             "grupoId": "oe",
             "abreviatura": "PPMEC",
@@ -510,7 +510,7 @@
         {
             "codigo": "CC423",
             "id": "oe-c43",
-            "nombre": "Producción de Material Impresa",
+            "nombre": "Producción de Material Impreso",
             "creditos": 4,
             "grupoId": "oe",
             "abreviatura": "PMI",

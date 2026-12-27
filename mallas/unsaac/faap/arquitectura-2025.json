@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 2,
             "minCreditos": 9,
@@ -374,7 +374,7 @@
         {
             "codigo": "AR225",
             "id": "ee-c25",
-            "nombre": "Arq. Peruana Virreinal y República en el Contexto Latinoamericano",
+            "nombre": "Arq. Peruana Virreinal y Republicana en el Contexto Latinoamericano",
             "creditos": 3,
             "grupoId": "ee",
             "abreviatura": "APVR",
@@ -423,7 +423,7 @@
         {
             "codigo": "AR229",
             "id": "ee-c29",
-            "nombre": "SIG. Sistema de Información Geográfica",
+            "nombre": "SIG: Sistema de Información Geográfica",
             "creditos": 2,
             "grupoId": "ee",
             "abreviatura": "SIG",
@@ -552,7 +552,7 @@
         {
             "codigo": "AR501",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre-Profesionales I",
+            "nombre": "Prácticas Preprofesionales I",
             "creditos": 2,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -617,7 +617,7 @@
         {
             "codigo": "AR502",
             "id": "ppp-c02",
-            "nombre": "Prácticas Pre-Profesionales II",
+            "nombre": "Prácticas Preprofesionales II",
             "creditos": 7,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c01"],

@@ -86,7 +86,7 @@
         {
             "codigo": "HG001",
             "id": "eg04",
-            "nombre": "Historia crítica del Perú Identidad Nacional",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "HIST",
@@ -452,7 +452,7 @@
         {
             "codigo": "ZO507",
             "id": "eeo17",
-            "nombre": "Tecnología e Industria láctea",
+            "nombre": "Tecnología e Industria Láctea",
             "creditos": 3,
             "grupoId": "eeo",
             "abreviatura": "TEC LAC",
@@ -470,7 +470,7 @@
         {
             "codigo": "ZO501",
             "id": "aex02",
-            "nombre": "Actividades Recreativas y culturales",
+            "nombre": "Actividades Recreativas y Culturales",
             "creditos": 2,
             "grupoId": "aex",
             "abreviatura": "AR",
@@ -615,7 +615,7 @@
         {
             "codigo": "ZO604",
             "id": "ppp01",
-            "nombre": "Prácticas Pre Profesionales I",
+            "nombre": "Prácticas Preprofesionales I",
             "creditos": 3,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -669,7 +669,7 @@
         {
             "codigo": "ZO823",
             "id": "ppp02",
-            "nombre": "Prácticas Pre Profesionales II",
+            "nombre": "Prácticas Preprofesionales II",
             "creditos": 3,
             "grupoId": "ppp",
             "prerequisitos": ["ppp01"],

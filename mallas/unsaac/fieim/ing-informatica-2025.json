@@ -80,7 +80,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Práctica Pre-Profesional",
+            "nombre": "Práctica Preprofesional",
             "color": "#85929E",
             "minCursos": 1,
             "minCreditos": 4,
@@ -609,7 +609,7 @@
         {
             "codigo": "IF166",
             "id": "ppp-c01",
-            "nombre": "Práctica Pre-Profesional",
+            "nombre": "Práctica Preprofesional",
             "creditos": 4,
             "grupoId": "ppp",
             "abreviatura": "PPP",

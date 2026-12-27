@@ -1,0 +1,714 @@
+{
+    "facultad": "Ingeniería Geológica, Minas y Metalúrgica",
+    "id": "ing_geologica_unsaac_2025",
+    "nombre": "Ingeniería Geológica",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 12,
+            "minCreditos": 44,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos Obligatorios",
+            "color": "#5DADE2",
+            "minCursos": 16,
+            "minCreditos": 59,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad Obligatorios",
+            "color": "#27AE60",
+            "minCursos": 24,
+            "minCreditos": 89,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "eee",
+            "nombre": "Estudios Electivos de Especialidad",
+            "color": "#9B59B6",
+            "minCursos": 5,
+            "minCreditos": 17,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E67E22",
+            "minCursos": 1,
+            "minCreditos": 3,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Preprofesionales",
+            "color": "#E74C3C",
+            "minCursos": 1,
+            "minCreditos": 6,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "HIG01",
+            "id": "eg-c01",
+            "nombre": "Historia Crítica del Perú",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCP",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG02",
+            "id": "eg-c02",
+            "nombre": "Cálculo I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CÁLC I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG01",
+            "id": "eg-c03",
+            "nombre": "Química General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG01",
+            "id": "eg-c04",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG01",
+            "id": "eg-c05",
+            "nombre": "Álgebra y Geometría Analítica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "ÁGA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "FIG01",
+            "id": "eg-c06",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FÍSI I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "LCG01",
+            "id": "eg-c07",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG03",
+            "id": "eg-c08",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "IFG01",
+            "id": "eg-c09",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "MEG04",
+            "id": "eg-c10",
+            "nombre": "Cálculo II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "CÁLC II",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c02"
+            ]
+        },
+        {
+            "codigo": "GOG01",
+            "id": "eg-c11",
+            "nombre": "Geología General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "GG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "GOG02",
+            "id": "eg-c12",
+            "nombre": "Cristalografía",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "CRIS",
+            "ciclo": 2
+        },
+        {
+            "codigo": "FI-02",
+            "id": "ee-c01",
+            "nombre": "Física II (Fluidos y Termodinámica)",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FÍSI II",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c06"
+            ]
+        },
+        {
+            "codigo": "QU-02",
+            "id": "ee-c02",
+            "nombre": "Fisicoquímica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FISI",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c03"
+            ]
+        },
+        {
+            "codigo": "GO-301",
+            "id": "ee-c03",
+            "nombre": "Topografía Geológica",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "TG",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c10"
+            ]
+        },
+        {
+            "codigo": "GO-302",
+            "id": "ee-c04",
+            "nombre": "Mineralogía Descriptiva",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "MD",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c12"
+            ]
+        },
+        {
+            "codigo": "GO-303",
+            "id": "ee-c05",
+            "nombre": "Geomorfología",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GEOM",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c11"
+            ]
+        },
+        {
+            "codigo": "ME-05",
+            "id": "ee-c06",
+            "nombre": "Análisis Matemático II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "AM II",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c05"
+            ]
+        },
+        {
+            "codigo": "FI-03",
+            "id": "ee-c07",
+            "nombre": "Física III (Electricidad y Magnetismo)",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FÍSI III",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c01"
+            ]
+        },
+        {
+            "codigo": "GO-401",
+            "id": "ee-c08",
+            "nombre": "Petrología Sedimentaria",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "PS",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c04"
+            ]
+        },
+        {
+            "codigo": "GO-402",
+            "id": "ee-c09",
+            "nombre": "Petrología Ígnea",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PÍ",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c02"
+            ]
+        },
+        {
+            "codigo": "GO-403",
+            "id": "ee-c10",
+            "nombre": "Estratigrafía",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ESTR",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c03"
+            ]
+        },
+        {
+            "codigo": "GO-404",
+            "id": "es-c01",
+            "nombre": "Mineralogía Óptica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MÓ",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c04"
+            ]
+        },
+        {
+            "codigo": "GO-405",
+            "id": "ee-c11",
+            "nombre": "Paleontología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "PALE",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c05"
+            ]
+        },
+        {
+            "codigo": "GO-501",
+            "id": "ee-c12",
+            "nombre": "Geología Estructural",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GE",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c10"
+            ]
+        },
+        {
+            "codigo": "GO-502",
+            "id": "ee-c13",
+            "nombre": "Geoestadística",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GEOE",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c06"
+            ]
+        },
+        {
+            "codigo": "GO-503",
+            "id": "ee-c14",
+            "nombre": "Geotectónica",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GEOT",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c05"
+            ]
+        },
+        {
+            "codigo": "GO-504",
+            "id": "es-c02",
+            "nombre": "Petrografía Microscópica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PM",
+            "ciclo": 5,
+            "prerequisitos": [
+                "es-c01"
+            ]
+        },
+        {
+            "codigo": "GO-505",
+            "id": "ee-c15",
+            "nombre": "Geología del Perú",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GP",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c11"
+            ]
+        },
+        {
+            "codigo": "GO-506",
+            "id": "es-c03",
+            "nombre": "Sedimentología",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "SEDI",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c08"
+            ]
+        },
+        {
+            "codigo": "GO-601",
+            "id": "es-c04",
+            "nombre": "Análisis de Cuencas Sedimentarias",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "ACS",
+            "ciclo": 6,
+            "prerequisitos": [
+                "es-c03"
+            ]
+        },
+        {
+            "codigo": "GO-602",
+            "id": "es-c05",
+            "nombre": "Sensores Remotos y Teledetección",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SRT",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c14"
+            ]
+        },
+        {
+            "codigo": "GO-603",
+            "id": "es-c06",
+            "nombre": "Geomecánica I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GEOM I",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c12"
+            ]
+        },
+        {
+            "codigo": "GO-604",
+            "id": "es-c07",
+            "nombre": "Yacimientos de Minerales No Metálicos",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "YMNM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c15"
+            ]
+        },
+        {
+            "codigo": "GO-605",
+            "id": "es-c08",
+            "nombre": "Petrología Metamórfica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PM",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c09"
+            ]
+        },
+        {
+            "codigo": "GO-606",
+            "id": "es-c09",
+            "nombre": "Prospección Geoquímica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PG",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c13"
+            ]
+        },
+        {
+            "codigo": "GO-701",
+            "id": "es-c10",
+            "nombre": "Hidrología Geológica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "HG",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c05"
+            ]
+        },
+        {
+            "codigo": "GO-702",
+            "id": "es-c11",
+            "nombre": "Alteraciones Hidrotermales",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "AH",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c08"
+            ]
+        },
+        {
+            "codigo": "IM-324",
+            "id": "ee-c16",
+            "nombre": "Legislación y Seguridad Minera",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "LSM",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "GO-704",
+            "id": "es-c12",
+            "nombre": "Geomecánica II",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GEOM II",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c06"
+            ]
+        },
+        {
+            "codigo": "GO-705",
+            "id": "es-c13",
+            "nombre": "Yacimientos de Minerales Metálicos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "YMM",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c07"
+            ]
+        },
+        {
+            "codigo": "GO-706",
+            "id": "aex-c01",
+            "nombre": "Actividades",
+            "creditos": 3,
+            "grupoId": "aex",
+            "abreviatura": "ACTI",
+            "ciclo": 7
+        },
+        {
+            "codigo": "GO-801",
+            "id": "es-c14",
+            "nombre": "Geometalurgia",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GEOM",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c11"
+            ]
+        },
+        {
+            "codigo": "GO-802",
+            "id": "es-c15",
+            "nombre": "Geología Ambiental",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GA",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c10"
+            ]
+        },
+        {
+            "codigo": "GO-803",
+            "id": "es-c16",
+            "nombre": "Cartografía Geológica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "CG",
+            "ciclo": 8,
+            "prerequisitos": [
+                "ee-c15"
+            ]
+        },
+        {
+            "codigo": "GO-804",
+            "id": "es-c17",
+            "nombre": "Geología Minera",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "GM",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c13"
+            ]
+        },
+        {
+            "codigo": "GO-805",
+            "id": "es-c18",
+            "nombre": "Yacimientos de Hidrocarburos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "YH",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "GO-806",
+            "id": "es-c19",
+            "nombre": "Gestión de Riesgos Geológicos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "GRG",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c08"
+            ]
+        },
+        {
+            "codigo": "GO-901",
+            "id": "es-c20",
+            "nombre": "Ingeniería Geológica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "IG",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c16"
+            ]
+        },
+        {
+            "codigo": "GO-902",
+            "id": "es-c21",
+            "nombre": "Investigación Geológica",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IG",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c19"
+            ]
+        },
+        {
+            "codigo": "GO-903",
+            "id": "es-c22",
+            "nombre": "Hidrogeología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "HIDR",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c10"
+            ]
+        },
+        {
+            "codigo": "GO-904",
+            "id": "es-c23",
+            "nombre": "Prospección Geofísica",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PG",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c17"
+            ]
+        },
+        {
+            "codigo": "ELECT1",
+            "id": "eee-c01",
+            "nombre": "Electivo de Especialidad 1",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE 1",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ELECT2",
+            "id": "eee-c02",
+            "nombre": "Electivo de Especialidad 2",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 2",
+            "ciclo": 9
+        },
+        {
+            "codigo": "GO-905",
+            "id": "es-c24",
+            "nombre": "Trabajo de Investigación",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TI",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c21"
+            ]
+        },
+        {
+            "codigo": "ELECT3",
+            "id": "eee-c03",
+            "nombre": "Electivo de Especialidad 3",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 3",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT4",
+            "id": "eee-c04",
+            "nombre": "Electivo de Especialidad 4",
+            "creditos": 4,
+            "grupoId": "eee",
+            "abreviatura": "EE 4",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT5",
+            "id": "eee-c05",
+            "nombre": "Electivo de Especialidad 5",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "EE 5",
+            "ciclo": 10
+        },
+        {
+            "codigo": "GO-815",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Preprofesionales",
+            "creditos": 6,
+            "grupoId": "ppp",
+            "abreviatura": "PP",
+            "ciclo": 10
+        }
+    ]
+}

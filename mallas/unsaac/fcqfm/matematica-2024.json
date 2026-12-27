@@ -48,7 +48,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#BDC3C7",
             "minCursos": 1,
             "minCreditos": 4,
@@ -580,7 +580,7 @@
         {
             "codigo": "ME801",
             "id": "ppp-c01",
-            "nombre": "Práctica Pre Profesional",
+            "nombre": "Práctica Preprofesional",
             "creditos": 4,
             "grupoId": "ppp",
             "abreviatura": "PPP",

@@ -86,7 +86,7 @@
         {
             "codigo": "DR901",
             "id": "eg04",
-            "nombre": "Constitución política y D.HH",
+            "nombre": "Constitución política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CONST",
@@ -427,7 +427,7 @@
         {
             "codigo": "AG631",
             "id": "eeo14",
-            "nombre": "Ingeniería económica aplic. a la agricultura",
+            "nombre": "Ingeniería económica aplicada a la agricultura",
             "creditos": 3,
             "grupoId": "eeo",
             "prerequisitos": ["eeo08"],

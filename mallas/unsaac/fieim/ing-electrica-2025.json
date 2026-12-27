@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E67E22",
             "minCursos": 1,
             "minCreditos": 4,
@@ -274,7 +274,7 @@
         {
             "codigo": "IE503",
             "id": "fb-c13",
-            "nombre": "Software Especializados de Ingeniería Eléctrica",
+            "nombre": "Software Especializado de Ingeniería Eléctrica",
             "creditos": 2,
             "grupoId": "fb",
             "abreviatura": "SEIE",
@@ -421,7 +421,7 @@
         {
             "codigo": "IE507",
             "id": "fe-c10",
-            "nombre": "Generación Distribuida y Micro Redes",
+            "nombre": "Generación Distribuida y Microrredes",
             "creditos": 3,
             "grupoId": "fe",
             "abreviatura": "GDMR",

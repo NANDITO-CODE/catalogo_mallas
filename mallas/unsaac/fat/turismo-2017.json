@@ -24,7 +24,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#27AE60",
             "minCursos": 2,
             "minCreditos": 16,
@@ -431,7 +431,7 @@
         {
             "codigo": "TU368",
             "id": "oe-c28",
-            "nombre": "Servicios de Recepción, Reserva y House Keeping",
+            "nombre": "Servicios de Recepción, Reserva y Housekeeping",
             "creditos": 3,
             "grupoId": "oe",
             "prerequisitos": ["oe-c21"],
@@ -620,7 +620,7 @@
         {
             "codigo": "TU651",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre Profesionales: Agencias de Viajes",
+            "nombre": "Prácticas Preprofesionales: Agencias de Viajes",
             "creditos": 8,
             "grupoId": "ppp",
             "abreviatura": "PPP AV",
@@ -629,7 +629,7 @@
         {
             "codigo": "TU652",
             "id": "ppp-c02",
-            "nombre": "Prácticas Pre Profesionales: Hotelería",
+            "nombre": "Prácticas Preprofesionales: Hotelería",
             "creditos": 8,
             "grupoId": "ppp",
             "abreviatura": "PPP H",

@@ -32,7 +32,7 @@
         },
         {
             "id": "ac",
-            "nombre": "Actividades Extra Curriculares",
+            "nombre": "Actividades Extracurriculares",
             "color": "#E67E22",
             "minCursos": 2,
             "minCreditos": 6,
@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#C0392B",
             "minCursos": 1,
             "minCreditos": 5,
@@ -224,7 +224,7 @@
         {
             "codigo": "IA22IAA",
             "id": "ee-c08",
-            "nombre": "Ingeniería de la Post Cosecha",
+            "nombre": "Ingeniería de la Poscosecha",
             "creditos": 4,
             "grupoId": "ee",
             "abreviatura": "IPC",
@@ -480,7 +480,7 @@
         {
             "codigo": "IA2IAAf",
             "id": "es-c26",
-            "nombre": "Diseño y Análisis de Experimentos Agroindustrial",
+            "nombre": "Diseño y Análisis de Experimentos Agroindustriales",
             "creditos": 4,
             "grupoId": "es",
             "abreviatura": "DAEA",

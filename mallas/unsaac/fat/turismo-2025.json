@@ -48,7 +48,7 @@
         },
         {
             "id": "oppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#D896E5",
             "minCursos": 1,
             "minCreditos": 16,
@@ -392,7 +392,7 @@
         {
             "codigo": "TU442ATU",
             "id": "oppp-c01",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "creditos": 16,
             "grupoId": "oppp",
             "abreviatura": "PPP",

@@ -16,7 +16,7 @@
         },
         {
             "id": "acc",
-            "nombre": "Actividades Co-curriculares",
+            "nombre": "Actividades Cocurriculares",
             "color": "#F39C12",
             "minCursos": 4,
             "minCreditos": 8,
@@ -32,7 +32,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#27AE60",
             "minCursos": 5,
             "minCreditos": 21,
@@ -79,7 +79,7 @@
         {
             "codigo": "DE101",
             "id": "ocg-c05",
-            "nombre": "Constitución Política y DD.HH.",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 2,
             "grupoId": "ocg",
             "abreviatura": "CP DDHH",
@@ -364,7 +364,7 @@
         {
             "codigo": "ED384",
             "id": "oe-c25",
-            "nombre": "Lógico Matemática Educativa",
+            "nombre": "Lógico-Matemática Educativa",
             "creditos": 3,
             "grupoId": "oe",
             "abreviatura": "LME",

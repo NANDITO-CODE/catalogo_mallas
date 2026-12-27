@@ -33,7 +33,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 3,
             "minCreditos": 14,
@@ -52,7 +52,7 @@
         {
             "codigo": "DEG01",
             "id": "eg-c01",
-            "nombre": "Constitución Política y DD.HH",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CPDDHH",
@@ -486,7 +486,7 @@
         {
             "codigo": "ED816",
             "id": "ppp-c01",
-            "nombre": "Práctica Pre Profesional II",
+            "nombre": "Práctica Preprofesional II",
             "creditos": 4,
             "grupoId": "ppp",
             "abreviatura": "PPP II",
@@ -532,7 +532,7 @@
         {
             "codigo": "ED915",
             "id": "ppp-c02",
-            "nombre": "Práctica Pre Profesional III",
+            "nombre": "Práctica Preprofesional III",
             "creditos": 5,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c01"],
@@ -561,7 +561,7 @@
         {
             "codigo": "ED1012",
             "id": "ppp-c03",
-            "nombre": "Práctica Pre Profesional IV",
+            "nombre": "Práctica Preprofesional IV",
             "creditos": 5,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c02"],

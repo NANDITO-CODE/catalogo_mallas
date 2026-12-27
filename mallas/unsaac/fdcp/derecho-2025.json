@@ -24,7 +24,7 @@
         },
         {
             "id": "aex",
-            "nombre": "Actividades Co-Curriculares",
+            "nombre": "Actividades Cocurriculares",
             "color": "#5DADE2",
             "minCursos": 1,
             "minCreditos": 3,
@@ -669,7 +669,7 @@
         {
             "codigo": "DE857ADR",
             "id": "aex-c01",
-            "nombre": "Actividad Co-Curricular",
+            "nombre": "Actividad Cocurricular",
             "creditos": 3,
             "grupoId": "aex",
             "abreviatura": "ACC",

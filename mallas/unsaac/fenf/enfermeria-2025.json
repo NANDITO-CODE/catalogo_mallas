@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E67E22",
             "minCursos": 2,
             "minCreditos": 31,
@@ -261,7 +261,7 @@
         {
             "codigo": "EN313",
             "id": "oe-c05",
-            "nombre": "Enfermería Médico Quirúrgico I",
+            "nombre": "Enfermería Médico-Quirúrgica I",
             "creditos": 5,
             "grupoId": "oe",
             "abreviatura": "EMQ I",
@@ -306,7 +306,7 @@
         {
             "codigo": "EN319",
             "id": "oe-c07",
-            "nombre": "Enfermería Médico Quirúrgico II",
+            "nombre": "Enfermería Médico-Quirúrgica II",
             "creditos": 5,
             "grupoId": "oe",
             "prerequisitos": ["oe-c05"],

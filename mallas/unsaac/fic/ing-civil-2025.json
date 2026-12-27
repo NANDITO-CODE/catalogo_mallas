@@ -310,7 +310,7 @@
         {
             "codigo": "AC501",
             "id": "ac-c01",
-            "nombre": "Actividades Físico - Culturales I",
+            "nombre": "Actividades Físico-Culturales I",
             "creditos": 1,
             "grupoId": "ac",
             "abreviatura": "AFC I",
@@ -377,7 +377,7 @@
         {
             "codigo": "AC601",
             "id": "ac-c02",
-            "nombre": "Actividades Físico - Culturales II",
+            "nombre": "Actividades Físico-Culturales II",
             "creditos": 1,
             "grupoId": "ac",
             "abreviatura": "AFC II",

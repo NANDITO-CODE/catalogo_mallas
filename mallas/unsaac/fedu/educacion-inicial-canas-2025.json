@@ -33,7 +33,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 4,
             "minCreditos": 17,
@@ -52,7 +52,7 @@
         {
             "codigo": "DEG01",
             "id": "eg-c01",
-            "nombre": "Constitución Política y DD.HH",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CPDDHH",
@@ -314,7 +314,7 @@
         {
             "codigo": "ED505",
             "id": "oe-c04",
-            "nombre": "Expresión Gráfico Plástico",
+            "nombre": "Expresión Gráfico-Plástica",
             "creditos": 4,
             "grupoId": "oe",
             "abreviatura": "EGP",
@@ -431,7 +431,7 @@
         {
             "codigo": "ED704",
             "id": "oe-c11",
-            "nombre": "Taller de Teatro y Títere",
+            "nombre": "Taller de Teatro y Títeres",
             "creditos": 3,
             "grupoId": "oe",
             "abreviatura": "TTT",
@@ -458,7 +458,7 @@
         {
             "codigo": "ED707",
             "id": "ppp-c01",
-            "nombre": "Práctica Pre Profesional I",
+            "nombre": "Práctica Preprofesional I",
             "creditos": 3,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -495,7 +495,7 @@
         {
             "codigo": "ED804",
             "id": "oe-c16",
-            "nombre": "Diseño e Innovación de Recursos Educativos para el @ Infantil",
+            "nombre": "Diseño e Innovación de Recursos Educativos para el Aprendizaje Infantil",
             "creditos": 3,
             "grupoId": "oe",
             "abreviatura": "DIREAI",
@@ -522,7 +522,7 @@
         {
             "codigo": "ED807",
             "id": "ppp-c02",
-            "nombre": "Práctica Pre Profesional II",
+            "nombre": "Práctica Preprofesional II",
             "creditos": 4,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c01"],
@@ -532,7 +532,7 @@
         {
             "codigo": "ED901",
             "id": "oe-c19",
-            "nombre": "Problemas de @ y Trastornos del Desarrollo Infantil",
+            "nombre": "Problemas de Aprendizaje y Trastornos del Desarrollo Infantil",
             "creditos": 4,
             "grupoId": "oe",
             "abreviatura": "PTDI",
@@ -560,7 +560,7 @@
         {
             "codigo": "ED904",
             "id": "ppp-c03",
-            "nombre": "Práctica Pre Profesional III",
+            "nombre": "Práctica Preprofesional III",
             "creditos": 5,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c02"],
@@ -598,7 +598,7 @@
         {
             "codigo": "ED1012",
             "id": "ppp-c04",
-            "nombre": "Práctica Pre Profesional IV",
+            "nombre": "Práctica Preprofesional IV",
             "creditos": 5,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c03"],

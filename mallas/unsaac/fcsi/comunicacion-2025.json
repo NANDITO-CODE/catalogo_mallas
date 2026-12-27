@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre-Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E91E63",
             "minCursos": 3,
             "minCreditos": 18,
@@ -414,7 +414,7 @@
         {
             "codigo": "CC211",
             "id": "es-c15",
-            "nombre": "Producción de Materiales Educativo Comunicacionales",
+            "nombre": "Producción de Materiales Educativo-Comunicacionales",
             "creditos": 4,
             "grupoId": "es",
             "abreviatura": "PMEC",
@@ -469,7 +469,7 @@
         {
             "codigo": "CC301",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre-Profesionales de Relaciones Públicas, Comunicación para el Desarrollo",
+            "nombre": "Prácticas Preprofesionales de Relaciones Públicas, Comunicación para el Desarrollo",
             "creditos": 6,
             "grupoId": "ppp",
             "abreviatura": "PPP RP",
@@ -478,7 +478,7 @@
         {
             "codigo": "CC302",
             "id": "ppp-c02",
-            "nombre": "Prácticas Pre-Profesionales de Marketing y Comunicación para el Desarrollo",
+            "nombre": "Prácticas Preprofesionales de Marketing y Comunicación para el Desarrollo",
             "creditos": 6,
             "grupoId": "ppp",
             "abreviatura": "PPP MKT",
@@ -497,7 +497,7 @@
         {
             "codigo": "CC300",
             "id": "ppp-c03",
-            "nombre": "Prácticas Pre-Profesionales de Producción en Medios",
+            "nombre": "Prácticas Preprofesionales de Producción en Medios",
             "creditos": 6,
             "grupoId": "ppp",
             "abreviatura": "PPP PM",

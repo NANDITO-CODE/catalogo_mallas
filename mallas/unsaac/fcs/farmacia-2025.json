@@ -32,7 +32,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E67E22",
             "minCursos": 2,
             "minCreditos": 40,
@@ -180,7 +180,7 @@
         {
             "codigo": "FA104",
             "id": "ee-c06",
-            "nombre": "Química Bio Inorgánica",
+            "nombre": "Química Bioinorgánica",
             "creditos": 4,
             "grupoId": "ee",
             "abreviatura": "QBI",
@@ -454,7 +454,7 @@
         {
             "codigo": "FA132",
             "id": "es-c15",
-            "nombre": "Fármacoquímica",
+            "nombre": "Farmacoquímica",
             "creditos": 4,
             "grupoId": "es",
             "prerequisitos": ["ee-c09"],
@@ -636,7 +636,7 @@
         {
             "codigo": "PPP01",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre Profesionales: Internado Farmacéutico I",
+            "nombre": "Prácticas Preprofesionales: Internado Farmacéutico I",
             "creditos": 22,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -645,7 +645,7 @@
         {
             "codigo": "PPP02",
             "id": "ppp-c02",
-            "nombre": "Prácticas Pre Profesionales: Internado Farmacéutico II",
+            "nombre": "Prácticas Preprofesionales: Internado Farmacéutico II",
             "creditos": 18,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c01"],

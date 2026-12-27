@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 1,
             "minCreditos": 5,
@@ -537,7 +537,7 @@
         {
             "codigo": "PPP01",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "creditos": 5,
             "grupoId": "ppp",
             "abreviatura": "PPP",

@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre-Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E67E22",
             "minCursos": 1,
             "minCreditos": 5,
@@ -96,7 +96,7 @@
         {
             "codigo": "DE901",
             "id": "eg-c06",
-            "nombre": "Constitución Política del Perú y DDHH",
+            "nombre": "Constitución Política del Perú y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CPDDHH",
@@ -564,7 +564,7 @@
         {
             "codigo": "IQ617b",
             "id": "es-c32",
-            "nombre": "Ingeniería de las Separaciones Mecánica",
+            "nombre": "Ingeniería de las Separaciones Mecánicas",
             "creditos": 3,
             "grupoId": "es",
             "abreviatura": "ISM",
@@ -673,7 +673,7 @@
         {
             "codigo": "IQ971",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre-Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "creditos": 5,
             "grupoId": "ppp",
             "abreviatura": "PPP",

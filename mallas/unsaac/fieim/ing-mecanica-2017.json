@@ -32,7 +32,7 @@
         },
         {
             "id": "ac",
-            "nombre": "Actividades Extra Curriculares",
+            "nombre": "Actividades Extracurriculares",
             "color": "#E91E63",
             "minCursos": 1,
             "minCreditos": 1,
@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#C0392B",
             "minCursos": 1,
             "minCreditos": 2,
@@ -96,7 +96,7 @@
         {
             "codigo": "DE901AMC",
             "id": "eg-c06",
-            "nombre": "Constitución Política y DDHH",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CPDDHH",
@@ -641,7 +641,7 @@
         {
             "codigo": "PP100AMC",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre-Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "creditos": 2,
             "grupoId": "ppp",
             "abreviatura": "PPP",

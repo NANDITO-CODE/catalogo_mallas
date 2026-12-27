@@ -48,7 +48,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#F8B7B7",
             "minCursos": 1,
             "minCreditos": 3,
@@ -564,7 +564,7 @@
         {
             "codigo": "QU604AQM",
             "id": "ppp-c01",
-            "nombre": "Práctica Pre-Profesional",
+            "nombre": "Práctica Preprofesional",
             "creditos": 3,
             "grupoId": "ppp",
             "abreviatura": "PPP",

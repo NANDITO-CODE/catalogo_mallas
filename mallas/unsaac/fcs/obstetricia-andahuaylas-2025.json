@@ -41,7 +41,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 3,
             "minCreditos": 40,
@@ -546,7 +546,7 @@
         {
             "codigo": "OSE521BOS",
             "id": "es-c27",
-            "nombre": "Salud Materno Infantil",
+            "nombre": "Salud Materno-Infantil",
             "creditos": 3,
             "grupoId": "es",
             "abreviatura": "SMI",

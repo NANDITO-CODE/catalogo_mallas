@@ -32,7 +32,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Área de Prácticas Pre Profesionales",
+            "nombre": "Área de Prácticas Preprofesionales",
             "color": "#27AE60",
             "minCursos": 5,
             "minCreditos": 15,
@@ -257,7 +257,7 @@
         {
             "codigo": "DE463",
             "id": "fpb-c07",
-            "nombre": "DD. HH y Defensoría del Pueblo",
+            "nombre": "DD. HH. y Defensoría del Pueblo",
             "creditos": 2,
             "grupoId": "fpb",
             "abreviatura": "DDHH",
@@ -668,7 +668,7 @@
         {
             "codigo": "DE859",
             "id": "fpe-c36",
-            "nombre": "Seminario de la Realidad Político Nacional",
+            "nombre": "Seminario de la Realidad Político-Nacional",
             "creditos": 4,
             "grupoId": "fpe",
             "abreviatura": "SEM RPN",

@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre-Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 2,
             "minCreditos": 14,
@@ -449,7 +449,7 @@
         {
             "codigo": "FP220AFL",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre Profesionales I",
+            "nombre": "Prácticas Preprofesionales I",
             "creditos": 6,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -505,7 +505,7 @@
         {
             "codigo": "FP222AFL",
             "id": "ppp-c02",
-            "nombre": "Prácticas Pre Profesionales II",
+            "nombre": "Prácticas Preprofesionales II",
             "creditos": 8,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c01"],

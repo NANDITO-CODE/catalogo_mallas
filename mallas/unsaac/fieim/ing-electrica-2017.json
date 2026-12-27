@@ -32,7 +32,7 @@
         },
         {
             "id": "ac",
-            "nombre": "Actividades Extra Curriculares",
+            "nombre": "Actividades Extracurriculares",
             "color": "#F5B7B1",
             "minCursos": 5,
             "minCreditos": 5,
@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#C0392B",
             "minCursos": 4,
             "minCreditos": 8,
@@ -78,7 +78,7 @@
         {
             "codigo": "DE901EI",
             "id": "eg-c04",
-            "nombre": "Constitución Política y DDHH",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CPDDHH",
@@ -584,7 +584,7 @@
         {
             "codigo": "IE501EI",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre Profesionales de Proyección Social",
+            "nombre": "Prácticas Preprofesionales de Proyección Social",
             "creditos": 2,
             "grupoId": "ppp",
             "abreviatura": "PPPPS",
@@ -621,7 +621,7 @@
         {
             "codigo": "IE502EI",
             "id": "ppp-c02",
-            "nombre": "Práctica Pre Profesional I",
+            "nombre": "Práctica Preprofesional I",
             "creditos": 3,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -630,7 +630,7 @@
         {
             "codigo": "IE503EI",
             "id": "ppp-c03",
-            "nombre": "Práctica Pre Profesional II",
+            "nombre": "Práctica Preprofesional II",
             "creditos": 7,
             "grupoId": "ppp",
             "abreviatura": "PPP II",

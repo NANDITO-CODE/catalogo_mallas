@@ -17,7 +17,7 @@
         },
         {
             "id": "acc",
-            "nombre": "Actividades Co-curriculares",
+            "nombre": "Actividades Cocurriculares",
             "color": "#F39C12",
             "minCursos": 5,
             "minCreditos": 10,
@@ -33,7 +33,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#27AE60",
             "minCursos": 4,
             "minCreditos": 18,
@@ -80,7 +80,7 @@
         {
             "codigo": "DE101",
             "id": "eg-c05",
-            "nombre": "Constitución Política y DD.HH.",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 2,
             "grupoId": "eg",
             "abreviatura": "CPDDHH",

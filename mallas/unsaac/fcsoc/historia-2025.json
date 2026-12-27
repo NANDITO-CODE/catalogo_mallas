@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 2,
             "minCreditos": 8,
@@ -105,7 +105,7 @@
         {
             "codigo": "DEG01AHI",
             "id": "eg-c07",
-            "nombre": "Constitución Política y DD.HH",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CPDH",
@@ -186,7 +186,7 @@
         {
             "codigo": "HI303AHI",
             "id": "ee-c03",
-            "nombre": "Historia del Perú: Pre Inca e Inca",
+            "nombre": "Historia del Perú: Preinca e Inca",
             "creditos": 4,
             "grupoId": "ee",
             "abreviatura": "HP PI",
@@ -204,7 +204,7 @@
         {
             "codigo": "HI305AHI",
             "id": "ee-c05",
-            "nombre": "Historia Universal: Pre Historia - La Antigüedad",
+            "nombre": "Historia Universal: Prehistoria - La Antigüedad",
             "creditos": 4,
             "grupoId": "ee",
             "abreviatura": "HU ANT",
@@ -363,7 +363,7 @@
         {
             "codigo": "LC604AHI",
             "id": "es-c03",
-            "nombre": "Historia de la Quechua y Lingüística Andina",
+            "nombre": "Historia del Quechua y Lingüística Andina",
             "creditos": 3,
             "grupoId": "es",
             "abreviatura": "HQLA",
@@ -418,7 +418,7 @@
         {
             "codigo": "HI605AHI",
             "id": "es-c07",
-            "nombre": "Etnohistoria Andino Amazónica",
+            "nombre": "Etnohistoria Andino-Amazónica",
             "creditos": 4,
             "grupoId": "es",
             "abreviatura": "EHAA",
@@ -593,7 +593,7 @@
         {
             "codigo": "HI901AHI",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre-Profesionales I",
+            "nombre": "Prácticas Preprofesionales I",
             "creditos": 4,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -602,7 +602,7 @@
         {
             "codigo": "HI1005AHI",
             "id": "ppp-c02",
-            "nombre": "Prácticas Pre-Profesionales II",
+            "nombre": "Prácticas Preprofesionales II",
             "creditos": 4,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c01"],

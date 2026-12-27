@@ -1,0 +1,761 @@
+{
+    "facultad": "Agronomía y Zootecnia",
+    "id": "agronomia_unsaac_2025",
+    "nombre": "Agronomía",
+    "universidad": "UNSAAC",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "eg",
+            "nombre": "Estudios Generales",
+            "color": "#F1C40F",
+            "minCursos": 11,
+            "minCreditos": 41,
+            "abreviatura": "EG"
+        },
+        {
+            "id": "ee",
+            "nombre": "Estudios Específicos",
+            "color": "#5DADE2",
+            "minCursos": 16,
+            "minCreditos": 59,
+            "abreviatura": "EE"
+        },
+        {
+            "id": "es",
+            "nombre": "Estudios de Especialidad Obligatorios",
+            "color": "#27AE60",
+            "minCursos": 25,
+            "minCreditos": 92,
+            "abreviatura": "ES"
+        },
+        {
+            "id": "eee",
+            "nombre": "Estudios de Especialidad Electivos",
+            "color": "#9B59B6",
+            "minCursos": 8,
+            "minCreditos": 24,
+            "abreviatura": "EEE"
+        },
+        {
+            "id": "aex",
+            "nombre": "Actividades Extracurriculares",
+            "color": "#E67E22",
+            "minCursos": 2,
+            "minCreditos": 4,
+            "abreviatura": "AEX"
+        },
+        {
+            "id": "ppp",
+            "nombre": "Prácticas Preprofesionales",
+            "color": "#E74C3C",
+            "minCursos": 1,
+            "minCreditos": 0,
+            "abreviatura": "PPP"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "LCG01",
+            "id": "eg-c01",
+            "nombre": "Lingüística y Comunicación Humana",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "LCH",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG05",
+            "id": "eg-c02",
+            "nombre": "Matemática I",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MATE I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "QUG03",
+            "id": "eg-c03",
+            "nombre": "Química General e Inorgánica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QGI",
+            "ciclo": 1
+        },
+        {
+            "codigo": "CBG02",
+            "id": "eg-c04",
+            "nombre": "Botánica General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "BG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "HIG01",
+            "id": "eg-c05",
+            "nombre": "Historia Crítica del Perú e Identidad Nacional",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "HCPIN",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AGG01",
+            "id": "eg-c06",
+            "nombre": "Ecología y Medio Ambiente",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "EMA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "MEG07",
+            "id": "eg-c07",
+            "nombre": "Matemática II",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "MATE II",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c02"
+            ]
+        },
+        {
+            "codigo": "QUG04",
+            "id": "eg-c08",
+            "nombre": "Química Orgánica",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "QO",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c03"
+            ]
+        },
+        {
+            "codigo": "MEG07",
+            "id": "eg-c09",
+            "nombre": "Estadística General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "EG",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c02"
+            ]
+        },
+        {
+            "codigo": "FIG03",
+            "id": "eg-c10",
+            "nombre": "Física General",
+            "creditos": 4,
+            "grupoId": "eg",
+            "abreviatura": "FG",
+            "ciclo": 2,
+            "prerequisitos": [
+                "eg-c02"
+            ]
+        },
+        {
+            "codigo": "IFG01",
+            "id": "eg-c11",
+            "nombre": "Pensamiento Computacional e Inteligencia Artificial",
+            "creditos": 3,
+            "grupoId": "eg",
+            "abreviatura": "PCIA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AG101",
+            "id": "ee-c01",
+            "nombre": "Zoología Agrícola",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "ZA",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AG401",
+            "id": "ee-c02",
+            "nombre": "Sistemática de Plantas Cultivadas",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "SPC",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c04"
+            ]
+        },
+        {
+            "codigo": "QU",
+            "id": "ee-c03",
+            "nombre": "Bioquímica Vegetal",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "BV",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c08"
+            ]
+        },
+        {
+            "codigo": "AG201",
+            "id": "ee-c04",
+            "nombre": "Agroclimatología y Fenología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "AF",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c10"
+            ]
+        },
+        {
+            "codigo": "ME",
+            "id": "ee-c05",
+            "nombre": "Análisis Matemático",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "AM",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c07"
+            ]
+        },
+        {
+            "codigo": "AG501",
+            "id": "ee-c06",
+            "nombre": "Edafología",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EDAF",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c03"
+            ]
+        },
+        {
+            "codigo": "AG202",
+            "id": "ee-c07",
+            "nombre": "Hidráulica Agrícola",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "HA",
+            "ciclo": 3,
+            "prerequisitos": [
+                "eg-c10"
+            ]
+        },
+        {
+            "codigo": "CB",
+            "id": "ee-c08",
+            "nombre": "Fisiología Vegetal",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FV",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c03"
+            ]
+        },
+        {
+            "codigo": "AG502",
+            "id": "ee-c09",
+            "nombre": "Fertilidad de Suelos",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "FS",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c06"
+            ]
+        },
+        {
+            "codigo": "AG203",
+            "id": "ee-c10",
+            "nombre": "Topografía Agrícola",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "TA",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c05"
+            ]
+        },
+        {
+            "codigo": "AG301",
+            "id": "ee-c11",
+            "nombre": "Genética Agrícola I",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "GA I",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c03"
+            ]
+        },
+        {
+            "codigo": "AG204",
+            "id": "ee-c12",
+            "nombre": "Relación Suelo-Agua-Planta-Atmósfera",
+            "creditos": 3,
+            "grupoId": "ee",
+            "abreviatura": "RSAPA",
+            "ciclo": 4,
+            "prerequisitos": [
+                "ee-c06"
+            ]
+        },
+        {
+            "codigo": "AG205",
+            "id": "ee-c13",
+            "nombre": "Mecanización Agrícola",
+            "creditos": 5,
+            "grupoId": "ee",
+            "abreviatura": "MA",
+            "ciclo": 4,
+            "prerequisitos": [
+                "eg-c10"
+            ]
+        },
+        {
+            "codigo": "AG302",
+            "id": "ee-c14",
+            "nombre": "Genética Agrícola II",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "GA II",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c11"
+            ]
+        },
+        {
+            "codigo": "AG102",
+            "id": "ee-c15",
+            "nombre": "Fitopatología General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "FG",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c08"
+            ]
+        },
+        {
+            "codigo": "AG103",
+            "id": "ee-c16",
+            "nombre": "Entomología Agrícola General",
+            "creditos": 4,
+            "grupoId": "ee",
+            "abreviatura": "EAG",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c01"
+            ]
+        },
+        {
+            "codigo": "AG303",
+            "id": "es-c01",
+            "nombre": "Agroecología",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "AGRO",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c04",
+                "eg-c06"
+            ]
+        },
+        {
+            "codigo": "AG402",
+            "id": "es-c02",
+            "nombre": "Propagación de Plantas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PP",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c08"
+            ]
+        },
+        {
+            "codigo": "AG403",
+            "id": "es-c03",
+            "nombre": "Cereales",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "CERE",
+            "ciclo": 5,
+            "prerequisitos": [
+                "ee-c09"
+            ]
+        },
+        {
+            "codigo": "AG206",
+            "id": "es-c04",
+            "nombre": "Manejo de Cuencas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MC",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c10"
+            ]
+        },
+        {
+            "codigo": "AG104",
+            "id": "es-c05",
+            "nombre": "Fitopatología Especial",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FE",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c15"
+            ]
+        },
+        {
+            "codigo": "AG105",
+            "id": "es-c06",
+            "nombre": "Entomología Agrícola Aplicada",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EAA",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c16"
+            ]
+        },
+        {
+            "codigo": "AG404",
+            "id": "es-c07",
+            "nombre": "Horticultura",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "HORT",
+            "ciclo": 6,
+            "prerequisitos": [
+                "es-c02"
+            ]
+        },
+        {
+            "codigo": "AG503",
+            "id": "es-c08",
+            "nombre": "Manejo y Conservación de Suelos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MCS",
+            "ciclo": 6,
+            "prerequisitos": [
+                "ee-c09"
+            ]
+        },
+        {
+            "codigo": "AG601",
+            "id": "es-c09",
+            "nombre": "Economía Agraria",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "AG602",
+            "id": "es-c10",
+            "nombre": "Ingeniería Económica Aplicada a la Agricultura",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "IEAA",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "AG405",
+            "id": "es-c11",
+            "nombre": "Tuberosas y Raíces",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TR",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c07"
+            ]
+        },
+        {
+            "codigo": "AG304",
+            "id": "es-c12",
+            "nombre": "Experimentación Agrícola",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "EA",
+            "ciclo": 7,
+            "prerequisitos": [
+                "eg-c09"
+            ]
+        },
+        {
+            "codigo": "AG603",
+            "id": "es-c13",
+            "nombre": "Planificación Agraria",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "PA",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c09"
+            ]
+        },
+        {
+            "codigo": "AG305",
+            "id": "es-c14",
+            "nombre": "Biodiversidad de Cultivos Andinos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "BCA",
+            "ciclo": 7,
+            "prerequisitos": [
+                "ee-c14"
+            ]
+        },
+        {
+            "codigo": "AG106",
+            "id": "es-c15",
+            "nombre": "Manejo Integrado de Plagas y Enfermedades Agrícolas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "MIPEA",
+            "ciclo": 7,
+            "prerequisitos": [
+                "es-c06",
+                "es-c05"
+            ]
+        },
+        {
+            "codigo": "AG306",
+            "id": "es-c16",
+            "nombre": "Diseños Experimentales Agrícolas",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "DEA",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c12"
+            ]
+        },
+        {
+            "codigo": "AG604",
+            "id": "es-c17",
+            "nombre": "Extensión Agrícola",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "EA",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c13"
+            ]
+        },
+        {
+            "codigo": "AG207",
+            "id": "es-c18",
+            "nombre": "Irrigaciones I",
+            "creditos": 5,
+            "grupoId": "es",
+            "abreviatura": "IRRI I",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c04"
+            ]
+        },
+        {
+            "codigo": "AG605",
+            "id": "es-c19",
+            "nombre": "Formulación y Evaluación de Proyectos",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FEP",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c10"
+            ]
+        },
+        {
+            "codigo": "AG406",
+            "id": "es-c20",
+            "nombre": "Leguminosas de Grano",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "LG",
+            "ciclo": 8,
+            "prerequisitos": [
+                "es-c02"
+            ]
+        },
+        {
+            "codigo": "ELECT1",
+            "id": "eee-c01",
+            "nombre": "Electivo 1",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 1",
+            "ciclo": 8
+        },
+        {
+            "codigo": "AG307",
+            "id": "es-c21",
+            "nombre": "Fitomejoramiento General",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "FG",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c14"
+            ]
+        },
+        {
+            "codigo": "AG308",
+            "id": "es-c22",
+            "nombre": "Trabajo de Investigación I",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "TI I",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c16"
+            ]
+        },
+        {
+            "codigo": "AG406",
+            "id": "es-c23",
+            "nombre": "Sistemas de Producción Agrícola",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "SPA",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c01"
+            ]
+        },
+        {
+            "codigo": "AG606",
+            "id": "es-c24",
+            "nombre": "Protección Ambiental",
+            "creditos": 4,
+            "grupoId": "es",
+            "abreviatura": "PA",
+            "ciclo": 9,
+            "prerequisitos": [
+                "es-c01"
+            ]
+        },
+        {
+            "codigo": "ELECT2",
+            "id": "eee-c02",
+            "nombre": "Electivo 2",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 2",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ELECT3",
+            "id": "eee-c03",
+            "nombre": "Electivo 3",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 3",
+            "ciclo": 9
+        },
+        {
+            "codigo": "AG309",
+            "id": "aex-c01",
+            "nombre": "Trabajo de Investigación II",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "TI II",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c22"
+            ]
+        },
+        {
+            "codigo": "AG407",
+            "id": "es-c25",
+            "nombre": "Manejo y Producción de Semillas",
+            "creditos": 3,
+            "grupoId": "es",
+            "abreviatura": "MPS",
+            "ciclo": 10,
+            "prerequisitos": [
+                "es-c21"
+            ]
+        },
+        {
+            "codigo": "ED",
+            "id": "aex-c02",
+            "nombre": "Educación Física",
+            "creditos": 2,
+            "grupoId": "aex",
+            "abreviatura": "EF",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT4",
+            "id": "eee-c04",
+            "nombre": "Electivo 4",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 4",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT5",
+            "id": "eee-c05",
+            "nombre": "Electivo 5",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 5",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT6",
+            "id": "eee-c06",
+            "nombre": "Electivo 6",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 6",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT7",
+            "id": "eee-c07",
+            "nombre": "Electivo 7",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 7",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ELECT8",
+            "id": "eee-c08",
+            "nombre": "Electivo 8",
+            "creditos": 3,
+            "grupoId": "eee",
+            "abreviatura": "ELEC 8",
+            "ciclo": 10
+        },
+        {
+            "codigo": "AG001",
+            "id": "ppp-c01",
+            "nombre": "Prácticas Preprofesionales",
+            "creditos": 0,
+            "grupoId": "ppp",
+            "abreviatura": "PP",
+            "ciclo": 10
+        }
+    ]
+}

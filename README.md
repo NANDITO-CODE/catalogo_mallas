@@ -85,7 +85,7 @@ La app Flutter **MiMalla** descarga:
 
 - Cada `curso.id` debe ser único dentro de la malla (se usa como clave primaria en SQLite)
 - Para evitar colisiones entre carreras, prefija con la facultad: `fcfm-mat101`, `fcef-mat101`
-- Los `prerrequisitos` referencian `curso.id` (no `codigo`)
+- Los `prerequisitos` referencian `curso.id` (no `codigo`)
 - El `grupoId` referencia `grupo.id` dentro del mismo JSON
 
 ## Estructura del `catalog.json`
@@ -141,4 +141,4 @@ curl -O https://raw.githubusercontent.com/NANDITO-CODE/catalogo_mallas/master/ma
 
 ## Contribuir
 
-Pull requests bienvenidos. Si sos de otra universidad y querés agregar tus mallas, editá `catalog.json` agregando una entrada nueva en `universidades[]` con su propio `mallasBaseUrl` apuntando a tu repo/carpeta.
+Los pull requests son bienvenidos. Si eres de otra universidad y quieres agregar tus mallas, edita `catalog.json` agregando una entrada nueva en `universidades[]` con su propio `mallasBaseUrl` apuntando a tu repo/carpeta.

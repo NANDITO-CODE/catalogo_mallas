@@ -24,7 +24,7 @@
         },
         {
             "id": "acc",
-            "nombre": "Actividades Co-Curriculares",
+            "nombre": "Actividades Cocurriculares",
             "color": "#E74C3C",
             "minCursos": 4,
             "minCreditos": 8,
@@ -32,7 +32,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "creditos": 0,
             "color": "#F39C12",
             "minCursos": 4,
@@ -97,7 +97,7 @@
         {
             "codigo": "DE901",
             "id": "eg-c06",
-            "nombre": "Constitución política y DD.HH",
+            "nombre": "Constitución política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CP DDHH",
@@ -214,7 +214,7 @@
         {
             "codigo": "ED126",
             "id": "oe-c09",
-            "nombre": "Estrategias de enseñanza aprendizaje",
+            "nombre": "Estrategias de enseñanza-aprendizaje",
             "creditos": 4,
             "grupoId": "oe",
             "abreviatura": "EEA",
@@ -412,7 +412,7 @@
         {
             "codigo": "ED792",
             "id": "ppp-c01",
-            "nombre": "Práctica pre profesional I",
+            "nombre": "Práctica preprofesional I",
             "creditos": 3,
             "grupoId": "ppp",
             "prerequisitos": [],
@@ -476,7 +476,7 @@
         {
             "codigo": "ED793",
             "id": "ppp-c02",
-            "nombre": "Práctica pre profesional II",
+            "nombre": "Práctica preprofesional II",
             "creditos": 4,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c01"],

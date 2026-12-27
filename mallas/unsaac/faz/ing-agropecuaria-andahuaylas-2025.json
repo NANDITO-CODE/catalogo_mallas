@@ -25,7 +25,7 @@
         },
         {
             "id": "eeo",
-            "nombre": "Estudios de Especialidad Obligatorio",
+            "nombre": "Estudios de Especialidad Obligatorios",
             "color": "#9DC3E6",
             "minCursos": 23,
             "minCreditos": 76,
@@ -41,7 +41,7 @@
         },
         {
             "id": "eee",
-            "nombre": "Estudios de Especialidad Electivo",
+            "nombre": "Estudios de Especialidad Electivos",
             "color": "#B4C7E7",
             "minCursos": 7,
             "minCreditos": 21,

@@ -32,7 +32,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre-profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#27AE60",
             "minCursos": 5,
             "minCreditos": 20,
@@ -40,7 +40,7 @@
         },
         {
             "id": "ac",
-            "nombre": "Actividades Co-curriculares",
+            "nombre": "Actividades Cocurriculares",
             "color": "#000000",
             "minCursos": 4,
             "minCreditos": 4,
@@ -787,7 +787,7 @@
         {
             "codigo": "MH1304",
             "id": "ppp-c05",
-            "nombre": "Internado de Gineco Obstetricia",
+            "nombre": "Internado de Ginecobstetricia",
             "creditos": 4,
             "grupoId": "ppp",
             "abreviatura": "IGO",

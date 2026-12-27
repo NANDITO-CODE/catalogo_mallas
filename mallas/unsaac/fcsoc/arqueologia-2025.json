@@ -16,7 +16,7 @@
         },
         {
             "id": "ac",
-            "nombre": "Actividades Co-Curriculares",
+            "nombre": "Actividades Cocurriculares",
             "color": "#E67E22",
             "minCursos": 3,
             "minCreditos": 6,
@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#BDC3C7",
             "minCursos": 1,
             "minCreditos": 10,
@@ -96,7 +96,7 @@
         {
             "codigo": "DE901",
             "id": "eg-c06",
-            "nombre": "Constitución Política y DD.HH",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CPDH",
@@ -186,7 +186,7 @@
         {
             "codigo": "AQ213",
             "id": "fpb-c06",
-            "nombre": "Arqueología Mesoamérica Comparada",
+            "nombre": "Arqueología Mesoamericana Comparada",
             "creditos": 3,
             "grupoId": "fpb",
             "prerequisitos": ["fpb-c01"],
@@ -444,7 +444,7 @@
         {
             "codigo": "AQ224",
             "id": "fpe-c22",
-            "nombre": "Arqueología Andina y Amazónicas",
+            "nombre": "Arqueología Andina y Amazónica",
             "creditos": 3,
             "grupoId": "fpe",
             "abreviatura": "AAA",
@@ -564,7 +564,7 @@
         {
             "codigo": "AQ801",
             "id": "ppp-c01",
-            "nombre": "Práctica Pre-Profesional en Investigación Arqueológica",
+            "nombre": "Práctica Preprofesional en Investigación Arqueológica",
             "creditos": 10,
             "grupoId": "ppp",
             "abreviatura": "PPP IA",
@@ -573,7 +573,7 @@
         {
             "codigo": "AQ802",
             "id": "ppp-c02",
-            "nombre": "Práctica Pre-Profesional en Gestión del Patrimonio Cultural",
+            "nombre": "Práctica Preprofesional en Gestión del Patrimonio Cultural",
             "creditos": 10,
             "grupoId": "ppp",
             "abreviatura": "PPP GPC",
@@ -582,7 +582,7 @@
         {
             "codigo": "AQ803",
             "id": "ppp-c03",
-            "nombre": "Práctica Pre-Profesional en Conservación y Restauración del Patrimonio Cultural",
+            "nombre": "Práctica Preprofesional en Conservación y Restauración del Patrimonio Cultural",
             "creditos": 10,
             "grupoId": "ppp",
             "abreviatura": "PPP CRPC",
@@ -600,7 +600,7 @@
         {
             "codigo": "AQ801X",
             "id": "ppp-c04",
-            "nombre": "Práctica Pre-Profesional en Investigación Arqueológica (Ciclo X)",
+            "nombre": "Práctica Preprofesional en Investigación Arqueológica (Ciclo X)",
             "creditos": 10,
             "grupoId": "ppp",
             "abreviatura": "PPP IA X",

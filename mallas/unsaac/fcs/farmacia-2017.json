@@ -32,7 +32,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#27AE60",
             "minCursos": 2,
             "minCreditos": 44,
@@ -587,7 +587,7 @@
         {
             "codigo": "FA863AQF",
             "id": "oe-c45",
-            "nombre": "Fármaco Epidemiología y Salud Pública",
+            "nombre": "Farmacoepidemiología y Salud Pública",
             "creditos": 2,
             "grupoId": "oe",
             "abreviatura": "FE SP",
@@ -605,7 +605,7 @@
         {
             "codigo": "FA858AQF",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre Profesionales: Internado Farmacéutico I",
+            "nombre": "Prácticas Preprofesionales: Internado Farmacéutico I",
             "creditos": 22,
             "grupoId": "ppp",
             "abreviatura": "PPP I",
@@ -614,7 +614,7 @@
         {
             "codigo": "FA859AQF",
             "id": "ppp-c02",
-            "nombre": "Prácticas Pre Profesionales: Internado Farmacéutico II",
+            "nombre": "Prácticas Preprofesionales: Internado Farmacéutico II",
             "creditos": 22,
             "grupoId": "ppp",
             "prerequisitos": ["ppp-c01"],

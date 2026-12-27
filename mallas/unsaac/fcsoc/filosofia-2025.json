@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#E74C3C",
             "minCursos": 1,
             "minCreditos": 8,
@@ -105,7 +105,7 @@
         {
             "codigo": "DEG01AFL",
             "id": "eg-c07",
-            "nombre": "Constitución Política y DD.HH",
+            "nombre": "Constitución Política y DD. HH.",
             "creditos": 3,
             "grupoId": "eg",
             "abreviatura": "CPDH",
@@ -484,7 +484,7 @@
         {
             "codigo": "FP1003AFL",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre-Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "creditos": 8,
             "grupoId": "ppp",
             "abreviatura": "PPP",

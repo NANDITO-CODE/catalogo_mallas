@@ -56,7 +56,7 @@
         },
         {
             "id": "oppp",
-            "nombre": "Obligatorios Práctica Pre Profesional",
+            "nombre": "Obligatorios de Práctica Preprofesional",
             "color": "#E74C3C",
             "minCursos": 2,
             "minCreditos": 12,
@@ -573,7 +573,7 @@
         {
             "codigo": "AD123",
             "id": "eeep-c08",
-            "nombre": "Agro y Bio Negocios",
+            "nombre": "Agro y Bionegocios",
             "creditos": 4,
             "grupoId": "eeep",
             "abreviatura": "AGRO BN",
@@ -630,7 +630,7 @@
         {
             "codigo": "AD801",
             "id": "oppp-c01",
-            "nombre": "Prácticas Pre Profesional I",
+            "nombre": "Prácticas Preprofesionales I",
             "creditos": 4,
             "grupoId": "oppp",
             "abreviatura": "PPP I",
@@ -658,7 +658,7 @@
         {
             "codigo": "PPP201",
             "id": "oppp-c02",
-            "nombre": "Práctica Pre Profesional II",
+            "nombre": "Práctica Preprofesional II",
             "creditos": 8,
             "grupoId": "oppp",
             "prerequisitos": ["oppp-c01"],

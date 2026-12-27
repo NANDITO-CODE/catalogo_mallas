@@ -40,7 +40,7 @@
         },
         {
             "id": "ppp",
-            "nombre": "Prácticas Pre Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "color": "#239B56",
             "minCursos": 1,
             "minCreditos": 4,
@@ -445,7 +445,7 @@
         {
             "codigo": "IQ503",
             "id": "ocg-c11",
-            "nombre": "Ética Profesional de Ingeniero Petroquímico",
+            "nombre": "Ética Profesional del Ingeniero Petroquímico",
             "creditos": 3,
             "grupoId": "ocg",
             "abreviatura": "EPIP",
@@ -573,7 +573,7 @@
         {
             "codigo": "IQ070",
             "id": "ppp-c01",
-            "nombre": "Prácticas Pre-Profesionales",
+            "nombre": "Prácticas Preprofesionales",
             "creditos": 4,
             "grupoId": "ppp",
             "abreviatura": "PPP",

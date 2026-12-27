@@ -1,0 +1,586 @@
+{
+    "facultad": "Agronomía y Zootecnia",
+    "id": "ing_medio_ambiente_curahuasi_unsaac_2025",
+    "nombre": "Ingeniería del Medio Ambiente y Recursos Naturales (Curahuasi)",
+    "universidad": "UNSAAC",
+    "filial": "Curahuasi",
+    "ciclos": 10,
+    "planAnio": 2025,
+    "grupos": [
+        {
+            "id": "ah",
+            "nombre": "Área Humanística",
+            "color": "#F1C40F",
+            "minCursos": 6,
+            "minCreditos": 20,
+            "abreviatura": "AH"
+        },
+        {
+            "id": "ac",
+            "nombre": "Área Científica",
+            "color": "#5DADE2",
+            "minCursos": 25,
+            "minCreditos": 93,
+            "abreviatura": "AC"
+        },
+        {
+            "id": "at",
+            "nombre": "Área Tecnológica",
+            "color": "#27AE60",
+            "minCursos": 30,
+            "minCreditos": 107,
+            "abreviatura": "AT"
+        }
+    ],
+    "cursos": [
+        {
+            "codigo": "AHG-101",
+            "id": "ah-c01",
+            "nombre": "Lengua I",
+            "creditos": 3,
+            "grupoId": "ah",
+            "abreviatura": "LENG I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AHG-102",
+            "id": "ah-c02",
+            "nombre": "Economía General",
+            "creditos": 3,
+            "grupoId": "ah",
+            "abreviatura": "EG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ACG-305",
+            "id": "ac-c01",
+            "nombre": "Matemática Básica I",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "MB I",
+            "ciclo": 1
+        },
+        {
+            "codigo": "AHG-104",
+            "id": "ah-c03",
+            "nombre": "Teoría y Técnica del Aprendizaje",
+            "creditos": 3,
+            "grupoId": "ah",
+            "abreviatura": "TTA",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ACG-302",
+            "id": "ac-c02",
+            "nombre": "Ecología General",
+            "creditos": 3,
+            "grupoId": "ac",
+            "abreviatura": "EG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ACG-303",
+            "id": "ac-c03",
+            "nombre": "Geología General",
+            "creditos": 3,
+            "grupoId": "ac",
+            "abreviatura": "GG",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ACG-301",
+            "id": "ac-c04",
+            "nombre": "Geografía Física",
+            "creditos": 3,
+            "grupoId": "ac",
+            "abreviatura": "GF",
+            "ciclo": 1
+        },
+        {
+            "codigo": "ACG-306",
+            "id": "ac-c05",
+            "nombre": "Matemática Básica II",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "MB II",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ACG-307",
+            "id": "ac-c06",
+            "nombre": "Física I",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "FÍSI I",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ACG-304",
+            "id": "ac-c07",
+            "nombre": "Química Orgánica",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "QO",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ACP-404",
+            "id": "ac-c08",
+            "nombre": "Zoología",
+            "creditos": 3,
+            "grupoId": "ac",
+            "abreviatura": "ZOOL",
+            "ciclo": 2
+        },
+        {
+            "codigo": "AHG-103",
+            "id": "ah-c04",
+            "nombre": "Sociología General",
+            "creditos": 4,
+            "grupoId": "ah",
+            "abreviatura": "SG",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ACP-402",
+            "id": "ac-c09",
+            "nombre": "Botánica",
+            "creditos": 3,
+            "grupoId": "ac",
+            "abreviatura": "BOTÁ",
+            "ciclo": 2
+        },
+        {
+            "codigo": "ACG-309",
+            "id": "ac-c10",
+            "nombre": "Análisis Matemático I",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "AM I",
+            "ciclo": 3
+        },
+        {
+            "codigo": "AHP-202",
+            "id": "ah-c05",
+            "nombre": "Derecho Ambiental",
+            "creditos": 3,
+            "grupoId": "ah",
+            "abreviatura": "DA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ACP-401",
+            "id": "ac-c11",
+            "nombre": "Biología",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "BIOL",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ACG-308",
+            "id": "ac-c12",
+            "nombre": "Física II",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "FÍSI II",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ATP-612",
+            "id": "at-c01",
+            "nombre": "Análisis de Agua y Desagüe",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "AAD",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ACP-408",
+            "id": "ac-c13",
+            "nombre": "Impacto Ambiental",
+            "creditos": 3,
+            "grupoId": "ac",
+            "abreviatura": "IA",
+            "ciclo": 3
+        },
+        {
+            "codigo": "ACG-310",
+            "id": "ac-c14",
+            "nombre": "Análisis Matemático II",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "AM II",
+            "ciclo": 4
+        },
+        {
+            "codigo": "AHP-201",
+            "id": "ah-c06",
+            "nombre": "Economía Ambiental",
+            "creditos": 4,
+            "grupoId": "ah",
+            "abreviatura": "EA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ATG-503",
+            "id": "at-c02",
+            "nombre": "Estadística",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "ESTA",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ACP-405",
+            "id": "ac-c15",
+            "nombre": "Microbiología Sanitaria",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "MS",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ATG-501",
+            "id": "at-c03",
+            "nombre": "Prevención contra Desastres Naturales",
+            "creditos": 3,
+            "grupoId": "at",
+            "abreviatura": "PCDN",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ATG-507",
+            "id": "at-c04",
+            "nombre": "Agrotecnia",
+            "creditos": 3,
+            "grupoId": "at",
+            "abreviatura": "AGRO",
+            "ciclo": 4
+        },
+        {
+            "codigo": "ACP-412",
+            "id": "ac-c16",
+            "nombre": "Epidemiología",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "EPID",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ACG-311",
+            "id": "ac-c17",
+            "nombre": "Estática",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "ESTÁ",
+            "ciclo": 5
+        },
+        {
+            "codigo": "S/C",
+            "id": "at-c05",
+            "nombre": "Introducción al Desarrollo de la Ingeniería Ambiental (V Semestre)",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "IDIA",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ACP-406",
+            "id": "ac-c18",
+            "nombre": "Hidrología",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "HIDR",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ATP-602",
+            "id": "at-c06",
+            "nombre": "Silvicultura",
+            "creditos": 3,
+            "grupoId": "at",
+            "abreviatura": "SILV",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ATP-606",
+            "id": "at-c07",
+            "nombre": "Climatología y Meteorología",
+            "creditos": 3,
+            "grupoId": "at",
+            "abreviatura": "CM",
+            "ciclo": 5
+        },
+        {
+            "codigo": "ACP-403",
+            "id": "ac-c19",
+            "nombre": "Bioquímica",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "BIOQ",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ACG-312",
+            "id": "ac-c20",
+            "nombre": "Dinámica",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "DINÁ",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ACP-407",
+            "id": "ac-c21",
+            "nombre": "Química Ambiental",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "QA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ATP-603",
+            "id": "at-c08",
+            "nombre": "Agricultura",
+            "creditos": 3,
+            "grupoId": "at",
+            "abreviatura": "AGRI",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ACP-410",
+            "id": "ac-c22",
+            "nombre": "Contaminación Ambiental",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "CA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ATP-601",
+            "id": "at-c09",
+            "nombre": "Introducción al Desarrollo de la Ingeniería Ambiental",
+            "creditos": 3,
+            "grupoId": "at",
+            "abreviatura": "IDIA",
+            "ciclo": 6
+        },
+        {
+            "codigo": "ATP-613",
+            "id": "at-c10",
+            "nombre": "Aprovechamiento de Aguas Subterráneas",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "AAS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ACP-409",
+            "id": "ac-c23",
+            "nombre": "Ingeniería Ambiental",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "IA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ATP-604",
+            "id": "at-c11",
+            "nombre": "Producción Silvoagropecuaria",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "PS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ATP-607",
+            "id": "at-c12",
+            "nombre": "Manejo de Recursos",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "MR",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ACP-411",
+            "id": "ac-c24",
+            "nombre": "Saneamiento Ambiental",
+            "creditos": 3,
+            "grupoId": "ac",
+            "abreviatura": "SA",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ATP-611",
+            "id": "at-c13",
+            "nombre": "Manejo y Conservación de Suelos",
+            "creditos": 3,
+            "grupoId": "at",
+            "abreviatura": "MCS",
+            "ciclo": 7
+        },
+        {
+            "codigo": "ATP-608",
+            "id": "at-c14",
+            "nombre": "Formulación y Evaluación de Proyectos",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "FEP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ATP-614",
+            "id": "at-c15",
+            "nombre": "Seminario de Teoría del Manejo Ambiental",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "STMA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "S/C",
+            "id": "at-c16",
+            "nombre": "Análisis de Costos en Proyectos",
+            "creditos": 3,
+            "grupoId": "at",
+            "abreviatura": "ACP",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ATP-610",
+            "id": "at-c17",
+            "nombre": "Administración Ambiental",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "AA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "ATP-605",
+            "id": "at-c18",
+            "nombre": "Planificación Estratégica del Medio Ambiente",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "PEMA",
+            "ciclo": 8
+        },
+        {
+            "codigo": "S/C",
+            "id": "at-c19",
+            "nombre": "Aprovechamiento de la Energía Hidráulica y No Convencional",
+            "creditos": 3,
+            "grupoId": "at",
+            "abreviatura": "AEHNC",
+            "ciclo": 8
+        },
+        {
+            "codigo": "S/C",
+            "id": "at-c20",
+            "nombre": "Hidrogeología",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "HIDR",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ATG-502",
+            "id": "at-c21",
+            "nombre": "Metodología de la Investigación Científica",
+            "creditos": 2,
+            "grupoId": "at",
+            "abreviatura": "MIC",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ATP-616",
+            "id": "at-c22",
+            "nombre": "Planeamiento Rural",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "PR",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ATP-617",
+            "id": "at-c23",
+            "nombre": "Drenaje de Tierras Agrícolas",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "DTA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ATP-609",
+            "id": "at-c24",
+            "nombre": "Proyectos de Desarrollo Ambiental",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "PDA",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ATG-504",
+            "id": "at-c25",
+            "nombre": "Topografía General",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "TG",
+            "ciclo": 9
+        },
+        {
+            "codigo": "ATP-615",
+            "id": "at-c26",
+            "nombre": "Administración de Cuencas",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "AC",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ATG-505",
+            "id": "at-c27",
+            "nombre": "Seminario de Investigación",
+            "creditos": 2,
+            "grupoId": "at",
+            "abreviatura": "SI",
+            "ciclo": 10
+        },
+        {
+            "codigo": "S/C",
+            "id": "at-c28",
+            "nombre": "Diseño de Infraestructura de Riego",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "DIR",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ATP-618",
+            "id": "at-c29",
+            "nombre": "Administración de Empresas Rurales",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "AER",
+            "ciclo": 10
+        },
+        {
+            "codigo": "S/C",
+            "id": "ac-c25",
+            "nombre": "Relaciones Hídricas de las Plantas",
+            "creditos": 4,
+            "grupoId": "ac",
+            "abreviatura": "RHP",
+            "ciclo": 10
+        },
+        {
+            "codigo": "ATG-506",
+            "id": "at-c30",
+            "nombre": "Saneamiento Rural",
+            "creditos": 4,
+            "grupoId": "at",
+            "abreviatura": "SR",
+            "ciclo": 10
+        }
+    ]
+}
